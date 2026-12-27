@@ -1,0 +1,533 @@
+{
+  "id": "bio_5",
+  "num": 5,
+  "subject": "Biology",
+  "name": "Morphology of Flowering Plants",
+  "questionCount": 29,
+  "questions": [
+    {
+      "id": 47,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Botany",
+      "topic": "INCORRECT statements about phyllotaxy",
+      "stem": "<p>Which of the following statements about phyllotaxy are <strong>INCORRECT</strong>?</p><ol class='stmt-list'><li><strong>(i)</strong> Phyllotaxy is the pattern of arrangement of leaves on the stem or branch.</li><li><strong>(ii)</strong> In alternate phyllotaxy, a single leaf arises at each node in alternate manner.</li><li><strong>(iii)</strong> Alternate phyllotaxy present in <em>Calotropis</em> and guava plants.</li><li><strong>(iv)</strong> In opposite phyllotaxy, a pair of leaves arise at each node and lie opposite to each other.</li><li><strong>(v)</strong> Opposite phyllotaxy is present in china rose, mustard and sun flower plants.</li><li><strong>(vi)</strong> Whorled phyllotaxy is present in <em>Alstonia</em>.</li></ol>",
+      "options": [
+        "(ii), (iv) and (vi)",
+        "(iii) and (v)",
+        "(iii), (iv) and (v)",
+        "(iv), (v) and (vi)"
+      ],
+      "answer": 1,
+      "explanation": "<p>(iii) <i>Calotropis</i> and guava have <i>opposite</i> phyllotaxy (not alternate). (v) China rose, mustard, and sunflower have <i>alternate</i> phyllotaxy (not opposite). All others are correct.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 51,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Count actinomorphic and zygomorphic flowers",
+      "stem": "<p>How many of following plants have <strong>Actinomorphic</strong> and <strong>Zygomorphic</strong> flowers, respectively?</p><p class='example-strip'>Mustard, <em>Datura</em>, Chilli, Pea, <em>Canna</em>, Bean, Gulmohur, <em>Cassia</em></p>",
+      "options": [
+        "3, 4",
+        "4, 3",
+        "4, 4",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "<p>Actinomorphic (3): Mustard, <i>Datura</i>, Chilli. Zygomorphic (4): Pea, Bean, Gulmohur, <i>Cassia</i>. (<i>Canna</i> is asymmetric, neither.)</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 52,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Composition of wheat embryo",
+      "stem": "Seed of wheat is made up of:",
+      "options": [
+        "A radicle, an embryonal axis and one cotyledon",
+        "A radicle, an embryonal axis and two cotyledons",
+        "Embryo only",
+        "One cotyledon only"
+      ],
+      "answer": 0,
+      "explanation": "<p>Wheat is a monocot seed; its embryo consists of a radicle, an embryonal axis, and <b>one</b> large shield-shaped cotyledon (scutellum).</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 53,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Botany",
+      "topic": "Correct statements about dicot seed",
+      "stem": "<p>How many of the following statements are correct about dicot seed?</p><ol class='stmt-list'><li><strong>i.</strong> Testa, an inner layer is one of the two layers of seed coat.</li><li><strong>ii.</strong> Seeds are attached to fruit by hilum.</li><li><strong>iii.</strong> Micropyle is a small pore below hilum.</li><li><strong>iv.</strong> Castor is an endospermic seed.</li></ol>",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "<p>(i) Testa is the <i>outer</i> layer (false). (ii) Hilum is a scar on seed coat where seed attached to fruit — <b>True</b>. (iii) Micropyle is a small pore <i>above</i> hilum (false). (iv) Castor is endospermic — <b>True</b>. Total = 2.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 54,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Variation in filament length within a flower",
+      "stem": "<p>“There may be variation in the length of filaments within a flower”.</p><p>Select the correct option in respect of given statement.</p>",
+      "options": [
+        "<em>Salvia</em> and mustard",
+        "Radish and <em>Ocimum</em>",
+        "China rose and Pea",
+        "Both A and B"
+      ],
+      "answer": 3,
+      "explanation": "<p>NCERT notes filament length variation in <i>Salvia</i> and mustard (also seen in radish and <i>Ocimum</i>). Thus both A and B are correct.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 55,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Stem regions that bear leaves",
+      "stem": "………… are the regions of the stem that bear leaves:",
+      "options": [
+        "Internodes",
+        "Nodes",
+        "Foliar buds",
+        "All of the above"
+      ],
+      "answer": 1,
+      "explanation": "<p>Leaves always originate from <b>nodes</b>; regions between nodes are internodes.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 56,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Example of a drupe fruit",
+      "stem": "A drupe develops in:",
+      "options": [
+        "Tomato",
+        "Mango",
+        "Wheat",
+        "Pea"
+      ],
+      "answer": 1,
+      "explanation": "<p>Mango (and coconut) develop from monocarpellary superior ovaries into single-seeded <b>drupes</b>.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 57,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Count fibrous and adventitious roots",
+      "stem": "<p>From the given set of examples below, how many have fibrous roots and adventitious roots respectively?</p><p class='example-strip'>Sweet potato, carrot, turnip, wheat, grass, <em>Monstera</em>, banyan tree</p>",
+      "options": [
+        "1, 4",
+        "1, 3",
+        "2, 3",
+        "3, 2"
+      ],
+      "answer": 0,
+      "explanation": "<p>Carrot &amp; turnip = tap roots (2). Fibrous root: wheat (1). Adventitious roots: sweet potato, grass, <i>Monstera</i>, banyan tree (4). Total = 1, 4.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 59,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Origin and arrangement of leaves",
+      "stem": "Leaves originate from ………… and are arranged in an ………… order.",
+      "options": [
+        "Root apical meristem, acropetal",
+        "Floral meristem, basipetal",
+        "Shoot apical meristem, acropetal",
+        "Internodes, basipetal"
+      ],
+      "answer": 2,
+      "explanation": "<p>Leaves originate from <b>shoot apical meristem</b> and are arranged in an <b>acropetal</b> order (oldest at base, youngest at apex).</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 61,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Roots developing from parts other than radicle",
+      "stem": "Root developed from parts of the plant other than radicle are called:",
+      "options": [
+        "Tap roots",
+        "Fibrous roots",
+        "Adventitious roots",
+        "Nodular roots"
+      ],
+      "answer": 2,
+      "explanation": "<p>Roots arising from stem, leaves, or other non-radicle parts are called <b>adventitious roots</b>.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 63,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Botany",
+      "topic": "Correct statements regarding leaf lamina/veins",
+      "stem": "<p>Read the following statement.</p><ol class='stmt-list'><li><strong>I.</strong> A middle prominent vein of leaf lamina is known as the midrib.</li><li><strong>II.</strong> Veins provide rigidity to the leaf blade.</li><li><strong>III.</strong> Veins act as channels of transport for gases.</li><li><strong>IV.</strong> The shape, margin, apex, surface and extent of incision of lamina is generally same in all leaves.</li></ol><p>How many of the above statements are correct?</p>",
+      "options": [
+        "One",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "answer": 2,
+      "explanation": "<p>I: Midrib = prominent middle vein — <b>True</b>. II: Veins give rigidity — <b>True</b>. III: Veins transport water, minerals &amp; food (not gases) — False. IV: Shape/margin/apex vary widely — False. Total = 2.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 64,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Floral formula symbol for actinomorphic flower",
+      "stem": "Actinomorphic nature of flower is represented by which of the following symbols?",
+      "options": [
+        "A",
+        "%",
+        "⊕",
+        "<span class='sym-lg'>⚥</span>"
+      ],
+      "answer": 2,
+      "explanation": "<p>Radial symmetry (actinomorphic) is denoted by <b>&#8853;</b> (% is zygomorphic).</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 65,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "match_table",
+      "section": "Botany",
+      "topic": "Match placentation types with examples",
+      "stem": "<p>Match Column I with Column II:</p><table class='match-table'><thead><tr><th colspan='2'>Column I</th><th colspan='2'>Column II</th></tr></thead><tbody><tr><td class='lbl'>A.</td><td>Marginal placentation</td><td class='lbl'>(i)</td><td><em>Agremone</em></td></tr><tr><td class='lbl'>B.</td><td>Axile placentation</td><td class='lbl'>(ii)</td><td>Tomato</td></tr><tr><td class='lbl'>C.</td><td>Parietal placentation</td><td class='lbl'>(iii)</td><td><em>Primrose</em></td></tr><tr><td class='lbl'>D.</td><td>Free central placentation</td><td class='lbl'>(iv)</td><td>Pea</td></tr></tbody></table><p>Choose the correct answer from the option given below:</p>",
+      "options": [
+        "A - (ii), B - (iv), C - (i), D - (iii)",
+        "A - (iv), B - (ii), C - (iii), D - (i)",
+        "A - (iv), B - (iii), C - (i), D - (ii)",
+        "A - (iv), B - (ii), C - (i), D - (iii)"
+      ],
+      "answer": 3,
+      "explanation": "<p>Marginal &rarr; Pea (iv); Axile &rarr; Tomato (ii); Parietal &rarr; <i>Argemone</i> (i); Free central &rarr; Primrose (iii).</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 66,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Root region responsible for growth in length",
+      "stem": "Cells of ………… region of root are responsible for the growth of the root in length.",
+      "options": [
+        "Root cap",
+        "Meristematic",
+        "Elongation",
+        "Maturation"
+      ],
+      "answer": 2,
+      "explanation": "<p>Cells in the <b>region of elongation</b> undergo rapid elongation and enlargement, driving root length growth.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 67,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Aestivation in <i>Calotropis</i>",
+      "stem": "In <em>Calotropis</em>:",
+      "options": [
+        "Sepals or petals in a whorl just touch one another at the margin, without overlapping",
+        "One margin of the appendage overlaps that of the next one",
+        "Margin of sepals or petals overlap one another but not in any particular direction",
+        "None of the above"
+      ],
+      "answer": 0,
+      "explanation": "<p><i>Calotropis</i> shows <b>valvate</b> aestivation, where sepals or petals in a whorl just touch at the margin without overlapping.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 68,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Root part increasing surface area for absorption",
+      "stem": "The region or part of root that increases the surface area for water absorption is:",
+      "options": [
+        "Root cap",
+        "Zone of elongation",
+        "Meristematic zone",
+        "Root hair"
+      ],
+      "answer": 3,
+      "explanation": "<p>Fine, delicate epidermal extensions called <b>root hairs</b> absorb water and minerals from the soil.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 72,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Match aestivation diagrams with examples",
+      "stem": "Match the columns I and II, and choose the <strong>CORRECT</strong> combination from the options given:",
+      "options": [
+        "I - 1, II - 3, III - 2, IV - 4",
+        "I - 3, II - 4, III - 1, IV - 2",
+        "I - 4, II - 3, III - 1, IV - 2",
+        "I - 1, II - 4, III - 2, IV - 3"
+      ],
+      "answer": 0,
+      "explanation": "<p>I = twisted &rarr; Cotton (1); II = valvate &rarr; <i>Calotropis</i> (3); III = vexillary &rarr; Bean (2); IV = imbricate &rarr; Gulmohur (4).</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/q72.png"
+    },
+    {
+      "id": 74,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Inflorescence in Solanaceae",
+      "stem": "Inflorescence in Solanaceae is:",
+      "options": [
+        "Racemose",
+        "Cymose",
+        "Capitulum",
+        "Hypanthodium"
+      ],
+      "answer": 1,
+      "explanation": "<p>In Solanaceae, flowers are solitary, axillary, or <b>cymose</b> (e.g., <i>Solanum</i>).</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 75,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "assertion_reason",
+      "section": "Botany",
+      "topic": "A–R: Superior ovary symbol &amp; flower type",
+      "stem": "<p>Read the following statements (assertion-A and reason-R) and select the correct option.</p><div class='stmt-box'><p><strong>A:</strong> <u>G</u> is a symbol in floral formula for superior ovary.</p><p><strong>R:</strong> Superior ovary containing flowers are epigynous.</p></div>",
+      "options": [
+        "Both A and R are true and R is correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "Both A and R are false statements"
+      ],
+      "answer": 2,
+      "explanation": "<p><u>G</u> denotes a superior ovary (A true). Superior ovaries occur in <b>hypogynous</b> flowers, not epigynous (R false).</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 76,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Meaning of adhesion in a flower",
+      "stem": "Adhesion in a flower is:",
+      "options": [
+        "Union of dissimilar parts",
+        "Union of similar parts",
+        "Both A and B",
+        "Fusion of carpels"
+      ],
+      "answer": 0,
+      "explanation": "<p>Union between members of <i>different</i> (dissimilar) floral whorls (e.g., stamens attached to petals) is called <b>adhesion</b>. (Union of similar parts is cohesion.)</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 78,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Flower opening order in racemose inflorescence",
+      "stem": "In racemose inflorescence, flowers open in:",
+      "options": [
+        "Basipetal order",
+        "Random order",
+        "Acropetal order",
+        "Centrifugal order"
+      ],
+      "answer": 2,
+      "explanation": "<p>In racemose inflorescence, the main axis grows indefinitely and flowers are borne laterally in <b>acropetal</b> succession.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 81,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Leaf arrangement shown in figure",
+      "stem": "The given mode of leaf arrangement is shown by:",
+      "options": [
+        "China rose and <em>Calotropis</em>",
+        "<em>Alstonia</em> and Guava",
+        "<em>Calotropis</em> and Sunflower",
+        "Mustard and Sunflower"
+      ],
+      "answer": 3,
+      "explanation": "<p>A single leaf arises at each node in alternating fashion (alternate phyllotaxy), seen in china rose, <b>mustard, and sunflower</b>.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": "./assets/img/q81.png"
+    },
+    {
+      "id": 82,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Nature of root hairs",
+      "stem": "Root hairs are the:",
+      "options": [
+        "Multicellular elongations of epidermal cells",
+        "Acellular elongations of epidermal cells",
+        "Unicellular elongations of epidermal cells",
+        "Multicellular elongations of endodermal cells"
+      ],
+      "answer": 2,
+      "explanation": "<p>Root hairs are <b>unicellular</b> elongations of epidermal cells.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 85,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Incorrect visual analysis of aestivations (I–IV)",
+      "stem": "Carefully observe the figures I, II, III and IV given below, showing different types of aestivations:",
+      "options": [
+        "The pattern in II is distinct from III and IV because in II, every single sepal or petal has one margin that is external and one that is internal, creating a consistently directional overlap",
+        "The pattern in IV can be distinguished from III because IV features a distinct size hierarchy with the posterior-most petal being the largest and outermost, enclosing the others",
+        "A key difference between I and all other forms shown is the complete absence of overlap, with the margins of the whorl members only touching at their edges",
+        "In the pattern shown in III, there is one petal that is completely internal and one that is completely external, while the remaining two petals show a twisted arrangement where one margin is in and the other is out"
+      ],
+      "answer": 3,
+      "explanation": "<p>I = valvate, II = twisted, III = imbricate, IV = vexillary. In imbricate (III), one petal is internal, one external, and the remaining <i>three</i> overlap—not “two” petals.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": "./assets/img/q85.png",
+      "afterImg": "<p>Based solely on visual analysis of the arrangement and overlap of the perianth members in these diagrams, identify the incorrect statement:</p>"
+    },
+    {
+      "id": 86,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Example of free-central placentation",
+      "stem": "Free-central placentation is found in:",
+      "options": [
+        "<em>Citrus</em>",
+        "<em>Dianthus</em>",
+        "<em>Argemone</em>",
+        "<em>Brassica</em>"
+      ],
+      "answer": 1,
+      "explanation": "<p>In <i>Dianthus</i> and Primrose, ovules are borne on the central axis without septa (free-central placentation).</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 87,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Labels for mango drupe (I–IV)",
+      "stem": "Given figure represents a drupe of a mango. Select the option that correctly identifies I, II, III and IV:",
+      "options": [
+        "I - Pericarp, II - Epicarp, III - Mesocarp, IV - Endocarp",
+        "I - Epicarp, II - Mesocarp, III - Endocarp, IV - Seed",
+        "I - Mesocarp, II - Epicarp, III - Endocarp, IV - Seed",
+        "I - Epicarp, II - Mesocarp, III - Seed, IV - Endocarp"
+      ],
+      "answer": 1,
+      "explanation": "<p>I = Epicarp (outer thin skin), II = Mesocarp (fleshy edible middle), III = Endocarp (stony hard inner), IV = Seed.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": "./assets/img/q87.png"
+    },
+    {
+      "id": 88,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Features NOT applicable to tobacco family (Solanaceae)",
+      "stem": "<p>How many of following feature is/are not applicable to tobacco family?</p><p class='example-strip'>Bicarpellary, obligately placed, apocarpous, superior ovary; bilocular ovary; placenta swollen with many ovules; free-central placentation; drupe fruit.</p>",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "<p>Solanaceae is bicarpellary, <b>syncarpous</b> (not apocarpous), with <b>axile</b> placentation (not free-central), and fruit is a berry or capsule (not drupe). Total NOT applicable = 3.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 89,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Swollen apex of the pedicel",
+      "stem": "The swollen apex of the pedicel is termed as:",
+      "options": [
+        "Thalamus/receptacle",
+        "Involucre",
+        "Peduncle",
+        "Petiole"
+      ],
+      "answer": 0,
+      "explanation": "<p>The swollen end of the stalk (pedicel) on which floral whorls are arranged is the <b>thalamus (receptacle)</b>.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 90,
+      "chapter_id": "bio_5",
+      "source_test": "1878708",
+      "type": "assertion_reason",
+      "section": "Botany",
+      "topic": "A–R: Racemose indefinite growth",
+      "stem": "<p>Read the following statements (assertion-A and reason-R) and select the correct option.</p><div class='stmt-box'><p><strong>A:</strong> In racemose type of inflorescence the main axis grows indefinitely.</p><p><strong>R:</strong> The main axis is not terminated by flower.</p></div>",
+      "options": [
+        "Both A and R are true and R is correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "Both A and R are false statements"
+      ],
+      "answer": 0,
+      "explanation": "<p>Because the main axis is not terminated by a flower, it continues to grow indefinitely in racemose inflorescence.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    }
+  ],
+  "count": 29
+}

@@ -1,0 +1,26 @@
+{
+  "id": "bio_23",
+  "num": 23,
+  "subject": "Biology",
+  "name": "Principles of Inheritance and Variation",
+  "questionCount": 1,
+  "count": 1,
+  "questions": [
+    {
+      "id": "bio_23_001",
+      "chapter_id": "bio_23",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>The mechanism that causes a gene to move from one linkage group to another is called:</p>",
+      "options": [
+        "Crossing-over",
+        "Inversion",
+        "Duplication",
+        "Translocation"
+      ],
+      "answer": 3,
+      "explanation": "<p>The question asks for the mechanism that moves a gene from one linkage group to another. A linkage group is defined as all the genes on a single chromosome. Therefore, moving a gene to a new linkage group means moving it to a different, non- homologous chromosome. Crossing-over is the exchange of genetic material between homologous chromosomes. It creates new combinations of alleles on the same chromosome but does not move genes to a different linkage group. Inversion and Duplication are chromosomal Solutions to rearrangements that occur within a single chromosome. Translocation is a type of chromosomal rearrangement where a segment of one chromosome breaks off and attaches to a non-homologous chromosome. This process directly results in a gene or a group of genes moving from its original linkage group to a new one. Thus, the correct mechanism is translocation.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    }
+  ]
+}

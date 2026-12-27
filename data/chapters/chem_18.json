@@ -1,0 +1,42 @@
+{
+  "id": "chem_18",
+  "num": 18,
+  "subject": "Chemistry",
+  "name": "Practical Chemistry & p-Block (NMC)",
+  "questionCount": 2,
+  "count": 2,
+  "questions": [
+    {
+      "id": "chem_18_001",
+      "chapter_id": "chem_18",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>(NH4)2Cr2O7 on heating gives a gas which is also given by:</p>",
+      "options": [
+        "heating NH4NO2",
+        "heating NH4NO3",
+        "Mg3N2 + H2O",
+        "NaNO2 + H2O2"
+      ],
+      "answer": 0,
+      "explanation": "<p>(NH4)2Cr2O7 on heating decomposes to produce N2 gas as per the reaction below: (NH4)2Cr2O7 Cr2O3 + 4H2O + N2(g) The action of heat on the given compounds are: NH4NO2 2H2O + N2(g) NH4NO3 2H2O + N2O(g) The reactions taking place between the given substances are: Mg3N2 + 6H2O → 3Mg(OH)2 + 2NH3(g) NaNO2 + H2O2 → NaNO3 + H2O Thus, the thermal decomposition of NaNO2 gives the same gas (N2) as the thermal decomposition of (NH4)2Cr2O7. Δ −→ Δ −→ Δ −→</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_002",
+      "chapter_id": "chem_18",
+      "source_test": "RT12_26_12_2026",
+      "type": "mcq",
+      "stem": "<p>A salt gives a vinegar-like odour on heating with concentrated H<sub>2</sub>SO<sub>4</sub> and shows no characteristic gas with dilute H<sub>2</sub>SO<sub>4</sub>. Which of the following tests would simultaneously confirm this anion?</p>",
+      "options": [
+        "Chromyl chloride test",
+        "Brown ring test",
+        "Neutral FeCl<sub>3</sub> test giving deep red colour that disappears on adding dil. HCl",
+        "AgNO<sub>3</sub> test giving curdy white precipitate soluble in NH<sub>4</sub>OH"
+      ],
+      "answer": 2,
+      "explanation": "<p>Acetate ion (CH<sub>3</sub>COO<sup>&minus;</sup>) evolves acetic acid vapours (vinegar-like odour) on heating with conc. H<sub>2</sub>SO<sub>4</sub> (note: dil. H<sub>2</sub>SO<sub>4</sub> gives no characteristic gas at room temperature without heating in the prompt's wording). Its confirmatory test is the neutral FeCl<sub>3</sub> test, which gives a deep blood-red coloration due to formation of [Fe<sub>3</sub>(OH)<sub>2</sub>(CH<sub>3</sub>COO)<sub>6</sub>]<sup>+</sup> that disappears on adding dilute HCl. Chromyl chloride and AgNO<sub>3</sub> curdy white precipitate confirm Cl<sup>&minus;</sup>; brown ring test confirms NO<sub>3</sub><sup>&minus;</sup>.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    }
+  ]
+}

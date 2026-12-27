@@ -1,0 +1,299 @@
+{
+  "id": "bio_6",
+  "num": 6,
+  "subject": "Biology",
+  "name": "Anatomy of Flowering Plants",
+  "questionCount": 16,
+  "questions": [
+    {
+      "id": 46,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Stomata distribution in an isobilateral leaf",
+      "stem": "The stomata in an isobilateral leaf:",
+      "options": [
+        "Are present only on the adaxial epidermis",
+        "Are present only on the abaxial epidermis",
+        "Are absent on both the surfaces of the epidermis",
+        "Are present on both the surfaces of the epidermis"
+      ],
+      "answer": 3,
+      "explanation": "<p>In isobilateral (monocot) leaves, stomata are present on <b>both</b> the adaxial (upper) and abaxial (lower) epidermal surfaces.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 48,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Botany",
+      "topic": "Monocot stem vascular bundles &amp; dicot root pericycle",
+      "stem": "<p>Read the following statements carefully:</p><div class='stmt-box'><p><strong>Statement I:</strong> In a monocotyledonous stem, the vascular bundles are described as conjoint, open, and are surrounded by a prominent sclerenchymatous bundle sheath.</p><p><strong>Statement II:</strong> In a dicotyledonous root, the pericycle is the site of origin for lateral roots and the vascular cambium required for secondary growth.</p></div><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Statement I is false but Statement II is true",
+        "Statement I is true but Statement II is false",
+        "Both Statement I and Statement II are false"
+      ],
+      "answer": 1,
+      "explanation": "<p>Statement I is <b>false</b>: monocot stem vascular bundles are conjoint and <i>closed</i> (no cambium), not open. Statement II is <b>true</b>: dicot root pericycle initiates lateral roots and vascular cambium.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 49,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Botany",
+      "topic": "True (T) / False (F) across Statements I–IV",
+      "stem": "<p>Examine the following statements (I–IV) and select the option that correctly identifies the true (T) and false (F) statements:</p><div class='stmt-box'><p><strong>Statement I:</strong> In <em>Alstonia</em>, more than two leaves arise at each node and form a whorl.</p><p><strong>Statement II:</strong> In a cymose inflorescence, the main axis continues to grow indefinitely, and the flowers are borne laterally in an acropetal succession.</p><p><strong>Statement III:</strong> Flowers of <em>Datura</em> and Chilli show actinomorphic symmetry, whereas flowers of <em>Cassia</em> and Gulmohur show zygomorphic symmetry.</p><p><strong>Statement IV:</strong> In parietal placentation, the ovules develop on the inner wall of the ovary or on the peripheral part; the ovary is one-chambered but it becomes two-chambered due to the formation of a false septum as seen in <em>Argemone</em>.</p></div>",
+      "options": [
+        "I - T, II - T, III - F, IV - F",
+        "I - T, II - F, III - T, IV - T",
+        "I - F, II - F, III - T, IV - T",
+        "I - T, II - F, III - F, IV - T"
+      ],
+      "answer": 1,
+      "explanation": "<p>I: <i>Alstonia</i> whorled (&gt;2 leaves/node) — <b>T</b>. II: Cymose main axis grows indefinitely — <b>F</b> (limited, basipetal). III: <i>Datura</i>/Chilli actinomorphic, <i>Cassia</i>/Gulmohur zygomorphic — <b>T</b>. IV: Parietal placentation with false septum in <i>Argemone</i> — <b>T</b>.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 50,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Botany",
+      "topic": "Dicot vs. monocot stem anatomy",
+      "stem": "<p>Given below are two statements:</p><div class='stmt-box'><p><strong>Statement I:</strong> In a typical dicot stem, the ground tissue is well-differentiated into an outer cortex and a central pith. The vascular bundles are arranged in a distinct ring and are of the conjoint, collateral, and open type, indicating the potential for secondary growth.</p><p><strong>Statement II:</strong> In a monocot stem, the vascular bundles are numerous and scattered throughout the parenchymatous ground tissue. Each vascular bundle is conjoint, closed, and surrounded by a prominent sclerenchymatous bundle sheath. Phloem parenchyma is generally absent in most monocots.</p></div><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true but Statement II is false",
+        "Statement I is false but Statement II is true"
+      ],
+      "answer": 0,
+      "explanation": "<p>Both Statement I (ringed, conjoint, collateral, open bundles in dicot stem) and Statement II (scattered, conjoint, closed bundles with sclerenchymatous sheath, no phloem parenchyma in monocot stem) are accurate.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 58,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Closed vascular bundles lack",
+      "stem": "Closed vascular bundles lack:",
+      "options": [
+        "Cambium",
+        "Pith",
+        "Ground tissue",
+        "Conjuctive tissues"
+      ],
+      "answer": 0,
+      "explanation": "<p>Vascular bundles lacking <b>cambium</b> cannot form secondary tissues and are called closed (characteristic of monocots).</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 60,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Botany",
+      "topic": "Vascular tissue of typical gymnosperm (<i>Pinus</i>)",
+      "stem": "Which of the following statements correctly describes the vascular tissue of a typical gymnosperm like <em>Pinus</em>?",
+      "options": [
+        "Xylem contains prominent vessels, and phloem is composed of sieve tubes and companion cells",
+        "The main conducting elements in xylem are tracheids, and in phloem are sieve tubes",
+        "Xylem lacks vessels, and the phloem lacks both sieve tubes and companion cells",
+        "Tracheids and vessels are both present in the xylem, while phloem possesses only sieve cells and phloem parenchyma"
+      ],
+      "answer": 2,
+      "explanation": "<p>Gymnosperms lack vessels in xylem, and lack both sieve tubes and companion cells in phloem (they have albuminous cells and sieve cells).</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 62,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Commercial fibres of flax &amp; hemp",
+      "stem": "The commercial fibres of flax &amp; hemp are obtained from:",
+      "options": [
+        "Phloem",
+        "Xylem",
+        "Secondary xylem",
+        "Parenchyma"
+      ],
+      "answer": 0,
+      "explanation": "<p>Flax, hemp, and jute fibres are sclerenchymatous bast fibres obtained from <b>phloem</b>.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 69,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Suberin deposition occurs on walls of",
+      "stem": "The secondary wall material suberin is deposited on the walls of:",
+      "options": [
+        "Pericycle of stem and endodermis of root",
+        "Phellem of stem and endodermis of root",
+        "Epidermis of stem and endodermis of root",
+        "Phellogen and phelloderm"
+      ],
+      "answer": 1,
+      "explanation": "<p>Suberin (water-impermeable waxy material) is deposited in the Casparian strips of root <b>endodermis</b> and the cork (<b>phellem</b>) of stems.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 70,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Polyarch xylem is characteristic of",
+      "stem": "Polyarch xylem is a characteristic feature of:",
+      "options": [
+        "Monocot root",
+        "Dicot stem",
+        "Dicot root",
+        "Monocot stem"
+      ],
+      "answer": 0,
+      "explanation": "<p>Monocot roots typically possess more than six (polyarch) xylem bundles.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 71,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Stomatal apparatus: guard cells vs. epidermal/subsidiary cells",
+      "stem": "Observe the figure given below:",
+      "options": [
+        "The cell walls of I and IV are purely cellulosic, whereas the walls of II are heavily lignified to withstand turgor pressure",
+        "Cells I and IV are enucleated at maturity, allowing for maximum water storage, while cells II retain a prominent nucleus for metabolic control",
+        "Cells labeled II possess chloroplasts and regulate their osmotic potential for stomatal movement, whereas cells I and IV are typically achlorophyllous",
+        "Cells I and IV are parenchymatous in nature, while cells II are modified collenchyma, providing flexible support to the stomatal pore"
+      ],
+      "answer": 2,
+      "explanation": "<p>Guard cells (II) uniquely possess chloroplasts to regulate osmotic potential for stomatal opening/closing, whereas epidermal (I) and subsidiary cells (IV) lack chloroplasts.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": "./assets/img/q71.png",
+      "afterImg": "<p>The figure given above illustrates components of the epidermal tissue system. A key functional and structural distinction exists between the guard cells (II) and the surrounding epidermal (I) and subsidiary cells (IV). Based on the properties described for these cells in flowering plants, which statement correctly identifies this primary distinction?</p>"
+    },
+    {
+      "id": 73,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Cells helping fold/roll leaves in grasses",
+      "stem": "The cells which help in folding or rolling of leaves in grasses are called:",
+      "options": [
+        "Trichoblasts",
+        "Bulliform cells",
+        "Guard cells",
+        "Mucilage cells"
+      ],
+      "answer": 1,
+      "explanation": "<p>Large, empty, colourless adaxial epidermal cells called <b>bulliform cells</b> lose turgor during water stress, causing grass leaves to curl inward.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 77,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Radial conduction of water occurs via",
+      "stem": "The radial conduction of water occurs by:",
+      "options": [
+        "Xylem fibers",
+        "Vessels",
+        "Phloem fibers",
+        "Ray parenchyma cells of xylem"
+      ],
+      "answer": 3,
+      "explanation": "<p><b>Ray parenchyma cells</b> of xylem conduct water radially across the stem.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 79,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Botany",
+      "topic": "Count parenchymatous structures/cells",
+      "stem": "<p>How many structures/cells in list given below are parenchymatous:</p><ol class='stmt-list cols-2'><li><strong>(i)</strong> Epidermis</li><li><strong>(ii)</strong> Vascular rays</li><li><strong>(iii)</strong> Complimentary cells</li><li><strong>(iv)</strong> Root cap</li><li><strong>(v)</strong> Pith cells of sunflower stem</li><li><strong>(vi)</strong> Hypodermis of maize stem</li><li><strong>(vii)</strong> Hypodermis of sunflower stem</li><li><strong>(viii)</strong> Bundle sheath cells in maize stem</li></ol>",
+      "options": [
+        "Five",
+        "Three",
+        "Six",
+        "Seven"
+      ],
+      "answer": 0,
+      "explanation": "<p>Parenchymatous (5): (i) Epidermis, (ii) Vascular rays, (iii) Complementary cells, (iv) Root cap, (v) Pith of sunflower stem. (Sclerenchyma: maize hypodermis, bundle sheath; Collenchyma: sunflower hypodermis.)</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 80,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Incorrect statement on ground tissue system",
+      "stem": "Select the incorrect statement regarding ground tissue system:",
+      "options": [
+        "Ground tissue system consists of simple permanent tissues",
+        "Cortex is usually composed of parenchymatous cells",
+        "In leaves, ground tissue consists of thick-walled mesophyll",
+        "Medullary rays consists of parenchyma"
+      ],
+      "answer": 2,
+      "explanation": "<p>In leaves, ground tissue consists of <b>thin-walled</b> chloroplast-containing mesophyll cells, not thick-walled.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 83,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Exarch primary xylem occurs in",
+      "stem": "Primary xylem is of the exarch type in:",
+      "options": [
+        "All leaves",
+        "Dicot stems",
+        "All roots",
+        "Monocot stems"
+      ],
+      "answer": 2,
+      "explanation": "<p>In <b>all roots</b>, protoxylem lies toward the periphery and metaxylem toward the centre (exarch).</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 84,
+      "chapter_id": "bio_6",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Botany",
+      "topic": "Endodermis belongs to which anatomical region",
+      "stem": "The endodermis is a part of which of the following regions in an anatomy of a plant?",
+      "options": [
+        "Pericycle",
+        "Cortex",
+        "Medulla",
+        "Epidermis"
+      ],
+      "answer": 1,
+      "explanation": "<p>The endodermis is the innermost layer of the <b>cortex</b>.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    }
+  ],
+  "count": 16
+}

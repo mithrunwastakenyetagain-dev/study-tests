@@ -1,0 +1,170 @@
+{
+  "id": "phy_23",
+  "num": 23,
+  "subject": "Physics",
+  "name": "Ray Optics and Optical Instruments",
+  "questionCount": 10,
+  "count": 10,
+  "questions": [
+    {
+      "id": "phy_23_001",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026",
+      "type": "mcq",
+      "stem": "<p>Two plane mirrors are arranged at right angles to each other. A ray of light is incident on the horizontal mirror at an angle &theta; with its surface. For what value of &theta; does the ray emerge parallel to the incoming ray after reflection from the vertical mirror?</p>",
+      "options": [
+        "60&deg;",
+        "30&deg;",
+        "45&deg;",
+        "All of these"
+      ],
+      "answer": 3,
+      "explanation": "<p>For two plane mirrors inclined at an angle &alpha; to each other, a ray undergoing one reflection at each mirror suffers a net deviation independent of the angle of incidence.</p><div class=\"f-row\">&delta; = 360&deg; &minus; 2&alpha;</div><div class=\"f-row\">For &alpha; = 90&deg;: &nbsp; &delta; = 360&deg; &minus; 2 &times; 90&deg; = 180&deg;</div><p>A net deviation of 180&deg; means the emergent ray is always antiparallel (parallel in the opposite direction) to the incident ray, regardless of &theta; (for 0&deg; &lt; &theta; &lt; 90&deg;). This corner-reflector property does not restrict &theta; to 30&deg;, 45&deg;, or 60&deg; alone.</p><p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_002",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026",
+      "type": "mcq",
+      "stem": "<p>A concave mirror of focal length <em>f</em> produces a real image <em>n</em> times the size of the object. The distance of the object from the mirror is:</p>",
+      "options": [
+        "(<em>n</em> &minus; 1)<em>f</em>",
+        "(<em>n</em> + 1)<em>f</em>",
+        "<span class=\"frac\"><span class=\"num\">(<em>n</em> + 1)<em>f</em></span><span class=\"den\"><em>n</em></span></span>",
+        "<span class=\"frac\"><span class=\"num\">(<em>n</em> &minus; 1)<em>f</em></span><span class=\"den\"><em>n</em></span></span>"
+      ],
+      "answer": 2,
+      "explanation": "<p>By the Cartesian sign convention for a concave mirror forming a real, inverted image, <em>f</em> is negative, <em>u</em> is negative, and transverse magnification is <em>m</em> = &minus;<em>n</em>.</p><div class=\"f-row\"><em>m</em> = <span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\"><em>f</em> &minus; <em>u</em></span></span></div><div class=\"f-row\">&minus;<em>n</em> = <span class=\"frac\"><span class=\"num\">&minus;|<em>f</em>|</span><span class=\"den\">&minus;|<em>f</em>| &minus; (&minus;|<em>u</em>|)</span></span> = <span class=\"frac\"><span class=\"num\">&minus;|<em>f</em>|</span><span class=\"den\">|<em>u</em>| &minus; |<em>f</em>|</span></span></div><div class=\"f-row\">|<em>u</em>| &minus; |<em>f</em>| = <span class=\"frac\"><span class=\"num\">|<em>f</em>|</span><span class=\"den\"><em>n</em></span></span> &nbsp;&rArr;&nbsp; |<em>u</em>| = <span class=\"frac\"><span class=\"num\">(<em>n</em> + 1)|<em>f</em>|</span><span class=\"den\"><em>n</em></span></span></div><p>Using the trap value <em>m</em> = +<em>n</em> (virtual image) yields option (D), which corresponds to an object inside the focal point rather than forming a real image.</p><p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_003",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026",
+      "type": "mcq",
+      "stem": "<p>A 2&nbsp;cm tall object is placed at 15&nbsp;cm in front of a concave mirror of focal length 10&nbsp;cm. What is the size and nature of the image?</p>",
+      "options": [
+        "4&nbsp;cm, real",
+        "4&nbsp;cm, virtual",
+        "1&nbsp;cm, real",
+        "1&nbsp;cm, virtual"
+      ],
+      "answer": 0,
+      "explanation": "<p>Taking the pole as origin and applying the Cartesian sign convention gives <em>u</em> = &minus;15&nbsp;cm, <em>f</em> = &minus;10&nbsp;cm, and <em>h</em><sub>o</sub> = +2&nbsp;cm. Use the mirror equation to locate the image.</p><div class=\"f-row\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\"><em>v</em></span></span> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\"><em>u</em></span></span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\"><em>f</em></span></span> &nbsp;&rArr;&nbsp; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\"><em>v</em></span></span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&minus;10</span></span> &minus; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&minus;15</span></span> = <span class=\"frac\"><span class=\"num\">&minus;3 + 2</span><span class=\"den\">30</span></span> = &minus;<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">30</span></span>&nbsp;cm<sup>&minus;1</sup></div><div class=\"f-row\"><em>v</em> = &minus;30&nbsp;cm</div><div class=\"f-row\"><em>m</em> = &minus;<span class=\"frac\"><span class=\"num\"><em>v</em></span><span class=\"den\"><em>u</em></span></span> = &minus;<span class=\"frac\"><span class=\"num\">&minus;30</span><span class=\"den\">&minus;15</span></span> = &minus;2 &nbsp;&rArr;&nbsp; <em>h</em><sub>i</sub> = <em>m</em> &times; <em>h</em><sub>o</sub> = &minus;4&nbsp;cm</div><p>The negative value of <em>v</em> places the image in front of the mirror (real), and the negative height indicates an inverted image of magnitude 4&nbsp;cm. Since the object lies between <em>F</em> (10&nbsp;cm) and <em>C</em> (20&nbsp;cm), the real image must be enlarged (ruling out 1&nbsp;cm) and real (ruling out virtual).</p><p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_004",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026",
+      "type": "mcq",
+      "stem": "<p>A short linear object of length <em>L</em> lies along the principal axis of a spherical mirror of focal length <em>f</em> at a distance <em>u</em> from the mirror. Its image has an axial length <em>L</em>&prime; equal to:</p>",
+      "options": [
+        "<em>L</em>&nbsp;[<span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\"><em>u</em> &minus; <em>f</em></span></span>]<sup>1&frasl;2</sup>",
+        "<em>L</em>&nbsp;[<span class=\"frac\"><span class=\"num\"><em>u</em> + <em>f</em></span><span class=\"den\"><em>f</em></span></span>]<sup>1&frasl;2</sup>",
+        "<em>L</em>&nbsp;[<span class=\"frac\"><span class=\"num\"><em>u</em> &minus; <em>f</em></span><span class=\"den\"><em>f</em></span></span>]<sup>2</sup>",
+        "<em>L</em>&nbsp;[<span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\"><em>u</em> &minus; <em>f</em></span></span>]<sup>2</sup>"
+      ],
+      "answer": 3,
+      "explanation": "<p>For a short object lying along the principal axis, the axial (longitudinal) magnification relates small increments d<em>v</em> and d<em>u</em> obtained by differentiating the mirror equation.</p><div class=\"f-row\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\"><em>v</em></span></span> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\"><em>u</em></span></span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\"><em>f</em></span></span> &nbsp;&rArr;&nbsp; &minus;<span class=\"frac\"><span class=\"num\">d<em>v</em></span><span class=\"den\"><em>v</em><sup>2</sup></span></span> &minus; <span class=\"frac\"><span class=\"num\">d<em>u</em></span><span class=\"den\"><em>u</em><sup>2</sup></span></span> = 0</div><div class=\"f-row\">|<span class=\"frac\"><span class=\"num\">d<em>v</em></span><span class=\"den\">d<em>u</em></span></span>| = (<span class=\"frac\"><span class=\"num\"><em>v</em></span><span class=\"den\"><em>u</em></span></span>)<sup>2</sup> = (<span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\"><em>u</em> &minus; <em>f</em></span></span>)<sup>2</sup></div><div class=\"f-row\"><em>L</em>&prime; = <em>L</em>&nbsp;[<span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\"><em>u</em> &minus; <em>f</em></span></span>]<sup>2</sup></div><p>Notice the longitudinal magnification equals the square of the transverse magnification, not its square root (options A and B) or its inverse square (option C).</p><p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_005",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026",
+      "type": "mcq",
+      "stem": "<p>An object placed in front of a concave mirror at a distance of <em>x</em>&nbsp;cm from the pole gives a 3 times magnified real image. If it is moved to a distance of (<em>x</em> + 5)&nbsp;cm, the magnification of the real image becomes 2. The focal length of the mirror is:</p>",
+      "options": [
+        "15&nbsp;cm",
+        "20&nbsp;cm",
+        "25&nbsp;cm",
+        "30&nbsp;cm"
+      ],
+      "answer": 3,
+      "explanation": "<p>For a concave mirror forming a real image at magnitude distance <em>u</em> from the pole, the magnitude of magnification satisfies <em>|m|</em> = <em>f</em> divided by (<em>u</em> &minus; <em>f</em>).</p><div class=\"f-row\">First position: &nbsp; 3 = <span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\"><em>x</em> &minus; <em>f</em></span></span> &nbsp;&rArr;&nbsp; <em>x</em> &minus; <em>f</em> = <span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\">3</span></span></div><div class=\"f-row\">Second position: &nbsp; 2 = <span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\"><em>x</em> + 5 &minus; <em>f</em></span></span> &nbsp;&rArr;&nbsp; <em>x</em> + 5 &minus; <em>f</em> = <span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\">2</span></span></div><div class=\"f-row\">Subtracting: &nbsp; 5 = <span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\">2</span></span> &minus; <span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\">3</span></span> = <span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\">6</span></span> &nbsp;&rArr;&nbsp; <em>f</em> = 30&nbsp;cm</div><p>Checking back confirms <em>x</em> = 40&nbsp;cm gives 30 &divide; (40 &minus; 30) = 3, and <em>x</em> + 5 = 45&nbsp;cm gives 30 &divide; (45 &minus; 30) = 2.</p><p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_006",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026",
+      "type": "mcq",
+      "stem": "<p>A beaker contains water up to a height <em>h</em><sub>1</sub> and kerosene of height <em>h</em><sub>2</sub> above water so that the total height is (<em>h</em><sub>1</sub> + <em>h</em><sub>2</sub>). If the refractive index of water is &mu;<sub>1</sub> and that of kerosene is &mu;<sub>2</sub>, the apparent shift in the position of the bottom of the beaker when viewed normally from above is:</p>",
+      "options": [
+        "(1 &minus; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&mu;<sub>1</sub></span></span>)<em>h</em><sub>2</sub> + (1 &minus; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&mu;<sub>2</sub></span></span>)<em>h</em><sub>1</sub>",
+        "(1 + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&mu;<sub>1</sub></span></span>)<em>h</em><sub>1</sub> &minus; (1 + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&mu;<sub>2</sub></span></span>)<em>h</em><sub>2</sub>",
+        "(1 &minus; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&mu;<sub>1</sub></span></span>)<em>h</em><sub>1</sub> + (1 &minus; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&mu;<sub>2</sub></span></span>)<em>h</em><sub>2</sub>",
+        "(1 + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&mu;<sub>1</sub></span></span>)<em>h</em><sub>2</sub> &minus; (1 + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&mu;<sub>2</sub></span></span>)<em>h</em><sub>1</sub>"
+      ],
+      "answer": 2,
+      "explanation": "<p>For normal viewing through multiple immiscible liquid layers, the total apparent depth is the sum of each layer's apparent depth, and the apparent shift equals real depth minus apparent depth.</p><div class=\"f-row\"><em>d</em><sub>app</sub> = <span class=\"frac\"><span class=\"num\"><em>h</em><sub>1</sub></span><span class=\"den\">&mu;<sub>1</sub></span></span> + <span class=\"frac\"><span class=\"num\"><em>h</em><sub>2</sub></span><span class=\"den\">&mu;<sub>2</sub></span></span></div><div class=\"f-row\">&Delta;<em>d</em> = (<em>h</em><sub>1</sub> + <em>h</em><sub>2</sub>) &minus; (<span class=\"frac\"><span class=\"num\"><em>h</em><sub>1</sub></span><span class=\"den\">&mu;<sub>1</sub></span></span> + <span class=\"frac\"><span class=\"num\"><em>h</em><sub>2</sub></span><span class=\"den\">&mu;<sub>2</sub></span></span>) = (1 &minus; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&mu;<sub>1</sub></span></span>)<em>h</em><sub>1</sub> + (1 &minus; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">&mu;<sub>2</sub></span></span>)<em>h</em><sub>2</sub></div><p>Option (A) swaps the refractive indices &mu;<sub>1</sub> and &mu;<sub>2</sub> with the wrong heights, while options (B) and (D) use incorrect plus signs that would make the shift exceed the real depth.</p><p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_007",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026",
+      "type": "mcq",
+      "stem": "<p>A vessel of depth <em>x</em> is half filled with oil of refractive index &mu;<sub>1</sub>, and the other half is filled with water of refractive index &mu;<sub>2</sub>. The apparent depth of the vessel when viewed normally from above is:</p>",
+      "options": [
+        "<span class=\"frac\"><span class=\"num\"><em>x</em>(&mu;<sub>1</sub> + &mu;<sub>2</sub>)</span><span class=\"den\">2&mu;<sub>1</sub>&mu;<sub>2</sub></span></span>",
+        "<span class=\"frac\"><span class=\"num\"><em>x</em>&mu;<sub>1</sub>&mu;<sub>2</sub></span><span class=\"den\">2(&mu;<sub>1</sub> + &mu;<sub>2</sub>)</span></span>",
+        "<span class=\"frac\"><span class=\"num\"><em>x</em>&mu;<sub>1</sub>&mu;<sub>2</sub></span><span class=\"den\">&mu;<sub>1</sub> + &mu;<sub>2</sub></span></span>",
+        "<span class=\"frac\"><span class=\"num\">2<em>x</em>(&mu;<sub>1</sub> + &mu;<sub>2</sub>)</span><span class=\"den\">&mu;<sub>1</sub>&mu;<sub>2</sub></span></span>"
+      ],
+      "answer": 0,
+      "explanation": "<p>Each liquid occupies an equal real depth of half the vessel height. Add the individual apparent depths for normal incidence.</p><div class=\"f-row\"><em>d</em><sub>app</sub> = <span class=\"frac\"><span class=\"num\"><em>x</em></span><span class=\"den\">2&mu;<sub>1</sub></span></span> + <span class=\"frac\"><span class=\"num\"><em>x</em></span><span class=\"den\">2&mu;<sub>2</sub></span></span> = <span class=\"frac\"><span class=\"num\"><em>x</em></span><span class=\"den\">2</span></span>(<span class=\"frac\"><span class=\"num\">&mu;<sub>2</sub> + &mu;<sub>1</sub></span><span class=\"den\">&mu;<sub>1</sub>&mu;<sub>2</sub></span></span>) = <span class=\"frac\"><span class=\"num\"><em>x</em>(&mu;<sub>1</sub> + &mu;<sub>2</sub>)</span><span class=\"den\">2&mu;<sub>1</sub>&mu;<sub>2</sub></span></span></div><p>A quick dimensional sanity check confirms that when &mu;<sub>1</sub> = &mu;<sub>2</sub> = &mu;, the formula reduces to <em>x</em> divided by &mu;. Only option (A) satisfies this limit.</p><p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_008",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026",
+      "type": "mcq",
+      "stem": "<p>Consider a bi-convex lens and a plano-convex lens of the same glass with all curved surfaces having the same radius of curvature <em>R</em>. If <em>f</em> is the focal length of the bi-convex lens, then the focal length of the plano-convex lens is:</p>",
+      "options": [
+        "<span class=\"frac\"><span class=\"num\"><em>f</em></span><span class=\"den\">2</span></span>",
+        "<em>f</em>",
+        "2<em>f</em>",
+        "4<em>f</em>"
+      ],
+      "answer": 2,
+      "explanation": "<p>Apply the Lens Maker's formula in air for both lenses using identical refractive index &mu; and radius magnitude <em>R</em>.</p><div class=\"f-row\">Bi-convex (<em>R</em><sub>1</sub> = +<em>R</em>, <em>R</em><sub>2</sub> = &minus;<em>R</em>): &nbsp; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\"><em>f</em></span></span> = (&mu; &minus; 1)(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\"><em>R</em></span></span>)</div><div class=\"f-row\">Plano-convex (<em>R</em><sub>1</sub> = +<em>R</em>, <em>R</em><sub>2</sub> = &infin;): &nbsp; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\"><em>f</em><sub>p</sub></span></span> = (&mu; &minus; 1)(<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\"><em>R</em></span></span>)</div><div class=\"f-row\"><span class=\"frac\"><span class=\"num\"><em>f</em><sub>p</sub></span><span class=\"den\"><em>f</em></span></span> = 2 &nbsp;&rArr;&nbsp; <em>f</em><sub>p</sub> = 2<em>f</em></div><p>Because one surface of the plano-convex lens is flat (zero power), its optical power is halved and its focal length doubles to 2<em>f</em>.</p><p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_009",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05",
+      "type": "mcq",
+      "stem": "<p>The angles of incidence and emergence of a light ray passing through a prism of refracting angle <em>A</em> are <em>i</em> and <em>e</em> respectively. The total deviation produced by the prism is:</p>",
+      "options": [
+        "<em>i</em> + <em>e</em> + <em>A</em>",
+        "<em>i</em> + <em>e</em> &minus; <em>A</em>",
+        "<em>i</em> + <em>e</em> &minus; 2<em>A</em>",
+        "<em>i</em> + <em>e</em> + 2<em>A</em>"
+      ],
+      "answer": 1,
+      "explanation": "<p>At the first refracting face the deviation is (<em>i</em> &minus; <em>r</em><sub>1</sub>), and at the second face it is (<em>e</em> &minus; <em>r</em><sub>2</sub>), both in the same rotational sense toward the base of the prism.</p><div class=\"f-row\">&delta; = (<em>i</em> &minus; <em>r</em><sub>1</sub>) + (<em>e</em> &minus; <em>r</em><sub>2</sub>) = <em>i</em> + <em>e</em> &minus; (<em>r</em><sub>1</sub> + <em>r</em><sub>2</sub>)</div><div class=\"f-row\">Since <em>r</em><sub>1</sub> + <em>r</em><sub>2</sub> = <em>A</em>: &nbsp; &delta; = <em>i</em> + <em>e</em> &minus; <em>A</em></div><p>The factor 2<em>A</em> appears in thin-prism approximations only for mirrors, not for refraction through a prism.</p><p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_010",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05",
+      "type": "mcq",
+      "stem": "<p>Two plane mirrors are inclined to each other at an angle &theta; such that a ray of light incident on the first mirror (<em>M</em><sub>1</sub>) parallel to the second mirror (<em>M</em><sub>2</sub>) is finally reflected from <em>M</em><sub>2</sub> parallel to <em>M</em><sub>1</sub>. The angle &theta; between the two mirrors is:</p>",
+      "options": [
+        "45&deg;",
+        "60&deg;",
+        "75&deg;",
+        "90&deg;"
+      ],
+      "answer": 1,
+      "explanation": "<p>Use corresponding angles along the parallel lines and the law of reflection at both mirrors.</p><div class=\"f-row\">Ray parallel to <em>M</em><sub>2</sub> makes glancing angle &theta; with <em>M</em><sub>1</sub> &nbsp;&rArr;&nbsp; reflected ray also makes angle &theta; with <em>M</em><sub>1</sub></div><div class=\"f-row\">In the triangle formed by the two mirrors and the ray between them: &nbsp; &theta; + &theta; + &theta; = 180&deg;</div><div class=\"f-row\">3&theta; = 180&deg; &nbsp;&rArr;&nbsp; &theta; = 60&deg;</div><p>Checking with the standard deviation formula confirms &delta; = 360&deg; &minus; 2(60&deg;) = 240&deg;, which matches a ray turned through 180&deg; + 60&deg; = 240&deg;.</p><p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    }
+  ]
+}

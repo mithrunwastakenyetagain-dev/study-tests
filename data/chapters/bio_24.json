@@ -1,0 +1,762 @@
+{
+  "id": "bio_24",
+  "num": 24,
+  "subject": "Biology",
+  "name": "Molecular Basis of Inheritance",
+  "questionCount": 47,
+  "count": 47,
+  "questions": [
+    {
+      "id": "bio_24_001",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Find the nucleotide sequence of the mRNA which codes for the sequence of amino acids 'Met - Leu - Val - Arg - Ala' and choose the correct option from below:</p>",
+      "options": [
+        "AUG – GAU – GAA – UAU – UGU",
+        "AUG – GAU – GAA – CGU – GCC",
+        "AUG – CUA – GUG – UAU – UGU",
+        "AUG – CUA – GUG – CGU – GCC"
+      ],
+      "answer": 3,
+      "explanation": "<p>To determine the mRNA sequence for the polypeptide chain 'Met - Leu - Val - Arg - Ala', the corresponding codons for each amino acid should be identified. The codon for Methionine (Met) is the start codon, AUG. Among the options, a codon for Leucine (Leu) is CUA. A codon for Valine (Val) is GUG. A codon for Arginine (Arg) is CGU. A codon for Alanine (Ala) is GCC. Assembling these codons in order gives the mRNA sequence: AUG – CUA – GUG – CGU – GCC. Therefore, the correct option is D.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_002",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>AATTCGATACGATA sequence in a chromosome of human repeats 15 times. Due to mutation, one of the repeat mutates into AATTCGATACGTTA. This change is called:</p>",
+      "options": [
+        "SNP",
+        "STP",
+        "VNTR",
+        "ISR"
+      ],
+      "answer": 0,
+      "explanation": "<p>In a mutated sequence, there is single nucleotide replaced. 'A' is replaced by 'T' in mutated sequence. Such single nucleotide mutations are termed as Single Nucleotide Polymorphisms or SNPs. Such type of mutation where purine is repleaced by pyrimidine or pyrimidine is replaced by purine, is termed as transversion mutation. In transition mutation, one purine is replaced by another purine and pyrimidine by another pyrimidine.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_003",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Shape of tobacco mosaic virus is:</p>",
+      "options": [
+        "Comma shaped",
+        "Spherical shaped",
+        "Rod-shaped",
+        "Spiral shaped"
+      ],
+      "answer": 2,
+      "explanation": "<p>Tobacco Mosaic Virus or TMV is a rod-shpaed, single- stranded RNA virus which infects the plants.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_004",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "statement",
+      "stem": "<p>Given below are two statements: Statement I: During the process of protein synthesis, the ribosome moves from codon to codon along the mRNA. The initiation of this process typically occurs when the ribosome binds to the start codon (AUG). Statement II: In the lac operon model, lactose acts as the inducer which binds directly to the operator region, thereby allowing RNA polymerase access to the promoter and initiating transcription. In the light of the above statements, choose the most appropriate answer from the options given below:</p>",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct"
+      ],
+      "answer": 2,
+      "explanation": "<p>Statement I correctly describes the mechanism of translation, where the ribosome translocates along the mRNA from one codon to the next, beginning at the AUG start codon. This statement is correct. Statement II concerns the lac operon. In this system, the inducer (allolactose) binds to the repressor protein, not directly to the operator region. This binding inactivates the repressor, preventing it from binding to the operator and thus allowing transcription to proceed. Since the statement claims the inducer binds to the operator, it is incorrect. Thus, Statement I is correct, but Statement II is incorrect. The correct option is C.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_005",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Identify the incorrect statement from the following:</p>",
+      "options": [
+        "There are no transfer RNAs for stop codons",
+        "In actual structure, the transfer RNA looks like a clover leaf",
+        "tRNAs are specific for each amino acid",
+        "Amino acids has no structural specialities to read the code uniquely"
+      ],
+      "answer": 1,
+      "explanation": "<p>Statement B is incorrect. Francis Crick proposed that there has to be a mechanism to read the code and also to link it to the amino acids, because amino acids have no structural specialities to read the code uniquely. tRNAs are specific for each amino acid. For initiation, there is another specific tRNA that is referred to as initiator tRNA. There are no tRNAs for stop codons. The secondary structure of tRNA can be depicted like a clover-leaf or inverted L shaped. In actual structure, the tRNA is a compact molecule which looks like inverted L.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_006",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Carefully observe the following diagram which represents a transcription unit: Based on the conventions shown in the diagram, if the sequence of the template strand in the structural gene is 3'-TACCGGATGCAT-5', which of the following represents the sequence and polarity of the corresponding primary transcript and the coding strand? Primary Transcript: 5'-UACCGGAUGCAU-3'</p>",
+      "options": [
+        "Coding Strand: 5'-TACCGGATGCAT-3'",
+        "Primary Transcript: 5'-ATGGCCTACGTA-3' Coding Strand: 5'-AUGGCCUACGUA-3'",
+        "Primary Transcript: 3'-AUGGCCUACGUA-5' Coding Strand: 3'-TACCGGATGCAT-5'",
+        "Primary Transcript: 5'-AUGGCCUACGUA-3' Coding Strand: 5'-ATGGCCTACGTA-3'"
+      ],
+      "answer": 3,
+      "explanation": "<p>In transcription, the RNA polymerase synthesizes a primary transcript that is complementary and antiparallel to the template strand. The coding strand is, by convention, the DNA strand that has the same sequence and polarity as the RNA transcript, with the exception of thymine (T) in DNA being replaced by uracil (U) in RNA. Given the template strand: 3'-TACCGGATGCAT-5' The coding strand is complementary and antiparallel to the template strand. Its sequence is determined by the base pairing rules (A with T, G with C): Coding Strand: 5'-ATGGCCTACGTA-3' The primary transcript is synthesized from the template strand. RNA polymerase reads the template in the 3' → 5' direction and synthesizes the RNA in the 5' → 3' direction. The resulting RNA sequence is complementary to the template strand (A pairs with U, G pairs with C): Primary Transcript: 5'-AUGGCCUACGUA-3' Therefore, the correct pair is as shown in option D: Primary Transcript: 5'-AUGGCCUACGUA-3' Coding Strand: 5'-ATGGCCTACGTA-3'</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_24_006.png"
+    },
+    {
+      "id": "bio_24_007",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Which one of the following molecule is NOT needed during translation in protein synthesis?</p>",
+      "options": [
+        "m-RNA",
+        "DNA",
+        "r-RNA",
+        "t-RNA"
+      ],
+      "answer": 1,
+      "explanation": "<p>The correct option is B. Protein synthesis is partitioned into transcription and translation. Translation is the cytoplasmic process where the genetic information in m-RNA is decoded to build a polypeptide chain. This mechanism fundamentally requires m-RNA as the template, t- RNA as the amino acid carrier, and r-RNA as the structural and catalytic component of the ribosome. While DNA is essential for the preceding transcription phase to generate these RNA species, it does not participate directly in the translation process itself. Therefore, DNA is not needed during the actual assembly of proteins from amino acids.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_008",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Identity the INCORRECT statement with reference to regulation of gene expression: It is the metabolic or physiological or environmental</p>",
+      "options": [
+        "conditions that regulate expression of genes",
+        "The development of embryo is coordinated by several sets of genes",
+        "Polypeptide chain is formed as a result of gene expression",
+        "It is a single step process by which a gene is regulated and its product is synthesized"
+      ],
+      "answer": 3,
+      "explanation": "<p>The incorrect statement is D. Regulation of gene expression is a multi-level mechanism rather than a single-step process. In eukaryotes, control is exerted at several distinct stages: the transcriptional level (formation of primary transcript), the processing level (regulation of splicing), the transport of mRNA from the nucleus to the cytoplasm, and the translational level. While metabolic, physiological, and environmental conditions trigger the need for a gene product, the actual synthesis of a polypeptide is the result of these coordinated regulatory steps. Consequently, defining the entire process as a \"single step\" is biologically inaccurate.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_009",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>A segment of a eukaryotic gene's coding strand is shown below. It contains one intron, and the consensus splice sites are marked by '/'. The promoter is located upstream (to the left) of the sequence shown: 5'-...AGCT ATG GCC TTA GCT / GT AAG... ...TTC AG / GGC AAT TGA CCT...-3' A point mutation occurs, causing the insertion of a single Guanine (G) nucleotide immediately after the start codon (ATG). Assuming transcription, splicing, and translation proceed, what is the most likely consequence for the resulting polypeptide? The resulting polypeptide will be truncated due to the formation of a premature stop codon in the new</p>",
+      "options": [
+        "reading frame",
+        "The polypeptide will have a single amino acid substitution (Ala → Gly) but will otherwise be identical in length and function to the wild type",
+        "The mutation will be silent because it occurs in the first exon, and the protein will remain unchanged",
+        "A frameshift will alter the amino acid sequence downstream of the mutation, causing a read- through of the original stop codon and resulting in a longer, non-functional protein"
+      ],
+      "answer": 3,
+      "explanation": "<p>The correct option is D. The insertion of a single Guanine (G) nucleotide immediately after the start codon (ATG) causes a frameshift mutation. The reading frame of the ribosome is shifted by one base. The coding sequence after splicing the intron is shown below: Wild-type DNA sequence: 5'-...ATG GCC TTA GCT GGC AAT TGA...-3' Wild-type codons: 'ATG' | 'GCC' | 'TTA' | 'GCT' | 'GGC' | 'AAT' | 'TGA' (Stop) Now, the sequence with the G insertion is shown below: Mutated DNA sequence: 5'-...ATG G GCC TTA GCT GGC AAT TGA...-3' Mutated codons: 'ATG' | 'GGC' | 'CTT' | 'AGC' | 'TGG' | 'CAA' | 'TTG'... The frameshift alters every codon downstream of the mutation. Crucially, the original stop codon TGA is no longer read as a stop signal. Instead, it is now part of the codons 'TTG' and 'ACC' in the new reading frame. This results in translational read-through, where the ribosome continues adding amino acids past the original termination point, leading to a longer, non- functional polypeptide with a completely different C- terminal sequence.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_010",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "statement",
+      "stem": "<p>Given below are two statements: Statement I: RNA being unstable, mutates at a faster rate. Statement II: RNA can directly code for synthesis of proteins hence can easily express the characters. In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        "Statement I is correct but Statement II is false",
+        "Statement I is incorrect but Statement II is true",
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false"
+      ],
+      "answer": 2,
+      "explanation": "<p>Statement I is correct because the presence of the 2'- OH group in the ribose sugar of RNA makes it chemically reactive and unstable. This chemical instability results in RNA mutating at a much faster rate compared to the more stable DNA. Statement II is also correct as RNA, specifically messenger RNA (mRNA), can be directly translated into proteins by ribosomes. While DNA requires transcription into RNA to express genetic information, RNA molecules can directly participate in protein synthesis, facilitating the expression of characters more easily. Conclusion: Both Statement I and Statement II are true. Correct Option is C.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_011",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "assertion_reason",
+      "stem": "<p>Read the following statements (assertion-A and reason- R) and select the correct option. A: The sugar-phosphate backbone of the two strands of a dsDNA has antiparallel polarity. R: The phosphodiester bonds in one strand runs from 3'-carbon of one nucleotide to a 5'-carbon of adjacent nucleotide, whereas in the complementary strand runs form 5'-carbon of one nucleotide to a 3'-carbon of adjacent nucleotide in both chains are analysed in the same direction. Both A and R are true and R is correct explanation</p>",
+      "options": [
+        "of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "Both A and R are false statements"
+      ],
+      "answer": 0,
+      "explanation": "<p>Both A and R are true and R is correct explanation of A. Two nucleotides are linked through 3'-5' phosphodiester linkage to form a dinucleotide. More nucleotides can be joined in such a manner to form a Solutions to polynucleotide chain. A polymer thus formed has at one end a free phosphate moiety at 5' -end of sugar, which is referred to as 5’-end of polynucleotide chain. Similarly, at the other end of the polymer the sugar has a free OH of 3'C group which is referred to as 3' -end of the polynucleotide chain. The backbone of a polynucleotide chain is formed due to sugar and phosphates. The nitrogenous bases linked to sugar moiety project from the backbone. The two chains of DNA thus have anti-parallel polarity. It means, if one chain has the polarity 5' → 3', the other has 3' → 5'. This is because, in one of the chains 3'- carbon of one nucleotide is linked to a 5'-carbon of adjacent nucleotide and in the other chain, 5'-carbon of one nucleotide is linked to a 3'-carbon of adjacent nucleotide. This holds true if both the chains are analysed from top to bottom or from bottom to top. In 5' → 3' direction, in both strands, the hydroxyl group on the 5'-carbon froms an ester bond with the hydroxyl group located on the 3'-carbon of the next nucleotide.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_012",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>For the mRNA sequence 5' AUGUUCGCACUGGUAUAG 3', which of the following changes will preserve the reading frame of the transcript?</p>",
+      "options": [
+        "Deletion of U at the 5th position",
+        "Insertion of G after the 9th position",
+        "Deletion of U at the 2nd position and G at the 3rd position",
+        "Insertion of the codon AAA between the 6th and 7th nucleotides"
+      ],
+      "answer": 3,
+      "explanation": "<p>The genetic code is read in non-overlapping triplets of nucleotides called codons. To preserve the reading frame, the total number of nucleotides inserted or deleted must be a multiple of three. The original mRNA sequence is translated in the following reading frame: 5' (AUG) (UUC) (GCA) (CUG) (GUA) (UAG) 3' A deletion of a single nucleotide (Option A), an insertion of a single nucleotide (Option B), or a deletion of two nucleotides (Option C) are not multiples of three. These mutations cause a frameshift, altering the identity of all downstream codons and corrupting the genetic message. The insertion of a codon, which consists of three nucleotides (Option D), adds a new amino acid to the polypeptide chain but does not alter the reading frame for any of the subsequent codons. The resulting sequence is read as: 5' (AUG) (UUC) (AAA) (GCA) (CUG) (GUA) (UAG) 3' Thus, the only mutation that preserves the reading frame is the insertion of a complete codon.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_013",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Length of DNA in E. coli is:</p>",
+      "options": [
+        "2.2&nbsp;m",
+        "1.36&nbsp;mm",
+        "1.36&nbsp;m",
+        "3.4&nbsp;m"
+      ],
+      "answer": 1,
+      "explanation": "<p>Taken the distance between two consecutive base pairs as 0.34&nbsp;nm (0.34×10–9&nbsp;m), if the length of DNA double helix in a typical mammalian cell is calculated (simply by multiplying the total number of bp with distance between two consecutive bp, that is, 6.6 × 109&nbsp;bp × 0.34 × 10-9m/bp), it comes out to be approximately 2.2 metres. Similarly, in E. coli, the length of DNA is 1.36&nbsp;mm. 4.6 × 106 × 0.34mm = 1.36mm.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_014",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Which of the following statements is incorrect regarding the components of the structure shown in the figure below? The structure labelled III is a core of eight histone molecules that are rich in basic amino acids like</p>",
+      "options": [
+        "lysine and arginine",
+        "The protein labelled II is not a part of the core octamer and functions to seal the DNA wrap",
+        "The thread-like structure I consists of 200 base pairs in a typical structure shown in the figure",
+        "The overall charge of the structure labelled III is negative, which helps in its association with the structure labelled I"
+      ],
+      "answer": 3,
+      "explanation": "<p>The figure displays a nucleosome, the fundamental repeating unit of chromatin. The components are labelled as: I (DNA), II (H1 linker histone), and III (histone octamer core). The histone octamer (III) is a protein complex rich in basic amino acids like lysine and arginine. At physiological pH, the side chains of these amino acids are positively charged. This gives the histone octamer a net positive charge. The DNA molecule (I) has a sugar-phosphate backbone, which imparts a net negative charge to the molecule. The strong electrostatic attraction between the positively charged histone octamer and the negatively charged DNA is what facilitates the wrapping of DNA around the core, forming the nucleosome. Statement D asserts that the histone octamer (III) has an overall negative charge. This is incorrect. As explained, the histone octamer is positively charged, which is essential for its interaction with the negatively charged DNA. The other statements are correct descriptions of the nucleosome structure.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_24_014.png"
+    },
+    {
+      "id": "bio_24_015",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Arrange the below given steps of DNA fingerprinting in sequence by selecting the appropriate option: I. Digestion of DNA by restriction endonucleases II. Autoradiography III. Blotting of DNA fragments to nitrocellulose membrane IV. Isolation of DNA V. Separation of DNA fragments by electrophoresis</p>",
+      "options": [
+        "I, V, IV, III, II",
+        "V, I, IV, II, III",
+        "IV, I, V, III, II",
+        "III, II, I, V, IV"
+      ],
+      "answer": 2,
+      "explanation": "<p>The procedural sequence for DNA fingerprinting follows the logical progression of molecular biology techniques from sample preparation to final detection: IV. Isolation of DNA I. Digestion of DNA by restriction endonucleases V. Separation of DNA fragments by electrophoresis III. Blotting of DNA fragments to nitrocellulose membrane II. Autoradiography This chronological order ensures that the genetic material is extracted, fragmented, sorted by size, transferred to a stable medium, and finally visualized. The correct sequence is IV, I, V, III, II. Correct Option is C.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_016",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>One of the following is true with respect to AUG:</p>",
+      "options": [
+        "It codes for methionine only",
+        "It is also an initiation codon",
+        "It codes for methionine in both prokaryotes and eukaryotes",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "<p>AUG is a triplet codon which has dual functions. It codes for Methionine (met) in both prokaryotes and eukaryotes and it also act as initiator codon. The process of translation begins from AUG on mRNA and hence it is also called as start codon.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_017",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>After how much time, a total of 30 normal DNA (14N) molecules will be produced in E. coli?</p>",
+      "options": [
+        "100&nbsp;minutes",
+        "80&nbsp;minutes",
+        "120&nbsp;minutes",
+        "60&nbsp;minutes"
+      ],
+      "answer": 0,
+      "explanation": "<p>E. coli divides in 20&nbsp;minutes. After 20&nbsp;minutes, there would be 2 DNA molecules (of two cells) both of which would be hybrid. After next 20&nbsp;minutes, i.e. after 40&nbsp;minutes, there would be 4 DNA molecules of which 2 would be normal (14N) and two hybrid. After 60&nbsp;minutes, there would be 6 normal and two hybrid DNA molecules. After next 20&nbsp;minutes i.e. after 80&nbsp;minutes, 16 DNA molecules of which two would be hybrid and 14 would be normal. After 100&nbsp;minutes, there would be 32 DNA molecules of which 2 would be hybrid and 30 would be normal.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_018",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>In bacteria, the process of transcription and translation is coupled, because: There is no seperation of cytosol and nuclear</p>",
+      "options": [
+        "material",
+        "Ribosome is attached to nuclear envelope",
+        "There is no energy requirement",
+        "There is no cytoplasm"
+      ],
+      "answer": 0,
+      "explanation": "<p>In bacteria, because of the absence of nucleus, here DNA or its genetic material present freely inside cytoplasm. In bacteria, since the mRNA does not require any processing to become active, and also since transcription and translation take place in the same compartment (there is no separation of cytosol and nucleus in bacteria), many times the translation can begin much before the mRNA is fully transcribed. Consequently, the transcription and translation can be coupled in bacteria.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_019",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>If DNA contained sulphur instead of phosphorus and proteins contained phosphorus instead of sulfur, what would have been the outcome of Hershey and Chase experiment?</p>",
+      "options": [
+        "No radioactive sulfur in bacterial cells",
+        "Both radioactive sulfur and phosphorus in bacterial cells",
+        "Radioactive sulfur in bacterial cells",
+        "Radioactive phosphorus in bacterial cells"
+      ],
+      "answer": 2,
+      "explanation": "<p>The Hershey and Chase experiment demonstrated that DNA is the genetic material. This was shown by labeling the DNA of bacteriophages with radioactive phosphorus (32P) and the protein coat with radioactive sulfur (35S). Since only the genetic material enters the host bacterium during infection, they found 32P inside the infected bacterial cells. In the hypothetical scenario presented, the elemental compositions are reversed: DNA contains sulfur and protein contains phosphorus. To trace the molecules, one would now label DNA with radioactive sulfur (35S) and the protein coat with radioactive phosphorus (32P). The mechanism of infection, however, remains unchanged; the phage injects its DNA into the bacterium. Therefore, under these new conditions, the 35S-labeled DNA would enter the bacterial cells. The result of the experiment would be the presence of radioactive sulfur in the bacterial cells. Thus, the correct option is C.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_020",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "statement",
+      "stem": "<p>Given below are two statements: Statement I: In prokaryotes, the positively charged DNA is held together with negatively charged proteins in nucleoid. Statement II: In Eukaryotes, the negatively charged DNA is wrapped around the positively charged proteins to form nucleosome. In the light of above statements, choose the correct option given below:</p>",
+      "options": [
+        "Both statement I and statement II are correct",
+        "Both statement I and statement II are incorrect",
+        "Statement I is correct but statement II is incorrect",
+        "Statement I is incorrect but statement II is correct"
+      ],
+      "answer": 3,
+      "explanation": "<p>Statement I is incorrect because DNA is inherently a negatively charged molecule due to the phosphate groups in its sugar-phosphate backbone. In prokaryotes, this negatively charged DNA is organized within the nucleoid through associations with proteins that carry a positive charge. Statement II is correct. In eukaryotes, the packaging of the genome involves wrapping the negatively charged DNA around an octamer of positively charged histone proteins to form the fundamental repeating unit known as the nucleosome. Solutions to Statement I is incorrect, but Statement II is correct. Correct Option is D.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_021",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "statement",
+      "stem": "<p>Compare the statements A and B: Statement A: RNA produced during transcription in eukaryotic cells cannot be straight away used in photosynthesis. Statement B: RNA splicing phenomena helps in the removal of exons. Choose the correct description:</p>",
+      "options": [
+        "Both the statements A and B are correct",
+        "Both the statements A and B are wrong",
+        "Statement A is wrong and B is correct",
+        "Statement A is correct and B is wrong"
+      ],
+      "answer": 3,
+      "explanation": "<p>Statement A posits that RNA produced during transcription in eukaryotes is not immediately used in photosynthesis. Eukaryotic transcription first produces a primary transcript (pre-mRNA), which must undergo post-transcriptional processing— including splicing, 5' capping, and 3' polyadenylation— to become mature mRNA. Only this mature mRNA can be translated into the proteins, such as the enzymes required for photosynthesis. Therefore, the initial RNA transcript is indeed not used \"straight away.\" This statement is correct. Statement B claims that RNA splicing removes exons. This is incorrect. RNA splicing is the process by which non-coding regions called introns are removed from the pre-mRNA, and the coding regions, called exons, are joined together to form the continuous coding sequence of the mature mRNA. Consequently, Statement A is correct, and Statement B is wrong. The correct option is D.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_022",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>A hypothetical mRNA molecule from a eukaryotic cell is found to be 2000 nucleotides long, including the start codon (AUG) and a stop codon (UAG). This mRNA undergoes translation to form a polypeptide chain. It is experimentally determined that the 25th codon from the 5' end has mutated from CUG (Leucine) to UAA (Stop codon), and the process of splicing had earlier removed a single intron of 500 nucleotides from the primary transcript. Assuming the ribosome successfully initiates translation, what would be the approximate number of amino acids in the final functional polypeptide synthesized?</p>",
+      "options": [
+        "666",
+        "499",
+        "24",
+        "25"
+      ],
+      "answer": 2,
+      "explanation": "<p>Translation of the mRNA begins at the start codon (AUG) and proceeds along the nucleotide sequence. The problem states that the 25th codon has mutated from one coding for an amino acid (CUG) to a stop codon (UAA). When the ribosome encounters this 25th codon, it will recognize it as a signal to terminate translation. The stop codon itself does not code for an amino acid. Therefore, the polypeptide chain will only contain the amino acids coded by the codons preceding the stop codon. This means that codons 1 through 24 are successfully translated. The number of amino acids in the resulting polypeptide is therefore 24. The total length of the mRNA (2000 nucleotides) and the size of the removed intron have no direct effect on the outcome in the present case, as the translation process is cut short by the mutation. The number of amino acids = (Position of stop codon) - 1 = 25 - 1 = 24. Correct option is C.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_023",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>The Human Genome Project formally began in i and was completed in ii :</p>",
+      "options": [
+        "i - 1908; ii - 2001",
+        "i - 1993; ii - 2000",
+        "i - 1995; ii - 2005",
+        "i - 1990; ii - 2003"
+      ],
+      "answer": 3,
+      "explanation": "<p>The Human Genome Project (HGP) was a 13-year international research effort aimed at sequencing the entire human genome. The project officially launched in October 1990 and reached its formal completion in April 2003. Based on the historical timeline of the project: i = 1990 and ii = 2003. The correct choice is Option D.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_024",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Regulation of lac operon by repressor is referred to as ..........</p>",
+      "options": [
+        "Positive regulation",
+        "Negative regulation",
+        "Repressive regulation",
+        "Suppressive regulation"
+      ],
+      "answer": 1,
+      "explanation": "<p>The repressor of the operon is synthesised (all-the- time – constitutively) from the i-gene. The repressor protein binds to the operator region of the operon and prevents RNA polymerase from transcribing the operon. In the presence of an inducer, such as lactose or allolactose, the repressor is inactivated by interaction with the inducer. This allows RNA polymerase to access the promoter and transcription proceeds. Solutions to Regulation of lac operon by repressor is referred to as negative regulation.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_025",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>The codons on mRNA are: CAU - CCU - AAA - CUG Identify the correct sequence of amino acids:</p>",
+      "options": [
+        "His - Pro - Lys - Leu",
+        "Pro - His - Lys - Leu",
+        "His - Pro - Leu - Lys",
+        "Pro - Leu - Lys - His"
+      ],
+      "answer": 0,
+      "explanation": "<p>To determine the amino acid sequence from the given mRNA codons, the standard genetic code must be used to translate each triplet. The mRNA sequence is 5' - CAU - CCU - AAA - CUG - 3'. The codon CAU codes for the amino acid Histidine (His). The codon CCU codes for the amino acid Proline (Pro). The codon AAA codes for the amino acid Lysine (Lys). The codon CUG codes for the amino acid Leucine (Leu). Therefore, the resulting sequence of amino acids is His - Pro - Lys - Leu. The correct option is A.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_026",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "assertion_reason",
+      "stem": "<p>Read the following statements (assertion-A and reason- R) and select the correct option: A: Both strands of DNA are complementary which does not mean identical. R: If both strands act as a template, they would code for RNA molecule with same sequences. Both A and R are true and R is correct explanation</p>",
+      "options": [
+        "of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "Both A and R are false statements"
+      ],
+      "answer": 2,
+      "explanation": "<p>A is true but R is false. Both strands are DNA are complimentary. This means that there is complimentary base pairing between two strands of DNA. Adenine pairs with thymine and cytosine pairs with guanine. Hence, two DNA strands are not identical but from the sequence of one strand, the sequence of nucleotides on the other strand can be deduced. If both strands of DNA act as a template, they would code for RNA molecule with different sequences due to their complimentary nature. In turn, if the complimentary RNAs code for proteins, the sequence of amino acids in the proteins would be different. Hence, one segment of the DNA would be coding for two different proteins, and this would complicate the genetic information transfer machinery. Secondly, the two RNA molecules if produced simultaneously would be complementary to each other, hence would form a double stranded RNA. This would prevent RNA from being translated into protein and the exercise of transcription would become a futile one.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_027",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Proteins cannot act as genetic material because:</p>",
+      "options": [
+        "It is not a macromolecule",
+        "It is chemically highly unstable",
+        "It cannot generate its own replica",
+        "None of these"
+      ],
+      "answer": 2,
+      "explanation": "<p>A molecule that can act as a genetic material must fulfill certain criteria. It should be able to generate its replica through a process of replication. It should be chemically and structurally stable. It should provide the scope for slow changes i.e. mutations that are required for evolution. It should be able to express itself in the form of 'Mendelian Characters’. Because of rule of base pairing and complementarity, both the nucleic acids (DNA and RNA) have the ability to direct their duplications. The other molecules in the living system, such as proteins fail to fulfill first criteria itself and hence cannot act as genetic material.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_028",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Human Genome Project was completed in:</p>",
+      "options": [
+        "2005",
+        "2004",
+        "2003",
+        "2002"
+      ],
+      "answer": 2,
+      "explanation": "<p>With the establishment of genetic engineering techniques where it was possible to isolate and clone any piece of DNA and availability of simple and fast techniques for determining DNA sequences, a very ambitious project of sequencing human genome was launched in the year 1990. The Human Genome Project was a 13–year project coordinated by the U.S. Department of Energy and the National Institute of Health. During the early years of the HGP, the Wellcome Trust (U.K.) became a major partner; additional contributions came from Japan, France, Germany, China and others. The project was completed in 2003.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_029",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>The mRNA has Untranslated Regions (UTRs):</p>",
+      "options": [
+        "At 3'-end beyond terminator codon",
+        "At 5-end before AUG",
+        "At both 3'-end and 5'-end beyond terminator codon and before AUG, respectively",
+        "AUG and terminator codon flank the UTR"
+      ],
+      "answer": 2,
+      "explanation": "<p>The mRNA has Untranslated Regions (UTRs) at both 3'-end and 5'-end beyond terminator codon and before AUG, respectively. A translational unit in mRNA is the sequence of RNA that is flanked by the start codon (AUG) and the stop codon and codes for a polypeptide. An mRNA also has some additional sequences that are not translated Solutions to and are referred as untranslated regions (UTR). The UTRs are present at both 5'-end (before start codon) and at 3'-end (after stop codon). They are required for efficient translation process.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_030",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Which of following amino acid has maximum codons in genetic code?</p>",
+      "options": [
+        "Leu",
+        "Met",
+        "Ala",
+        "Phe"
+      ],
+      "answer": 0,
+      "explanation": "<p>Leucine (Leu) is coded by six codons (UUA, UUG, CUU, CUC, CUA and CUG). Methionine (Met) has only one codon i.e. start codon AUG. Alanine (Ala) is coded by four codons (GCU, GCC, GCA and GCG). Phenylalanine (Phe) is coded by two codons, UUU and UUC.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_031",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "assertion_reason",
+      "stem": "<p>Read the following statements (assertion-A and reason- R) and select the correct option. A: In eukaryotes, replication and transcription occur in the nucleus but translation occurs in the cytoplasm. R: mRNA is transferred from the nucleus into the cytoplasm where ribosomes and amino acids are available for protein synthesis. Both A and R are true and R is correct explanation</p>",
+      "options": [
+        "of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "Both A and R are false statements"
+      ],
+      "answer": 0,
+      "explanation": "<p>Both A and R are true and R is correct explanation of A. In prokaryotes, transcription and translation can occur simultaneously in the same cellular compartment. This is because, in prokaryotes, there is no definite nucleus and the RNA formed during transcription does not require post-transcriptional modification. In case of eukaryotes, the process of transcription occurs in the nucleus and the RNA formed is termed as hetergenous nuclear RNA or hnRNA. This RNA has both introns and exons of the structureal gene represented in it. This hnRNA undergoes intron splicing, 3' poly-A tailing and 5' G-capping during post transcriptional modification in the nucleus. The mature mRNA is now transported from nucleus to cytoplasm through nuclear pore for the process of translation. The complete ribosomes and amino acids are present in the cytoplasm for the process of translation of the mature mRNA.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_032",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Recall the schematic structure of a transcription unit. Consider a hypothetical gene where the sequence of the template strand between the start and stop points of transcription is: 3' - TAC CTT GCG ATC - 5' What would be the most likely outcome when this gene is expressed? A partial genetic code table is given below for reference: AUG: Methionine AAG: Lysine CGC: Arginine UAG: Stop GAA: Glutamic acid</p>",
+      "options": [
+        "A polypeptide chain with the sequence: Met-Lys-Arg",
+        "A polypeptide chain with the sequence: Met-Glu-Arg",
+        "The process would terminate after the synthesis of a single amino acid, Methionine",
+        "Transcription would not produce a functional mRNA, as the start codon is on the wrong strand"
+      ],
+      "answer": 1,
+      "explanation": "<p>To determine the product of gene expression, the template DNA strand is first transcribed into mRNA by complementary base pairing in the 5' → 3' direction: Template DNA (3'→ 5'): 3' - TAC CTT GCG ATC - 5' mRNA Sequence (5' → 3'): 5' - AUG GAA CGC UAG - 3' The resulting mRNA is then translated into a polypeptide sequence based on the genetic code: AUG → Methionine (Met) GAA → Glutamic acid (Glu) CGC → Arginine (Arg) UAG → Stop (Termination) The process yields a polypeptide chain with the sequence: Met-Glu-Arg. The correct option is B.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_033",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Identify the incorrect statement from the following: Euchromatin is a loosely packed form of chromatin that is rich in genes and is often under active</p>",
+      "options": [
+        "transcription",
+        "Histones are rich in positively charged basic amino acids such as lysine and arginine",
+        "Kinetochores are proteinaceous structures that serve as the sites of attachment of spindle fibers to the chromosomes",
+        "A typical nucleosome in a mammalian cell contains approximately 400&nbsp;bp of DNA"
+      ],
+      "answer": 3,
+      "explanation": "<p>Statements A, B, and C are factually correct. * Option A: Euchromatin is the decondensed, transcriptionally active region of the genome. * Option B: The positive charge of histones, due to an abundance of lysine and arginine, is crucial for their interaction with the negatively charged DNA backbone. * Option C: Kinetochores are indeed the protein structures at the centromere where spindle fibers attach during mitosis and meiosis. Statement D is incorrect. A nucleosome consists of a core particle, which is DNA wrapped around a histone octamer, and linker DNA. The core DNA itself is approximately 147 base pairs (bp) long. The linker DNA that connects adjacent nucleosomes varies in length, but the total DNA in a nucleosome repeating unit in a typical mammalian cell is around 200&nbsp;bp, not 400&nbsp;bp. Thus, the incorrect statement is D.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_034",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Backbone of polynucleotide chain is formed due to:</p>",
+      "options": [
+        "Sugar and N-base",
+        "Sugar and phosphate",
+        "Phosphate and N-Base",
+        "All of the above"
+      ],
+      "answer": 1,
+      "explanation": "<p>The backbone of a polynucleotide chain is formed due to sugar and phosphates. The nitrogenous bases linked to sugar moiety project from the backbone. The adjacent nucleotides in one DNA strand are held together by phosphodiester linkages. The backbone of DNA is made up of alternating sugar and phosphate molecules. Two nucleotides are linked through 3'–5' Solutions to phosphodiester linkage to form a dinucleotide. More nucleotides can be joined in such a manner to form a polynucleotide chain.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_035",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Identify the correct labels for (i), (ii) and (iii) in the following figure:</p>",
+      "options": [
+        "(i) Light, (ii) Heavy, (iii) Hybrid",
+        "(i) Heavy, (ii) Hybrid, (iii) Light",
+        "(i) Light, (ii) Hybrid, (iii) Light",
+        "(i) Heavy, (ii) Hybrid, (iii) Heavy"
+      ],
+      "answer": 2,
+      "explanation": "<p>Matthew Meselson and Franklin Stahl performed experiments on E. coli in 1958 for providing experimental proof of the semiconservative replication of DNA. They first grew E. coli in a medium containing 15NH4Cl as the only nitrogen source for many generations. 15N is the heavy isotope of N and not radioactive. As a result, 15N was incorporated into newly synthesised DNA (as well as other nitrogen containing compounds). This heavy DNA molecule could be distinguished from the normal, light DNA by centrifugation in a cesium chloride (CsCl) density gradient. Then they transferred the cells into a medium with normal 14NH4Cl and took samples at various definite time intervals as the cells multiplied, and extracted the DNA that remained as double–stranded helices. The various samples were separated independently on CsCl gradients to measure the densities of DNA. The DNA that was extracted from the culture one generation after the transfer from 15N to 14N medium, had a hybrid or intermediate density [(ii) in the figure] which was distinguished from normal, light DNA [(i) and (iii) in the figure] by CsCl density gradient centrifugation.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_24_035.png"
+    },
+    {
+      "id": "bio_24_036",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Avery, Mc Leod and Mc Carty Proved that:</p>",
+      "options": [
+        "Bacteria absorb ssDNA during transformation",
+        "Transforming material is DNA",
+        "DNA is structurally very stable",
+        "RNA mutates faster than DNA"
+      ],
+      "answer": 1,
+      "explanation": "<p>Avery, MacLeod and Mc Carty proved that the transforming principle in Griffith's experiment was DNA. Before their work, the genetic material was thought to be a protein. They purified biochemicals (proteins, DNA, RNA, etc.) from the heat-killed S cells to see which ones could transform live R cells into S cells. They discovered that DNA alone from S bacteria caused R bacteria to become transformed. They also discovered that protein-digesting enzymes (proteases) and RNA- digesting enzymes (RNases) did not affect transformation, so the transforming substance was not a protein or RNA. Digestion with DNase did inhibit transformation, suggesting that the DNA caused the transformation. They concluded that DNA is the hereditary material.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_037",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Least number of codon is for:</p>",
+      "options": [
+        "Met",
+        "Phe",
+        "Glu",
+        "Gly"
+      ],
+      "answer": 0,
+      "explanation": "<p>Methionine (Met) has only one codon i.e. start codon AUG. Tryptophan is another amino acid which is coded by only one codon i.e. UGG. All other amino acids are coded by more than one codon. Phenylalanine (Phe) is coded by two codons, UUU and UUC. Glutamic acid (Glu) is coded by two codons, GAA and GAG. Glycine (Gly) is coded by four codons, GGU, GGC, GGA and GGG.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_038",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>The lactose present in the growth medium of bacteria is transported to the cell by the action of:</p>",
+      "options": [
+        "Beta-galactosidase",
+        "Acetylase",
+        "Permease",
+        "Polymerase"
+      ],
+      "answer": 2,
+      "explanation": "<p>The lac operon consists of one regulatory gene (the i gene) and three structural genes (z, y, and a). The i gene codes for the repressor of the lac operon. The z gene codes for β−galactosidase (β−gal), which is primarily responsible for the hydrolysis of the disaccharide, lactose into its monomeric units, galactose and glucose. The y gene codes for permease, which increases permeability of the cell to β−galactosides. The a gene encodes a transacetylase. Hence, all the three gene products in lac operon are required for metabolism of lactose.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_039",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Which aspect forms the basis of DNA fingerprinting? The satellite DNA showing high degree of repetition</p>",
+      "options": [
+        "in DNA segments",
+        "The ratio of purines and pyrimidines present in DNA",
+        "The amount of DNA found in samples of blood, saliva and skin",
+        "The sequence of DNA present in the ridges and grooves of fingerprints"
+      ],
+      "answer": 0,
+      "explanation": "<p>The satellite DNA showing high degree of repetition in DNA segments forms the basis of DNA fingerprinting. DNA fingerprinting involves identifying differences in some specific regions in DNA sequence called as repetitive DNA, because in these sequences, a small stretch of DNA is repeated many times. These repetitive DNA are separated from bulk genomic DNA as different peaks during density gradient centrifugation. The bulk DNA forms a major peak and the other small peaks are referred to as satellite DNA. Depending on base composition (A : T rich or G:C rich), length of segment, and number of repetitive units, the satellite DNA is classified into many categories, such as micro-satellites, mini-satellites etc. These sequence show high degree of polymorphism and form the basis of DNA fingerprinting.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_040",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>RNA was not selected as genetic material in most organisms because:</p>",
+      "options": [
+        "It is chemically unstable",
+        "The 2' OH group present at every nucleotide in RNA is a reactive group",
+        "Some RNAs are catalytic",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "<p>The 2'-OH group present at every nucleotide in RNA is a reactive group and makes RNA labile and easily degradable. RNA is also known to be catalytic, hence reactive. Therefore, DNA chemically is less reactive and structurally more stable when compared to RNA. Therefore, among the two nucleic acids, the DNA is a better genetic material.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_041",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "assertion_reason",
+      "stem": "<p>Read the following statements (assertion-A and reason- R) and select the correct option. A: DNA code is not copied in the synthesis of messenger RNA. R: mRNA does not code for proteins. Both A and R are true and R is correct explanation</p>",
+      "options": [
+        "of the A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "Both A and R are false statements"
+      ],
+      "answer": 3,
+      "explanation": "<p>Both A and R are false statements. During the process of transcription, the genetic information from the structural gene in DNA is copied in the form of RNA. mRNA thus made in prokaryotes can directly be used for translation i.e. protein synthesis while in eukaryotes it undergoes post- transcriptional modification before mature mRNA is formed. The nucleotides in mRNA are read in a group of three, called as triplet codons, and code for specific amino acids during the process of translation. Hence, the RNA, due to its triplet codons, codes for specific protein.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_042",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Which of the following amino acids is coded by Single Codon?</p>",
+      "options": [
+        "Phenylalanine",
+        "Valine",
+        "Tryptophan",
+        "Tyrosine"
+      ],
+      "answer": 2,
+      "explanation": "<p>The genetic code is described as degenerate, meaning most amino acids are encoded by more than one codon. However, two amino acids are exceptions. Methionine is encoded by a single codon, AUG, which also functions as the start codon. Tryptophan is also encoded by a single codon, UGG. Phenylalanine is encoded by two codons: UUU and UUC. Valine is encoded by four codons: GUU, GUC, GUA, and GUG. Tyrosine is encoded by two codons: UAU and UAC. Therefore, Tryptophan is the amino acid among the choices that is coded by a single codon. The correct option is C.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_043",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Complementarity is essential for:</p>",
+      "options": [
+        "Duplication of polynucleotides",
+        "Transcription of DNA Template",
+        "Recongnition of triplet codons by t-RNA",
+        "All of these"
+      ],
+      "answer": 3,
+      "explanation": "<p>Complimentarity between the two DNA strands is necessary for the stability of DNA. In addition, one of the strands behaves as a template for replication and a new strand of DNA is also synthesised in a complimentary fashion. During transcritpion, the template or non-coding strand of the transcription unit helps in the synthesis of complimentary RNA molecule. The mRNA molecule carries the information for the sequence of amino acids in the polypeptide which is read in the form of triplet codons by tRNA. The tRNA molecules identifty and bind the triplet codons on mRNA through complimentary base pairing of the anticodons on tRNA to deliver the cognate amino acid in the polypeptide chain. Hence, complimentarity of DNA as well as RNA is essential for replicaiton, transcription and translation processes.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_044",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>The figure given below shows: Beads-on-string appearance of genetic material</p>",
+      "options": [
+        "inside nucleus",
+        "A nucleosome",
+        "Chromatin",
+        "More than one option is correct"
+      ],
+      "answer": 3,
+      "explanation": "<p>Options A and C are correct for the figure. The figure shows electron microscope picture of beads-on-string appearance of chromatin in interphase nucleus. The negatively charged DNA is wrapped around the positively charged histone octamer to form a structure called nucleosome. A typical nucleosome contains 200&nbsp;bp of DNA helix. Nucleosomes constitute the repeating unit of a structure in nucleus called chromatin, thread–like stained (coloured) bodies seen in nucleus. The nucleosomes in chromatin are seen as ‘beads-on-string’ structure when viewed under electron microscope. The beads-on-string structure in chromatin is packaged to form chromatin fibers.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_24_044.png"
+    },
+    {
+      "id": "bio_24_045",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "statement",
+      "stem": "<p>Given below are two statements: Statement I: In prokaryotes, there is only replicon however in eukaryotes, these are several replicons in tandem. Statement II: Two separated strands in a replicon of DNA are prevented from re-joining by helicase enzyme. In light of above statements, choose the correct answer from the option given below:</p>",
+      "options": [
+        "Both statement I and statement II are correct",
+        "Both statement I and statement II are incorrect",
+        "Statement I is correct and statement II is incorrect",
+        "Statement I is incorrect and statement II is correct"
+      ],
+      "answer": 2,
+      "explanation": "<p>Statement I is correct. In prokaryotes, the genome typically consists of a single circular DNA molecule with one origin of replication, thus forming a single replicon. In contrast, eukaryotic chromosomes are significantly larger and linear, necessitating multiple origins of replication—and therefore multiple replicons arranged in tandem—to ensure the entire genome is replicated within a reasonable timeframe. Statement II is incorrect. While the enzyme helicase is responsible for unwinding the DNA double helix by breaking the hydrogen bonds between complementary strands, it does not prevent them from re-annealing. The task of stabilizing the separated strands and preventing them from re-joining is performed by Single-Strand Binding (SSB) proteins. The correct answer is Option C: Statement I is correct and Statement II is incorrect.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_046",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>The salient features of genetic code are: (I) The code is palindromic (II) UGA act as initiator codon (III) The code is unambiguous and specific (IV) The code is nearly universal Choose the most appropriate answer from the options given below:</p>",
+      "options": [
+        "(I) and (IV) only",
+        "(II) and (III) only",
+        "(I) and (II) only",
+        "(III) and (IV) only"
+      ],
+      "answer": 3,
+      "explanation": "<p>(I) The code is not palindromic. Palindromic sequences are features of DNA recognition sites for enzymes, not a general property of the genetic code itself. Thus, statement (I) is incorrect. (II) The codon UGA is a stop (or termination) codon, which signals the end of protein synthesis. The primary initiator codon is AUG. Thus, statement (II) is incorrect. (III) The code is unambiguous and specific. This means that each of the 61 sense codons specifies only one of the 20 amino acids. Thus, statement (III) is correct. (IV) The code is nearly universal. The same codons specify the same amino acids in almost all organisms, from bacteria to humans, with only minor exceptions found in some organelles like mitochondria. Thus, statement (IV) is correct. Since statements (III) and (IV) are the correct features of the genetic code, the correct option is D.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_047",
+      "chapter_id": "bio_24",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>NHC structural proteins are:</p>",
+      "options": [
+        "Basic proteins rich in lysine, arginine",
+        "Regulatory proteins",
+        "Catalytic proteins rich in tryptophan and arginine",
+        "Required for packaging of chromatin at higher levels"
+      ],
+      "answer": 3,
+      "explanation": "<p>NHC structural proteins are required for packaging of chromatin at higher level. The beads-on-string structure in chromatin is packaged to form chromatin fibers that are further coiled and condensed at metaphase stage of cell division to form chromosomes. The packaging of chromatin at higher level requires additional set of proteins that collectively are referred to as Non- histone Chromosomal (NHC) proteins. Solutions to</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    }
+  ]
+}

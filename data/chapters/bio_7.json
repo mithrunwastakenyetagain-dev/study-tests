@@ -1,0 +1,822 @@
+{
+  "id": "bio_7",
+  "num": 7,
+  "subject": "Biology",
+  "name": "Structural Organisation in Animals",
+  "questionCount": 45,
+  "questions": [
+    {
+      "id": 1,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Male urinogenital system of frog (I–V)",
+      "stem": "Refer to the diagram of the male urinogenital system of a frog given below:",
+      "options": [
+        "(i), (ii), and (iv) only",
+        "(ii) and (iii) only",
+        "(ii), (iii), and (iv) only",
+        "(i), (ii), (iii), and (iv)"
+      ],
+      "answer": 3,
+      "explanation": "<p>I = testis, II = vasa efferentia (10–12), III = kidney, IV = urinogenital duct, V = cloaca. All four statements (i)–(iv) match NCERT frog anatomy: testis attached by mesorchium; vasa efferentia open into Bidder’s canal; IV is a shared urinogenital duct in males only; V receives faeces, urine, gametes, and ventral urinary bladder.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": "./assets/img/q1.png",
+      "afterImg": "<p>Analyze the labeled parts (I, II, III, IV, V) and the following statements:</p><ol class='stmt-list'><li><strong>(i)</strong> Structure 'I' is adhered to the upper part of structure 'III' by a double fold of peritoneum called the mesorchium, from which 10–12 tubules labeled 'II' arise.</li><li><strong>(ii)</strong> The tubules labeled 'II' enter 'III' on their side and open into Bidder’s canal, which ultimately communicates with structure 'IV'.</li><li><strong>(iii)</strong> In the organism shown, structure 'IV' acts as a urinogenital duct; however, in a female of the same species, the equivalent of structure 'IV' and the oviduct would open separately into 'V'.</li><li><strong>(iv)</strong> Structure 'V' is a median chamber that is used to pass faecal matter, urine, and gametes to the exterior, and it also receives a thin-walled bladder located ventral to the rectum.</li></ol><p>Which of the following options presents the combination of all correct statements?</p>"
+    },
+    {
+      "id": 2,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Incorrect statements about frog anatomy/physiology",
+      "stem": "<p>Analyse the following statements concerning the physiological and anatomical features of a frog. Identify the incorrect statements and choose the appropriate option:</p><div class='stmt-box'><p><strong>Statement I:</strong> During aestivation and hibernation, gaseous exchange occurs exclusively through the lungs. The frog is a ureotelic animal, and its excretory system consists of a pair of kidneys, ureters, cloaca, and a urinary bladder.</p><p><strong>Statement II:</strong> The heart receives deoxygenated blood from the body parts in the right atrium through the sinus venosus, and the ventricle pumps mixed blood to a sac-like conus arteriosus. The RBCs in a frog are nucleated.</p><p><strong>Statement III:</strong> The central nervous system includes the brain, which is enclosed in a bony structure called the cranium. The forebrain includes olfactory lobes, paired cerebral hemispheres, and an unpaired diencephalon.</p><p><strong>Statement IV:</strong> A male frog is distinguished by the presence of sound-producing vocal sacs and a copulatory pad on the first digit of the hind limbs, which helps in amplexus.</p></div><p>Which of the following options contains all the incorrect statements?</p>",
+      "options": [
+        "Statement I only",
+        "Statements II and III only",
+        "Statements I and IV only",
+        "Statements II, III, and IV only"
+      ],
+      "answer": 2,
+      "explanation": "<p>I is <b>false</b>: during aestivation and hibernation, frogs respire through the <i>skin</i> (cutaneous respiration), not exclusively lungs. IV is <b>false</b>: copulatory pads are on the first digit of the <i>fore</i> limbs, not hind limbs. II and III are true.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 3,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Female reproductive system labels (I–IV)",
+      "stem": "Identify I, II, III and IV for frogs:",
+      "options": [
+        "I - Ovisac, II - Ovary, III - Cloaca, IV - Ureter",
+        "I - Oviduct, II - Ovary, III - Urinogenital tract, IV - Cloaca",
+        "I - Ovisac, II - Cloaca, III - Oviduct, IV - Anus",
+        "I - Oviduct, II - Ovary, III - Ureter, IV - Cloaca"
+      ],
+      "answer": 3,
+      "explanation": "<p>I = oviduct, II = ovary, III = ureter, IV = cloaca. In female frogs, ureters and oviducts open separately into the cloaca.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": "./assets/img/q3.png"
+    },
+    {
+      "id": 4,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "assertion_reason",
+      "section": "Zoology",
+      "topic": "A–R: Frog ventricle pumps mixed blood",
+      "stem": "<p>In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). Read the statements carefully:</p><div class='stmt-box'><p><strong>Assertion (A):</strong> The ventricle of the frog’s heart pumps out mixed blood.</p><p><strong>Reason (R):</strong> The right and left atria receive deoxygenated and oxygenated blood respectively, and both open into a single common ventricle.</p></div><p>Select the correct answer from the options given below:</p>",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "<p>Right atrium receives deoxygenated blood and left atrium receives oxygenated blood; both empty into a single common ventricle where blood mixes before being pumped out.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 5,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Anatomical route of sperm transit in male frog",
+      "stem": "In the male frog (<em>Rana tigrina</em>), the vasa efferentia (10–12 in number) arise from the testes and undergo a specific pathway to transport sperm. Which of the following represents the correct anatomical route of sperm transit?",
+      "options": [
+        "Testes → Bidder’s canal → Vasa efferentia → Kidney → Ureter → Cloaca",
+        "Testes → Vasa efferentia → Kidney → Urinogenital duct → Bidder’s canal → Cloaca",
+        "Testes → Urinogenital duct → Kidney → Vasa efferentia → Bidder’s canal → Cloaca",
+        "Testes → Vasa efferentia → Kidney → Bidder’s canal → Urinogenital duct → Cloaca"
+      ],
+      "answer": 3,
+      "explanation": "<p>Sperms pass from testes &rarr; 10–12 vasa efferentia &rarr; kidney &rarr; Bidder’s canal &rarr; urinogenital duct (ureter) &rarr; cloaca.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 6,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Correct digestive system statement for frog",
+      "stem": "Which of the following statements accurately describes a part of the digestive system of a frog?",
+      "options": [
+        "The alimentary canal is long because frogs are carnivorous",
+        "A muscular tongue is present, which is multilobed at the tip and is used in capturing the prey",
+        "The stomach is followed by the rectum which opens into the cloaca",
+        "The wall of the intestine has numerous finger-like folds called villi and microvilli"
+      ],
+      "answer": 3,
+      "explanation": "<p>The alimentary canal is short (carnivorous); tongue is <i>bilobed</i> (not multilobed); stomach leads to small intestine (not rectum). The inner intestinal wall has numerous finger-like folds called villi and microvilli.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 7,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Incorrect organ-system statement for frog",
+      "stem": "Which of the following statements regarding the various organ systems of a frog (<em>Rana tigrina</em>) is incorrect?",
+      "options": [
+        "Food is captured by the bilobed tongue; digestion by HCl and gastric juices occurs in the stomach, and the final undigested waste passes into the rectum and then out through the cloaca",
+        "In female frogs, the ureters and oviducts are distinct and open separately into the cloaca, which is a small, median chamber used to pass faecal matter, urine, and gametes",
+        "Frogs possess a special venous connection between the intestine and the kidney, called the renal portal system, which is a characteristic feature of their circulatory system",
+        "Respiration in water is carried out by the skin (cutaneous respiration), while on land, the buccal cavity, skin, and lungs (pulmonary respiration) act as the respiratory organs"
+      ],
+      "answer": 2,
+      "explanation": "<p>The renal portal system is a special venous connection between the <i>kidney and lower parts of the body</i>, not between the intestine and kidney (that is the hepatic portal system).</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 8,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Correct reproductive statement for <i>Rana tigrina</i>",
+      "stem": "With reference to the reproductive system of the frog (<em>Rana tigrina</em>), which one of the following statements is correct?",
+      "options": [
+        "The female reproductive system consists of a pair of ovaries which are functionally connected to the kidneys",
+        "Fertilisation is internal, and a mature female can lay about 250 to 300 eggs at a time",
+        "In males, the vasa efferentia emerge from the testes, enter the kidneys on their side, and open into Bidder’s canal",
+        "During the breeding season, males can be distinguished by the presence of a copulatory pad on the first digit of their hind limbs"
+      ],
+      "answer": 2,
+      "explanation": "<p>Ovaries have no functional connection with kidneys (a false). Fertilisation is <i>external</i> and females lay 2500–3000 eggs (b false). Copulatory pad is on the <i>fore</i> limbs (d false). In males, vasa efferentia enter kidneys and open into Bidder’s canal (c true).</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 9,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Isolated frog heart beating in Ringer’s solution",
+      "stem": "A frog’s heart is surgically removed and placed in a Ringer’s solution (physiological saline in the form of balanced electrolyte solution), where it continues to beat for some time. Which of the following statements best explains this phenomenon?",
+      "options": [
+        "The heart is myogenic and the Ringer’s solution provides the necessary electrical stimulation",
+        "The heart is neurogenic and nerve impulses from the brain are not required for its rhythmic contraction",
+        "The heart is myogenic, meaning it can initiate its own contraction, and the Ringer’s solution provides a suitable ionic environment",
+        "The heart is neurogenic, but specialized ganglia within the heart wall can sustain the beat for a short period"
+      ],
+      "answer": 2,
+      "explanation": "<p>The frog heart is <b>myogenic</b>—its autoexcitable nodal tissue initiates its own contraction—while Ringer’s solution provides a balanced ionic environment sustaining beats temporarily.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 10,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Discernable trend in organ-system complexity",
+      "stem": "The complexity in organ and organ systems displays certain discernable trend. This discernable trend is called:",
+      "options": [
+        "Morphological trend",
+        "Anatomical trend",
+        "Complexity trend",
+        "Evolutionary trend"
+      ],
+      "answer": 3,
+      "explanation": "<p>The progressive complexity in organs and organ systems across animal phyla is termed the evolutionary trend.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 11,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Frog digestive system diagram (I–IV)",
+      "stem": "The figure below shows the digestive system of a frog:",
+      "options": [
+        "'I' secretes bile which is stored in 'II' and helps in the digestion of proteins in 'III'",
+        "'III' receives partially digested food called chyme and is the principal organ for the absorption of nutrients",
+        "'IV' is the final part of the alimentary canal which opens to the exterior through the anus",
+        "'I' is the largest gland, and its secretion is released into 'IV' along with the secretion from the pancreas"
+      ],
+      "answer": 3,
+      "explanation": "<p>I = liver, II = gall bladder, III = stomach, IV = intestine. The liver (I) is the largest gland; bile and pancreatic juice are released together into the intestine (duodenum, IV).</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": "./assets/img/q11.png",
+      "afterImg": "<p>Based on the labels I, II, III, and IV, choose the correct statement:</p>"
+    },
+    {
+      "id": 12,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Female reproductive system of frog",
+      "stem": "Choose the correct statement for female reproductive system of frog:",
+      "options": [
+        "Ovaries have no functional or internal connections with the kidneys",
+        "Possess Bidder’s canal",
+        "The posterior ends of oviduct are broad called ovisacs which open dorsally into cloaca",
+        "More than one option is correct"
+      ],
+      "answer": 0,
+      "explanation": "<p>Ovaries have no functional or internal connection with the kidneys. Bidder’s canal is present only in males; oviducts do not form broad ovisacs opening dorsally as stated in (c).</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 13,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Sinus venosus joins which heart chamber",
+      "stem": "In the heart of frog sinus venosus joins to the:",
+      "options": [
+        "Right atrium",
+        "Left atrium",
+        "Right ventricle",
+        "Left ventricle"
+      ],
+      "answer": 0,
+      "explanation": "<p>The triangular sinus venosus receives blood through vena cavae and joins the <b>right atrium</b> on the dorsal side of the heart.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 14,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "assertion_reason",
+      "section": "Zoology",
+      "topic": "A–R: Short alimentary canal in frog",
+      "stem": "<p>For the following question, two statements are given; one labelled Assertion (A) and the other labelled Reason (R). Read the statements carefully:</p><div class='stmt-box'><p><strong>Assertion (A):</strong> The alimentary canal in a frog is short.</p><p><strong>Reason (R):</strong> Frogs are carnivorous and hence the length of the intestine is reduced.</p></div><p>Select the correct answer from the options provided below:</p>",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "<p>Frogs are carnivorous, so the length of the intestine is reduced, making the alimentary canal short.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 15,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Zoological name of common Indian bullfrog",
+      "stem": "Common Indian bull frog is:",
+      "options": [
+        "<em>Rana tigrina</em>",
+        "<em>Rana esculenta</em>",
+        "<em>Rana sylvatica</em>",
+        "<em>Rana goliath</em>"
+      ],
+      "answer": 0,
+      "explanation": "<p>The most common species of frog found in India is <i>Rana tigrina</i> (Indian bullfrog).</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 16,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "External morphology labels (I, II, III)",
+      "stem": "Identify I, II and III, respectively:",
+      "options": [
+        "Trunk, Tympanum, Web",
+        "Neck, Brown eye spot, Web",
+        "Trunk, Tympanum, Hind limb",
+        "Neck, Tympanum, Hind limb"
+      ],
+      "answer": 2,
+      "explanation": "<p>I = Trunk, II = Tympanum (membranous ear behind eye), III = Hind limb (muscular, webbed).</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": "./assets/img/q16.png"
+    },
+    {
+      "id": 17,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Count of correct statements about frogs",
+      "stem": "<p>Read the following statements with respect to frogs:</p><ol class='stmt-list'><li><strong>(i)</strong> They are poikilotherms.</li><li><strong>(ii)</strong> They perform mimicry to hide from their enemies.</li><li><strong>(iii)</strong> They undergo hibernation but not aestivation.</li><li><strong>(iv)</strong> The frog never drinks water but absorbs it through the skin.</li><li><strong>(v)</strong> The skin usually remains dry.</li></ol><p>How many of the above statements are correct?</p>",
+      "options": [
+        "Four",
+        "Three",
+        "Two",
+        "Five"
+      ],
+      "answer": 1,
+      "explanation": "<p>(i) Poikilotherms — <b>True</b>. (ii) Mimicry/camouflage — <b>True</b>. (iii) Hibernation but not aestivation — False (both occur). (iv) Absorb water via skin — <b>True</b>. (v) Skin dry — False (moist &amp; slippery). Total = 3.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 18,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "assertion_reason",
+      "section": "Zoology",
+      "topic": "A–R: Webs on digits of forelimbs",
+      "stem": "<p>Read the following statements (assertion-A and reason-R) and select the correct option.</p><div class='stmt-box'><p><strong>A:</strong> The digits of forelimbs of a frog possess web.</p><p><strong>R:</strong> The webs found in the digits of forelimb help in swimming.</p></div>",
+      "options": [
+        "Both A and R are true and R is correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "Both A and R are false statements"
+      ],
+      "answer": 3,
+      "explanation": "<p>Webbed digits are present on the <b>hind</b> limbs (5 digits), not forelimbs (4 digits). Both Assertion and Reason are false.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 19,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "assertion_reason",
+      "section": "Zoology",
+      "topic": "A–R: Frogs are ureotelic animals",
+      "stem": "<p>In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). Read the statements carefully:</p><div class='stmt-box'><p><strong>Assertion (A):</strong> Frogs are ureotelic animals.</p><p><strong>Reason (R):</strong> Frogs have a well-developed excretory system consisting of a pair of kidneys, ureters, cloaca, and a urinary bladder.</p></div><p>Select the correct answer from the options given below:</p>",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "answer": 1,
+      "explanation": "<p>Both statements are true, but having kidneys, ureters, cloaca, and bladder describes excretory <i>anatomy</i>; it does not explain why frogs excrete urea (ureotelism).</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 20,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Incorrect circulatory statement for frog",
+      "stem": "Which of the following statements regarding the circulatory system of a frog is incorrect?",
+      "options": [
+        "The heart is a three-chambered organ with two atria and one ventricle, covered by a membrane called the pericardium",
+        "RBCs are biconvex, nucleated, and contain the red-coloured pigment haemoglobin",
+        "The frog has a hepatic portal system and a renal portal system",
+        "The ventricle pumps deoxygenated blood to the lungs and oxygenated blood to the rest of the body through separate, well-defined vessels"
+      ],
+      "answer": 3,
+      "explanation": "<p>A frog’s three-chambered heart has a single ventricle, so oxygenated and deoxygenated blood get mixed; it does <i>not</i> pump separate streams through separate vessels.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 21,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Correct statement regarding frog sense organs",
+      "stem": "Select the correct statement for frogs:",
+      "options": [
+        "Ear acts as organ for hearing but not balancing",
+        "External ear is absent and only tympanum can be seen externally",
+        "They possess compound eyes",
+        "All of the above"
+      ],
+      "answer": 1,
+      "explanation": "<p>Frogs lack an external ear (pinna); only the tympanum is visible externally. Ears serve both hearing and balancing (a false); eyes are simple, not compound (c false).</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 22,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Accurate nervous system / sense organ statement",
+      "stem": "With reference to the nervous system and sense organs of the Indian Bullfrog (<em>Rana tigrina</em>), select the statement that is entirely accurate:",
+      "options": [
+        "The frog’s brain is divided into a forebrain, midbrain, and hindbrain, with the hindbrain consisting of a cerebellum and a pair of optic lobes",
+        "Twelve pairs of cranial nerves arise from the brain, and the medulla oblongata passes out through the foramen magnum to continue into the spinal cord",
+        "Frogs possess a pair of well-developed compound eyes, situated in an orbit, which are protected from water by a transparent nictitating membrane",
+        "Eyes and internal ears are well-organised structures and the ear serves as an organ of both hearing and equilibrium"
+      ],
+      "answer": 3,
+      "explanation": "<p>Optic lobes belong to the <i>midbrain</i> (a false). Frogs have <i>10 pairs</i> of cranial nerves, not 12 (b false). Eyes are simple, not compound (c false). Eyes and internal ears are well-organised; the ear serves hearing and equilibrium (d true).</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 23,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "assertion_reason",
+      "section": "Zoology",
+      "topic": "A–R: Short alimentary canal / carnivorous",
+      "stem": "<p>Read the following statements (assertion-A and reason-R) and select the correct option.</p><div class='stmt-box'><p><strong>A:</strong> The alimentary canal of frog is short.</p><p><strong>R:</strong> Frog is carnivorous.</p></div>",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "Both A and R are false statements"
+      ],
+      "answer": 0,
+      "explanation": "<p>Being carnivorous directly reduces the required length of the intestine, explaining the short alimentary canal.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 24,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Count of correct statements on frog neural system",
+      "stem": "<p>Read the following statements for frog:</p><ol class='stmt-list'><li><strong>(i)</strong> They possess both neural and endocrine system for control and coordination.</li><li><strong>(ii)</strong> They possess a central nervous system (Brain and spinal cord) and a peripheral nervous system (cranial and spinal nerves).</li><li><strong>(iii)</strong> They lack an autonomic nervous system.</li><li><strong>(iv)</strong> They possess 10 pairs of cranial nerves arising from the brain.</li><li><strong>(v)</strong> The hindbrain of frog consists of a pair of optic lobes.</li></ol><p>How many of the above statements are correct?</p>",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": 1,
+      "explanation": "<p>(i) Neural &amp; endocrine coordination — <b>True</b>. (ii) CNS &amp; PNS — <b>True</b>. (iii) Lack ANS — False (ANS present). (iv) 10 pairs cranial nerves — <b>True</b>. (v) Optic lobes in hindbrain — False (midbrain). Total = 3.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 25,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Temporary storage of urine in frogs",
+      "stem": "In frogs, urine is temporarily stored in:",
+      "options": [
+        "Kidneys",
+        "Urinary bladder",
+        "Ureters",
+        "Cloaca"
+      ],
+      "answer": 1,
+      "explanation": "<p>A thin-walled urinary bladder present ventral to the rectum temporarily stores urine before release via the cloaca.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 26,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Presence of vocal sacs",
+      "stem": "Vocal sacs are found in:",
+      "options": [
+        "Male frog",
+        "Female frog",
+        "Both A and B",
+        "Neither in male nor in female frogs"
+      ],
+      "answer": 0,
+      "explanation": "<p>Sound-producing vocal sacs are a sexual dimorphic character found only in <b>male</b> frogs.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 27,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Correct life-cycle statement for frog",
+      "stem": "Which of the following statements regarding the life cycle of a frog is correct?",
+      "options": [
+        "A female frog lays 250–300 eggs at a time",
+        "The larval stage, called the tadpole, undergoes metamorphosis to become an adult",
+        "Frogs are beneficial to farmers as they eat fruits and vegetables in the field",
+        "Frogs maintain the ecological balance by acting as primary consumers"
+      ],
+      "answer": 1,
+      "explanation": "<p>Mature females lay 2500–3000 eggs (a false). Frogs eat insects, not fruits/vegetables (c false) and act as secondary/tertiary consumers (d false). The tadpole larva undergoes metamorphosis into an adult (b true).</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 28,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Correct statements on ecological role of frogs",
+      "stem": "Which of the following is correct for frog?",
+      "options": [
+        "Frogs are beneficial for mankind because they eat insects and protect the crop",
+        "Frogs maintain ecological balance because these serve as an important link of food chain and food web in the ecosystem",
+        "In some countries, the muscular legs of frog are used as food by man",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "<p>Frogs protect crops by eating insects, form an important link in food chains/webs, and their muscular legs are eaten in some countries.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 29,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Structure common to both male and female frog",
+      "stem": "Which one of the following is common in both male and female frog?",
+      "options": [
+        "Bidder’s canal",
+        "Vocal sac",
+        "Cloaca",
+        "Copulatory pad"
+      ],
+      "answer": 2,
+      "explanation": "<p>Bidder’s canal, vocal sacs, and copulatory pads are exclusively male features. The <b>cloaca</b> is present in both sexes.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 30,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Correct statement for frog morphology",
+      "stem": "Choose the correct statement for frog:",
+      "options": [
+        "Body of a mature frog is divisible into head, thorax and abdomen",
+        "On the either side of eyes a membranous tympanum is present which receives the sound signals",
+        "The fore limbs have no role in swimming",
+        "The hind limbs end in four digits"
+      ],
+      "answer": 1,
+      "explanation": "<p>Body is divisible into head and trunk only (no neck/tail, a false). Forelimbs help in swimming (c false). Hind limbs have five digits (d false). Tympanum lies on either side of the eyes to receive sound signals (b true).</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 31,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Correct combination of frog statements",
+      "stem": "<p>Which of the following statements are correct with respect to Frogs?</p><ol class='stmt-list'><li><strong>(1)</strong> Bidder’s canals are present in male Frogs</li><li><strong>(2)</strong> Copulatory pads are present in female Frogs</li><li><strong>(3)</strong> Sound producing vocal sacs are present in male Frogs</li><li><strong>(4)</strong> Cloaca is present in male Frog only</li></ol>",
+      "options": [
+        "(1) and (3)",
+        "(2) and (4)",
+        "(1) and (4)",
+        "(1) and (2)"
+      ],
+      "answer": 0,
+      "explanation": "<p>(1) Bidder’s canals in male frogs — <b>True</b>. (2) Copulatory pads in female — False (male). (3) Vocal sacs in male — <b>True</b>. (4) Cloaca in male only — False (both sexes).</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 32,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Where frogs reproduce",
+      "stem": "Frog reproduces:",
+      "options": [
+        "In water",
+        "On trees",
+        "In sand",
+        "On lotus flowers in water"
+      ],
+      "answer": 0,
+      "explanation": "<p>Fertilisation is external and takes place <b>in water</b>, where larval tadpoles develop.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 33,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Feature NOT found in Indian bullfrog",
+      "stem": "Which of the following feature is not found in Indian bull frog?",
+      "options": [
+        "External fertilisation",
+        "Indirect development",
+        "Metamorphosis",
+        "Internal fertilisation"
+      ],
+      "answer": 3,
+      "explanation": "<p><i>Rana tigrina</i> shows external fertilisation, indirect development, and metamorphosis—never internal fertilisation.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 34,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Correct statement on frog limbs",
+      "stem": "Which of the following is correct for frog?",
+      "options": [
+        "The hind limbs are larger and muscular than fore limbs",
+        "Hind limbs are shorter than fore limbs",
+        "Hind limbs bear five digits with web",
+        "Both A and C"
+      ],
+      "answer": 3,
+      "explanation": "<p>The hind limbs are larger and more muscular than forelimbs and end in five webbed digits aiding swimming.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 35,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Separate in females, shared passage in males",
+      "stem": "Which of the following structures in a frog opens separately into the cloaca in females but is a shared passage in males?",
+      "options": [
+        "Oviduct",
+        "Rectum",
+        "Ureter",
+        "Urinary bladder"
+      ],
+      "answer": 2,
+      "explanation": "<p>In male frogs, the <b>ureter</b> acts as a urinogenital duct carrying both urine and sperm. In females, ureters and oviducts open separately into the cloaca.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 36,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Male urinogenital diagram labels (I–V)",
+      "stem": "Identify the structures labelled as I, II, III, IV and V for frogs:",
+      "options": [
+        "I - Testes, II - Cloaca, III - Adreanal gland, IV - Urinary bladder, V - Urinogenital duct",
+        "I - Testes, II - Cloaca, III - Urinary bladder, IV - Adreanal gland, V - Urinogenital duct",
+        "I - Testes, II - Adreanal gland, III - Urinary bladder, IV - Urinogenital duct, V - Cloaca",
+        "I - Testes, II - Urinary bladder, III - Adreanal gland, IV - Cloaca, V - Urinogenital duct"
+      ],
+      "answer": 2,
+      "explanation": "<p>I = Testes, II = Adrenal gland (on kidney ventral face), III = Urinary bladder, IV = Urinogenital duct, V = Cloaca.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": "./assets/img/q36.png"
+    },
+    {
+      "id": 37,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "True statement for frog excretory system",
+      "stem": "Which of the following is true for the excretory system of frogs?",
+      "options": [
+        "Two ureters emerge from the kidneys of male frogs which act as urinogenital duct that open into cloaca",
+        "In female frogs, ureters and oviduct form the urinogenital duct that opens into cloaca",
+        "Both A and B",
+        "Urinary bladder is present dorsal to the rectum which opens into the cloaca"
+      ],
+      "answer": 0,
+      "explanation": "<p>Two ureters emerge from the kidneys of male frogs and act as urinogenital ducts opening into the cloaca. (In females they are separate; urinary bladder is ventral to rectum.)</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 38,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Correct route for sperm passage in male frogs",
+      "stem": "Select the correct route for the passage of sperms in male frogs:",
+      "options": [
+        "Testes → Bidder’s canal → Kidney → Vasa efferentia → Urinogenital duct → Cloaca",
+        "Testes → Vasa efferentia → Kidney → Seminal Vesicle → Urinogenital duct → Cloaca",
+        "Testes → Vasa efferentia → Bidder’s canal → Ureter → Cloaca",
+        "Testes → Vasa efferentia → Kidney → Bidder’s canal → Urinogenital duct → Cloaca"
+      ],
+      "answer": 3,
+      "explanation": "<p>Testes &rarr; vasa efferentia &rarr; kidney &rarr; Bidder’s canal &rarr; urinogenital duct &rarr; cloaca.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 39,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "assertion_reason",
+      "section": "Zoology",
+      "topic": "A–R: Gaseous exchange occurs only through lungs",
+      "stem": "<p>In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). Read the statements carefully:</p><div class='stmt-box'><p><strong>Assertion (A):</strong> In frogs, gaseous exchange occurs only through the lungs.</p><p><strong>Reason (R):</strong> In water, dissolved oxygen is exchanged through the moist skin by diffusion.</p></div><p>Select the correct answer from the options given below:</p>",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "answer": 3,
+      "explanation": "<p>Assertion is <b>false</b> (frogs also respire via skin and buccal cavity). Reason is <b>true</b> (cutaneous diffusion occurs in water).</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 40,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Correct statement for frog CNS",
+      "stem": "Which of the following is correct for CNS of frogs?",
+      "options": [
+        "Medulla oblongata passes out through the foramen magnum and continues as spinal cord",
+        "Mid brain possesses one optic lobe",
+        "Brain contains 10 cranial nerves",
+        "All are correct"
+      ],
+      "answer": 0,
+      "explanation": "<p>Medulla oblongata passes out through the foramen magnum and continues as the spinal cord. (Midbrain has a <i>pair</i> of optic lobes; brain has 10 <i>pairs</i> of cranial nerves.)</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 41,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Incorrect circulatory statement for frog",
+      "stem": "Which of the following statements regarding the circulatory system of a frog is incorrect?",
+      "options": [
+        "The heart is a three-chambered structure with two atria and one ventricle",
+        "Red blood cells (RBCs) are enucleated and biconcave, similar to humans",
+        "A special venous connection between the intestine and liver is called the hepatic portal system",
+        "The ventricle opens into a sac-like conus arteriosus on the ventral side of the heart"
+      ],
+      "answer": 1,
+      "explanation": "<p>Frog RBCs are oval, biconvex, and <b>nucleated</b>—not enucleated like mature human RBCs.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 42,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "statement",
+      "section": "Zoology",
+      "topic": "Count of correct statements on frog heart/venous system",
+      "stem": "<p>Read the following statements with respect to venous system of frogs:</p><ol class='stmt-list'><li><strong>(i)</strong> Heart is a muscular structure situated in the upper part of the body cavity.</li><li><strong>(ii)</strong> Heart has four chambers.</li><li><strong>(iii)</strong> Heart is covered by a membrane called pericardium.</li><li><strong>(iv)</strong> Renal portal vein carry blood from lower parts of the body.</li><li><strong>(v)</strong> Special venous connections between liver and intestine as well as kidney and lower parts are present.</li></ol><p>How many of the above statements are correct?</p>",
+      "options": [
+        "One",
+        "Four",
+        "Five",
+        "Three"
+      ],
+      "answer": 1,
+      "explanation": "<p>(i) Muscular heart in upper body cavity — <b>True</b>. (ii) Four chambers — False (three). (iii) Pericardium — <b>True</b>. (iv) Renal portal vein from lower body — <b>True</b>. (v) Hepatic &amp; renal portal systems — <b>True</b>. Total = 4.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 43,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Incorrect option for frog blood",
+      "stem": "Find out the incorrect option for frog:",
+      "options": [
+        "Enucleated RBC",
+        "WBCs present",
+        "Nucleated RBCs",
+        "Platelets present"
+      ],
+      "answer": 0,
+      "explanation": "<p>Frog RBCs are nucleated; listing “Enucleated RBC” is incorrect.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 44,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "<i>Rana tigrina</i> is zoological name of",
+      "stem": "<em>Rana tigrina</em> is zoological name of:",
+      "options": [
+        "Frog",
+        "Leopard",
+        "Lizard",
+        "Earthworm"
+      ],
+      "answer": 0,
+      "explanation": "<p><i>Rana tigrina</i> is the common Indian bullfrog.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": 45,
+      "chapter_id": "bio_7",
+      "source_test": "1878708",
+      "type": "mcq",
+      "section": "Zoology",
+      "topic": "Incorrect option for pictured frog",
+      "stem": "Choose the incorrect option for the following animal:",
+      "options": [
+        "Cloaca present",
+        "Dioecious, external fertilisation, oviparous, indirect development",
+        "Body divisible into head and trunk",
+        "Eyes are without protective structures"
+      ],
+      "answer": 3,
+      "explanation": "<p>Frog eyes are protected by a transparent <b>nictitating membrane</b> while in water, so saying they are without protective structures is incorrect.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": "./assets/img/q45.png"
+    }
+  ],
+  "count": 45
+}

@@ -1,0 +1,170 @@
+{
+  "id": "phy_24",
+  "num": 24,
+  "subject": "Physics",
+  "name": "Wave Optics",
+  "questionCount": 10,
+  "count": 10,
+  "questions": [
+    {
+      "id": "phy_24_001",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26",
+      "type": "mcq",
+      "stem": "<p>For light diverging from a point source in a homogeneous isotropic medium:</p>",
+      "options": [
+        "The wavefront is parabolic",
+        "The intensity at the wavefront does not depend on the distance",
+        "The wavefront is cylindrical",
+        "The intensity decreases in proportion to the distance squared"
+      ],
+      "answer": 3,
+      "explanation": "<p>A point source radiates energy equally in all directions in three dimensions, producing concentric <strong>spherical</strong> wavefronts centered on the source.</p><div class=\"f-row\"><em>I</em> = <span class=\"frac\"><span class=\"num\"><em>P</em></span><span class=\"den\">4&pi;<em>r</em><sup>2</sup></span></span> &nbsp;&rArr;&nbsp; <em>I</em> &prop; <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\"><em>r</em><sup>2</sup></span></span></div><p>Cylindrical wavefronts belong to a linear (slit) source, and constant intensity belongs to a plane wavefront from an infinitely distant source.</p><p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_002",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26",
+      "type": "mcq",
+      "stem": "<p>A wavefront is the locus of all points in a medium where the particles vibrate with the same:</p>",
+      "options": [
+        "Phase",
+        "Amplitude",
+        "Frequency",
+        "Period"
+      ],
+      "answer": 0,
+      "explanation": "<p>By Huygens' definition, a wavefront is a continuous surface joining all adjacent particles of the medium that are oscillating in the exact same <strong>phase</strong> at a given instant.</p><p>Particles may share the same frequency or period anywhere in the wave field, and amplitude falls off with distance from a point or line source, so neither uniquely defines a wavefront.</p><p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_003",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26",
+      "type": "mcq",
+      "stem": "<p>If a classroom door is open just a small amount, we can hear sounds coming from inside the room but cannot see what is going on inside because:</p>",
+      "options": [
+        "Diffraction of sound is easier as its wavelength is large",
+        "Diffraction of light is easier as its wavelength is small",
+        "Sound waves can be polarized",
+        "Light waves can be polarized"
+      ],
+      "answer": 0,
+      "explanation": "<p>Appreciable diffraction occurs when the wavelength &lambda; of a wave is comparable to the size <em>a</em> of the aperture or obstacle.</p><div class=\"f-row\">Sound: &lambda; &approx; 0.1&ndash;10&nbsp;m (comparable to a doorway)</div><div class=\"f-row\">Visible light: &lambda; &approx; 400&ndash;700&nbsp;nm &ll; doorway width</div><p>Consequently, sound bends readily around the door frame into the shadow region, whereas visible light travels nearly in straight lines. Polarization is irrelevant to bending around apertures, and longitudinal sound waves cannot be polarized.</p><p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_004",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26",
+      "type": "mcq",
+      "stem": "<p>Two light waves having the same wavelength &lambda; in vacuum start in phase. The first wave travels a distance <em>L</em><sub>1</sub> in a medium of refractive index <em>n</em><sub>1</sub>, while the second travels a distance <em>L</em><sub>2</sub> in a medium of refractive index <em>n</em><sub>2</sub>. The phase difference between them is:</p>",
+      "options": [
+        "<span class=\"frac\"><span class=\"num\">2&pi;</span><span class=\"den\">&lambda;</span></span>(<em>n</em><sub>1</sub><em>L</em><sub>1</sub> &minus; <em>n</em><sub>2</sub><em>L</em><sub>2</sub>)",
+        "<span class=\"frac\"><span class=\"num\">2&pi;</span><span class=\"den\">&lambda;</span></span>(<span class=\"frac\"><span class=\"num\"><em>L</em><sub>2</sub></span><span class=\"den\"><em>n</em><sub>1</sub></span></span> &minus; <span class=\"frac\"><span class=\"num\"><em>L</em><sub>1</sub></span><span class=\"den\"><em>n</em><sub>2</sub></span></span>)",
+        "<span class=\"frac\"><span class=\"num\">2&pi;</span><span class=\"den\">&lambda;</span></span>(<span class=\"frac\"><span class=\"num\"><em>L</em><sub>1</sub></span><span class=\"den\"><em>n</em><sub>1</sub></span></span> &minus; <span class=\"frac\"><span class=\"num\"><em>L</em><sub>2</sub></span><span class=\"den\"><em>n</em><sub>2</sub></span></span>)",
+        "<span class=\"frac\"><span class=\"num\">2&pi;</span><span class=\"den\">&lambda;</span></span>(<em>n</em><sub>2</sub><em>L</em><sub>1</sub> &minus; <em>n</em><sub>1</sub><em>L</em><sub>2</sub>)"
+      ],
+      "answer": 0,
+      "explanation": "<p>The optical path length corresponding to a geometric path <em>L</em> in a medium of refractive index <em>n</em> is <em>nL</em>, because the wavelength shrinks to &lambda; divided by <em>n</em> inside the medium.</p><div class=\"f-row\">&Delta;<em>x</em><sub>opt</sub> = <em>n</em><sub>1</sub><em>L</em><sub>1</sub> &minus; <em>n</em><sub>2</sub><em>L</em><sub>2</sub></div><div class=\"f-row\">&Delta;&phi; = <span class=\"frac\"><span class=\"num\">2&pi;</span><span class=\"den\">&lambda;</span></span>&Delta;<em>x</em><sub>opt</sub> = <span class=\"frac\"><span class=\"num\">2&pi;</span><span class=\"den\">&lambda;</span></span>(<em>n</em><sub>1</sub><em>L</em><sub>1</sub> &minus; <em>n</em><sub>2</sub><em>L</em><sub>2</sub>)</div><p>Options (B) and (C) divide by <em>n</em> instead of multiplying, while option (D) pairs each length with the wrong medium's refractive index.</p><p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_005",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26",
+      "type": "mcq",
+      "stem": "<p>In a Young's double-slit experiment, the ratio of the maximum to the minimum intensity in the interference pattern is 49&nbsp;:&nbsp;1. What is the ratio of the intensities of the light from the two slits?</p>",
+      "options": [
+        "16&nbsp;:&nbsp;9",
+        "7&nbsp;:&nbsp;1",
+        "4&nbsp;:&nbsp;3",
+        "49&nbsp;:&nbsp;1"
+      ],
+      "answer": 0,
+      "explanation": "<p>Intensity is proportional to the square of amplitude (<em>I</em> &prop; <em>a</em><sup>2</sup>). Relate the maximum and minimum intensities to the slit amplitudes <em>a</em><sub>1</sub> and <em>a</em><sub>2</sub>.</p><div class=\"f-row\"><span class=\"frac\"><span class=\"num\"><em>I</em><sub>max</sub></span><span class=\"den\"><em>I</em><sub>min</sub></span></span> = (<span class=\"frac\"><span class=\"num\"><em>a</em><sub>1</sub> + <em>a</em><sub>2</sub></span><span class=\"den\"><em>a</em><sub>1</sub> &minus; <em>a</em><sub>2</sub></span></span>)<sup>2</sup> = <span class=\"frac\"><span class=\"num\">49</span><span class=\"den\">1</span></span> &nbsp;&rArr;&nbsp; <span class=\"frac\"><span class=\"num\"><em>a</em><sub>1</sub> + <em>a</em><sub>2</sub></span><span class=\"den\"><em>a</em><sub>1</sub> &minus; <em>a</em><sub>2</sub></span></span> = <span class=\"frac\"><span class=\"num\">7</span><span class=\"den\">1</span></span></div><div class=\"f-row\">By componendo&ndash;dividendo: &nbsp; <span class=\"frac\"><span class=\"num\"><em>a</em><sub>1</sub></span><span class=\"den\"><em>a</em><sub>2</sub></span></span> = <span class=\"frac\"><span class=\"num\">7 + 1</span><span class=\"den\">7 &minus; 1</span></span> = <span class=\"frac\"><span class=\"num\">8</span><span class=\"den\">6</span></span> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span></div><div class=\"f-row\"><span class=\"frac\"><span class=\"num\"><em>I</em><sub>1</sub></span><span class=\"den\"><em>I</em><sub>2</sub></span></span> = (<span class=\"frac\"><span class=\"num\"><em>a</em><sub>1</sub></span><span class=\"den\"><em>a</em><sub>2</sub></span></span>)<sup>2</sup> = (<span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>)<sup>2</sup> = <span class=\"frac\"><span class=\"num\">16</span><span class=\"den\">9</span></span></div><p>Option (C) (4&nbsp;:&nbsp;3) is the amplitude ratio trap—forgetting to square it to obtain the intensity ratio.</p><p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_006",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26",
+      "type": "mcq",
+      "stem": "<p>Huygens' wave theory of light could not explain:</p>",
+      "options": [
+        "Interference",
+        "The reflection of light",
+        "The refraction of light",
+        "The absence of a backward propagating wavefront"
+      ],
+      "answer": 3,
+      "explanation": "<p>Huygens' principle successfully derives the laws of reflection, refraction, and interference by constructing secondary spherical wavelets from every point on a primary wavefront.</p><p>However, the original geometrical construction predicts both a forward envelope and a backward envelope of secondary wavelets. Huygens arbitrarily ignored the backward wave without a rigorous physical justification (later resolved by Fresnel&ndash;Kirchhoff obliquity factor).</p><p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_007",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26",
+      "type": "mcq",
+      "stem": "<p>The central fringe of the interference pattern produced by light of wavelength 6000&nbsp;&Aring; shifts to the position of the 4th bright fringe when a glass plate of refractive index 1.5 is placed in front of one slit in Young's double-slit experiment. The thickness of the glass plate is:</p>",
+      "options": [
+        "4.8&nbsp;&mu;m",
+        "8.23&nbsp;&mu;m",
+        "14.98&nbsp;&mu;m",
+        "3.78&nbsp;&mu;m"
+      ],
+      "answer": 0,
+      "explanation": "<p>Inserting a thin transparent slab of thickness <em>t</em> and refractive index &mu; introduces an extra optical path difference (&mu; &minus; 1)<em>t</em>. A shift of <em>n</em> bright fringes corresponds to an optical path change of <em>n</em>&lambda;.</p><div class=\"f-row\">(&mu; &minus; 1)<em>t</em> = <em>n</em>&lambda;</div><div class=\"f-row\"><em>t</em> = <span class=\"frac\"><span class=\"num\"><em>n</em>&lambda;</span><span class=\"den\">&mu; &minus; 1</span></span> = <span class=\"frac\"><span class=\"num\">4 &times; 6000 &times; 10<sup>&minus;10</sup>&nbsp;m</span><span class=\"den\">1.5 &minus; 1</span></span> = <span class=\"frac\"><span class=\"num\">2.4 &times; 10<sup>&minus;6</sup></span><span class=\"den\">0.5</span></span>&nbsp;m = 4.8&nbsp;&mu;m</div><p>Notice the slit separation <em>d</em> and screen distance <em>D</em> cancel completely when the shift is expressed directly in multiples of the fringe width &beta;.</p><p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_008",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26",
+      "type": "mcq",
+      "stem": "<p>The fringe width on a screen in a Young's double-slit experiment is 2&nbsp;mm for light of wavelength 400&nbsp;nm. The fringe width for light of wavelength 600&nbsp;nm under the same setup will be:</p>",
+      "options": [
+        "4&nbsp;mm",
+        "1.33&nbsp;mm",
+        "3&nbsp;mm",
+        "2&nbsp;mm"
+      ],
+      "answer": 2,
+      "explanation": "<p>With slit separation <em>d</em> and screen distance <em>D</em> held fixed, the fringe width &beta; is directly proportional to the wavelength &lambda;.</p><div class=\"f-row\">&beta; = <span class=\"frac\"><span class=\"num\">&lambda;<em>D</em></span><span class=\"den\"><em>d</em></span></span> &nbsp;&rArr;&nbsp; <span class=\"frac\"><span class=\"num\">&beta;<sub>2</sub></span><span class=\"den\">&beta;<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">&lambda;<sub>2</sub></span><span class=\"den\">&lambda;<sub>1</sub></span></span></div><div class=\"f-row\">&beta;<sub>2</sub> = 2&nbsp;mm &times; <span class=\"frac\"><span class=\"num\">600&nbsp;nm</span><span class=\"den\">400&nbsp;nm</span></span> = 2 &times; 1.5 = 3&nbsp;mm</div><p>Option (B) (1.33&nbsp;mm) is the inverse-ratio trap obtained by dividing 400 by 600 instead of 600 by 400.</p><p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_009",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26",
+      "type": "statement",
+      "stem": "<p><strong>Statement I:</strong> When the apparatus of Young's double-slit experiment is immersed in a liquid from air, the fringe width decreases.<br><strong>Statement II:</strong> The wavelength of light decreases in the liquid.</p>",
+      "options": [
+        "Statement I and Statement II are true and Statement II is the correct explanation of Statement I",
+        "Statement I and Statement II are true but Statement II is not the correct explanation of Statement I",
+        "Statement I is true but Statement II is false",
+        "Statement I is false but Statement II is true"
+      ],
+      "answer": 0,
+      "explanation": "<p>In a transparent liquid of refractive index &mu; &gt; 1, the frequency remains unchanged while the speed and wavelength both decrease by the factor &mu;.</p><div class=\"f-row\">&lambda;&prime; = <span class=\"frac\"><span class=\"num\">&lambda;</span><span class=\"den\">&mu;</span></span> &nbsp;&rArr;&nbsp; &beta;&prime; = <span class=\"frac\"><span class=\"num\">&lambda;&prime;<em>D</em></span><span class=\"den\"><em>d</em></span></span> = <span class=\"frac\"><span class=\"num\">&beta;</span><span class=\"den\">&mu;</span></span> &lt; &beta;</div><p>Both statements are true, and the decrease in wavelength in the liquid directly causes the proportional decrease in fringe width.</p><p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_010",
+      "chapter_id": "phy_24",
+      "source_test": "62_29_08_2026_CT05",
+      "type": "mcq",
+      "stem": "<p>Find the thickness of a transparent plate of refractive index &mu; that produces a change in optical path equal to half the wavelength &lambda; of light passing through it normally.</p>",
+      "options": [
+        "<span class=\"frac\"><span class=\"num\">&lambda;</span><span class=\"den\">4(&mu; &minus; 1)</span></span>",
+        "<span class=\"frac\"><span class=\"num\">2&lambda;</span><span class=\"den\">&mu; &minus; 1</span></span>",
+        "<span class=\"frac\"><span class=\"num\">&lambda;</span><span class=\"den\">&mu; &minus; 1</span></span>",
+        "<span class=\"frac\"><span class=\"num\">&lambda;</span><span class=\"den\">2(&mu; &minus; 1)</span></span>"
+      ],
+      "answer": 3,
+      "explanation": "<p>Replacing an air layer of thickness <em>t</em> with a plate of refractive index &mu; changes the optical path length from <em>t</em> to &mu;<em>t</em>, giving a net optical path increase of (&mu; &minus; 1)<em>t</em>.</p><div class=\"f-row\">(&mu; &minus; 1)<em>t</em> = <span class=\"frac\"><span class=\"num\">&lambda;</span><span class=\"den\">2</span></span> &nbsp;&rArr;&nbsp; <em>t</em> = <span class=\"frac\"><span class=\"num\">&lambda;</span><span class=\"den\">2(&mu; &minus; 1)</span></span></div><p>This is the minimum plate thickness needed to convert a central bright fringe into a dark fringe in Young's double-slit experiment.</p><p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    }
+  ]
+}

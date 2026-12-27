@@ -1,0 +1,442 @@
+{
+  "id": "bio_26",
+  "num": 26,
+  "subject": "Biology",
+  "name": "Human Health and Disease",
+  "questionCount": 27,
+  "count": 27,
+  "questions": [
+    {
+      "id": "bio_26_001",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Which of the following statements is not true for cancer cells in relation to mutations?</p>",
+      "options": [
+        "Mutations destroy telomerase inhibitor",
+        "Mutations inactivate the cell control",
+        "Mutations inhibit production of telomerase",
+        "Mutations in proto-oncogenes accelerate the cell cycle"
+      ],
+      "answer": 2,
+      "explanation": "<p>In our body, cell growth and differentiation is highly controlled and regulated. In cancer cells, there is breakdown of these regulatory mechanisms. Several genes called cellular oncogenes (c-onc) or proto oncogenes have been identified in normal cells which, when activated under certain conditions, could lead to oncogenic transformation of the cells. Telomerase inhibition will lead to death of the cells due to gradual shortening of telomeres during each cycle of DNA replication prior to cell division. Telomerase production is increased in cancer by mutation.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_002",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Which one of the following pairs of diseases is viral as well as transmitted by mosquitoes?</p>",
+      "options": [
+        "Elephantiasis and dengue",
+        "Elephantiasis and sleeping sickness",
+        "Dengue and sleeping sickness",
+        "Chikungunya and dengue"
+      ],
+      "answer": 3,
+      "explanation": "<p>Elephantiasis or filariasis is caused by filarial worm Wuchereria (W. bancrofti and W. malayi). The pathogens are transmitted to a healthy person through the bite by the female mosquito vectors. Sleeping sickness is caused by a flagellated protozoan Trypanosoma. It is spread by the bite of tsetse flies. The vector-borne (spread through the bite of female Aedes mosquitoes) viral diseases like dengue and chikungunya are common in many parts of India.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_003",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "match_table",
+      "stem": "<p>Match the items in Column I with their most accurate descriptions in Column II:</p>",
+      "options": [
+        "A - (iii), B - (i), C - (v), D - (ii)",
+        "A - (iii), B - (i), C - (iv), D - (ii)",
+        "A - (iv), B - (ii), C - (iii), D - (i)",
+        "A - (i), B - (iii), C - (iv), D - (v)"
+      ],
+      "answer": 1,
+      "explanation": "<p>Smack (A) is the street name for heroin, which is chemically known as diacetylmorphine. It is an opioid that acts as a central nervous system depressant, slowing down body functions. This corresponds to description (iii). Ascariasis (B) is an infection caused by the roundworm Ascaris lumbricoides. The symptoms of a severe infection include internal bleeding, muscular pain, and potential blockage of the intestinal passage due to a large number of worms. This matches description (i). Solutions to Macrophages in AIDS (C) are immune cells that are infected by the Human Immunodeficiency Virus (HIV). After infection, these cells can serve as a reservoir for the virus, continuously producing and releasing new virus particles. Thus, they act like an 'HIV factory', which corresponds to description (iv). Allergy (D) is an exaggerated or hypersensitive response of the immune system to otherwise harmless substances (antigens or allergens). This response is characteristically mediated by the production of IgE antibodies. This is accurately described in (ii). Based on these pairings, the correct option is: A - (iii), B - (i), C - (iv), D - (ii). This corresponds to option B.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_004",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Refer to the figure below, which schematically represents the life cycle of the human immunodeficiency virus (HIV): A new experimental antiretroviral drug, 'Inhibitase-X', is administered to an HIV-positive individual. Post- treatment analysis reveals the following: 1. Viral RNA is present in the cytoplasm of the host's helper T-lymphocytes. 2. Viral DNA synthesized by reverse transcription is absent from the host cell's genome. 3. The production of new viral particles has ceased completely. Based on this evidence, at which specific step (labeled I, II, III, or IV) does 'Inhibitase-X' most likely exert its inhibitory effect? Step I: Binding of the virus to the host cell</p>",
+      "options": [
+        "membrane and insertion of viral RNA",
+        "Step II: The process of reverse transcription, where viral RNA is converted into viral DNA",
+        "Step III: The integration of viral DNA into the host genome to form a provirus",
+        "Step IV: The synthesis of new viral RNA and proteins using the host's cellular machinery"
+      ],
+      "answer": 2,
+      "explanation": "<p>The provided post-treatment analysis offers key insights into the mechanism of the drug 'Inhibitase-X'. The presence of viral RNA in the cytoplasm indicates that the initial steps of viral entry and uncoating (Step I) have successfully occurred. Reverse transcription (Step II), the conversion of viral RNA to DNA, has also likely occurred, as the analysis specifically looks for the absence of this DNA from the host's genome, not its absence entirely. The crucial observation is that viral DNA is absent from the host cell's genome. This pinpoints the blockage at the integration step. If the viral DNA cannot be incorporated into the host chromosome, it cannot form a provirus. This integration process is represented by Step III in the diagram. Consequently, since a provirus is not formed, the host cell's machinery cannot be utilized for the synthesis of new viral RNA and proteins (Step IV), which explains why the production of new viral particles has ceased. Therefore, 'Inhibitase-X' most likely exerts its inhibitory effect at Step III. Hence, the correct option is 'C' Step III: The integration of viral DNA into the host genome to form a provirus.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_26_004.png"
+    },
+    {
+      "id": "bio_26_005",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "statement",
+      "stem": "<p>Consider the following statements: Statement I: The cell-mediated immune response, which is responsible for graft rejection, relies on T- lymphocytes. A key reason for the compromised immunity in AIDS patients is that the HIV retrovirus selectively destroys all the T-lymphocytes. Statement II: The principle of vaccination is based on the property of 'memory' of the immune system. This involves introducing antigens into the body to generate B and T-memory cells, which mediate a subsequent, highly intensified anamnestic response. Statement III: α−interferons, which are a type of cytokine barrier of the innate immune system, are also used in cancer therapy as biological response modifiers to activate the immune system and help in destroying the tumor. Statement IV: The immune system's ability to differentiate between 'self' and 'non-self' is crucial. A loss of this ability leads to auto-immune disorders like rheumatoid arthritis, while an exaggerated response to certain antigens in the environment leads to allergies, involving IgE antibodies and chemicals like histamine from mast cells. Which of the following options include the incorrect statement(s) only?</p>",
+      "options": [
+        "Statement I",
+        "Statement II",
+        "Statement III",
+        "All statements are correct"
+      ],
+      "answer": 0,
+      "explanation": "<p>The correct option is A, as Statement I is the only incorrect statement. Statement I contains an overgeneralization. The Human Immunodeficiency Virus (HIV) does not destroy all T-lymphocytes. It specifically targets and depletes helper T-cells, which are characterized by the CD4+ surface receptor. These cells are critical for coordinating both humoral and cell-mediated immunity. The loss of CD4+ T-cells leads to the severe immunodeficiency characteristic of AIDS. The other statements are factually correct: Statement II accurately describes the principle of vaccination, which relies on generating immunological memory through memory B and T-cells for a robust anamnestic response. Statement III correctly identifies α−interferons as part of the innate immune system's cytokine barrier and notes their application as biological response modifiers in cancer therapy. Statement IV correctly contrasts autoimmune diseases (e.g., rheumatoid arthritis), resulting from a loss of self-tolerance, with allergies, which are exaggerated responses to environmental antigens mediated by IgE and mast cells.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_006",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Which one of the following statements is correct with respect to AIDS? The causative HIV retrovirus enters helper T-</p>",
+      "options": [
+        "lymphocytes thus reducing their numbers",
+        "The HIV can be transmitted through eating food together with an infected person",
+        "Drug addicts are least susceptible to HIV infection",
+        "AIDS patients are being fully cured with proper care and nutrition"
+      ],
+      "answer": 0,
+      "explanation": "<p>Statement A is correct. HIV enters into helper T- lymphocytes (TH), replicates and produce progeny viruses. The progeny viruses released in the blood attack other helper T-lymphocytes leading to progressive decrease in the number of TH cells. AIDS is caused by the Human Immuno deficiency Virus (HIV), a member of a group of viruses called retrovirus, which have an envelope enclosing the RNA genome. Transmission of HIV-infection generally occurs by sexual contact with infected person, by transfusion of contaminated blood and blood products, by sharing infected needles as in the case of intravenous drug abusers and from infected mother to her child through placenta. Hence, individuals who have multiple sexual partners, drug addicts who take drugs intravenously, individuals who require repeated blood transfusions and children born to an HIV infected mother are at high risk of getting HIV infection. HIV/AIDS is not spread by mere touch or physical contact; it spreads only through body fluids. Treatment of AIDS with anti-retroviral drugs is only partially effective. They can only prolong the life of the patient but cannot prevent death, which is inevitable.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_007",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Grafted kidney may be rejected in a patient due to:</p>",
+      "options": [
+        "Innate immune response",
+        "Humoral immune response",
+        "Cell-mediated immune response",
+        "Passive immune response"
+      ],
+      "answer": 2,
+      "explanation": "<p>The rejection of a transplanted organ, such as a kidney, is primarily a result of the recipient's immune system recognizing the donor tissue as foreign. This recognition is mediated by T-lymphocytes that identify non-self antigens, specifically the Major Histocompatibility Complex (MHC) molecules, also known as Human Leukocyte Antigens (HLA), present on the surface of the grafted cells. Solutions to Upon recognition, cytotoxic T cells (TC) and helper T cells (TH) initiate an immune cascade that leads to the destruction of the foreign tissue. While other immune components can be involved, the fundamental mechanism driving the rejection of tissue grafts is the cell-mediated immune response. The correct option is C: Cell-mediated immune response.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_008",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Typhoid fever is confirmed by:</p>",
+      "options": [
+        "Widal test",
+        "Mantoux test",
+        "Torniquet test",
+        "None of the above"
+      ],
+      "answer": 0,
+      "explanation": "<p>Typhoid fever could be confirmed by Widal test. Salmonella typhi is a pathogenic bacterium which causes typhoid fever in human beings. These pathogens generally enter the small intestine through food and water contaminated with them and migrate to other organs through blood. Sustained high fever (39° to 40°C), weakness, stomach pain, constipation, headache and loss of appetite are some of the common symptoms of this disease. Intestinal perforation and death may occur in severe cases.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_009",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>MALT constitutes about ______ percent of the lymphoid tissue in human body.</p>",
+      "options": [
+        "50%",
+        "20%",
+        "70%",
+        "10%"
+      ],
+      "answer": 0,
+      "explanation": "<p>Lymphoid organs: These are the organs where origin and/or maturation and proliferation of lymphocytes occur. There is lymphoid tissue also located within the lining of the major tracts (respiratory, digestive and urogenital tracts) called mucosa associated lymphoid tissue (MALT). It constitutes about 50% of the lymphoid tissue in human body.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_010",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Read the following statements carefully and choose the option that correctly identifies the true statements: (I) Many infectious diseases can be prevented and controlled by maintaining personal and public hygiene (II) Proper disposal of waste and excreta is particularly essential for the air-borne diseases. (III) Malaria can be prevented by eliminating its vector and their breeding places. (IV) Chikungunya is a vector-borne disease.</p>",
+      "options": [
+        "(I), (II) and (III)",
+        "(II), (III) and (IV)",
+        "(IV), (II) and (I)",
+        "(I), (III) and (IV)"
+      ],
+      "answer": 3,
+      "explanation": "<p>Statements (I), (III) and (IV) are correct. Maintenance of personal and public hygiene is very important for prevention and control of many infectious diseases. Public hygiene includes proper disposal of waste and excreta; periodic cleaning and disinfection of water reservoirs, pools, cesspools and tanks and observing standard practices of hygiene in public catering. These measures are particularly essential where the infectious agents are transmitted through food and water such as typhoid, amoebiasis and ascariasis. For diseases such as malaria and filariasis that are transmitted through insect vectors, the most important measure is to control or eliminate the vectors and their breeding places. Such precautions have become more important especially in the light of recent widespread incidences of the vector-borne (Aedes mosquitoes) diseases like dengue and chikungunya in many parts of India.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_011",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Which of the following statements is correct about Plasmodium?</p>",
+      "options": [
+        "Reproduces sexually in liver cells",
+        "Reproduces sexually in RBCs",
+        "Gametocytes develop in mosquito gut",
+        "Fertilization takes place in mosquito gut"
+      ],
+      "answer": 3,
+      "explanation": "<p>The life cycle of Plasmodium involves an alternation of generations between two hosts: humans (the intermediate host) and the female Anopheles mosquito (the definitive host). In humans, the parasite undergoes asexual reproduction through a process called schizogony, occurring first in liver cells and subsequently in red blood cells (RBCs). While gametocytes—the sexual stages—are formed within the human erythrocytes, they do not undergo further development or fertilization in the human body due to temperature and physiological constraints. Upon ingestion by a mosquito during a blood meal, these gametocytes mature into gametes within the mosquito's midgut. Fertilization, the fusion of male and female gametes to form a zygote, then takes place in the lumen of the mosquito gut. This marks the commencement of the sexual phase of the life cycle. Correct Option is D: Fertilization takes place in mosquito gut.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_012",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Techniques like radiography (use of X-rays), CT scanning and MRI are very useful to detect:</p>",
+      "options": [
+        "Autoimmune disorders",
+        "Diseases caused by viral infection",
+        "Diseases caused by bacterial infection",
+        "Diseased caused by uncontrolled division of abnormal cells of internal organs"
+      ],
+      "answer": 3,
+      "explanation": "<p>The disease caused by uncontrolled division of abnormal cells of internal organs is called as cancer and various imaging techniques are used for the detection of cancers of internal organs. Early detection of cancers is essential as it allows the disease to be treated successfully in many cases. Cancer detection is based on biopsy and histopathological studies of the tissue and blood and bone marrow tests for increased cell counts in the case of leukemias. Techniques like radiography (use of X-rays), CT (computed tomography) and MRI (magnetic resonance imaging) are very useful to detect cancers of the internal organs. Computed tomography uses X- rays to generate a three-dimensional image of the internals of an object. MRI uses strong magnetic fields and non-ionising radiations to accurately detect pathological and physiological changes in the living tissue.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_013",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "assertion_reason",
+      "stem": "<p>Read the following statements (assertion-A and reason- R) and select the correct option: A: Cancereous cells just continue to divide giving rise to masses of cells called tumors. R: Cancer cells appear to have lost property of contact inhibition. Both A and R are true and R is correct explanation</p>",
+      "options": [
+        "of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "Both A and R are false statements"
+      ],
+      "answer": 0,
+      "explanation": "<p>Both A and R are true and R is correct explanation of A. The processes of cell growth and differentiation are highly controlled and regulated. In cancer cells, there is breakdown of these regulatory mechanisms. Normal cells show a property called contact inhibition by virtue of which contact with other cells inhibits their uncontrolled growth. Cancer cells appears to have lost this property. As a result of this, cancerous cells just continue to divide giving rise to masses of cells called tumors.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_014",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Examine the following statements related to the human immune system: (i) The primary immune response is characterized by its high intensity and rapid onset. (ii) Humoral immunity involves the production of antibodies by T-lymphocytes. (iii) Innate immunity is a non-specific type of defense that is present from birth. (iv) Vaccination works by introducing antigens into the body to generate a primary immune response and create memory cells. Which of the above statements are correct?</p>",
+      "options": [
+        "(i) and (ii) only",
+        "(iii) and (iv) only",
+        "(i), (iii), and (iv)",
+        "(ii) and (iv) only"
+      ],
+      "answer": 1,
+      "explanation": "<p>The correct option is B: (iii) and (iv) only. Statement (i) is incorrect and describes the secondary immune response. The primary immune response, which occurs upon the first encounter with an antigen, is typically slow and less intense because it takes time for the immune system to recognize the antigen and produce a specific response. Statement (ii) is also incorrect. Humoral immunity involves the production of antibodies, but this is the primary function of B-lymphocytes, which differentiate into plasma cells to secrete antibodies. T-lymphocytes are central to cell-mediated immunity. Statement (iii) is correct. Innate immunity is the body's first line of defense. It includes physical barriers (like skin), physiological barriers (like stomach acid), cytokine barriers and cellular components (like phagocytes). It acts generally against all pathogens and is present from birth. Statement (iv) is correct. Vaccination works by introducing antigens into the body to generate a primary immune response and create memory cells. A vaccine contains weakened, inactivated, or partial antigens from a pathogen. This exposure triggers the adaptive immune system to mount a primary response, leading to the formation of long-lived memory B and T-cells without causing the actual disease. If the person is later exposed to the real pathogen, these memory cells will initiate a rapid and strong secondary response.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_015",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>A person who has never been vaccinated against Hepatitis B suffers an accidental needlestick injury from a patient known to be infected with the Hepatitis B virus. The recommended post-exposure prophylaxis includes administration of Hepatitis B immunoglobulin (HBIG) and the Hepatitis B vaccine. This dual treatment is given because: HBIG provides long-term immunity while the</p>",
+      "options": [
+        "vaccine offers immediate protection",
+        "The vaccine stimulates an active immune response while HBIG provides immediate passive protection",
+        "Both HBIG and the vaccine provide immediate passive immunity to neutralize the virus quickly",
+        "Both HBIG and the vaccine stimulate a long-term active immune response for future protection"
+      ],
+      "answer": 1,
+      "explanation": "<p>Correct answer is B. The dual treatment addresses both the immediate and long-term need for protection following exposure. Hepatitis B immunoglobulin (HBIG) consists of preformed antibodies against the Hepatitis B virus. Its administration provides immediate, passive immunity by directly neutralizing the virus. This protection is crucial for preventing infection right after exposure but is temporary. The Hepatitis B vaccine contains viral antigens that stimulate the individual's immune system to produce its own antibodies and memory cells. This process, known as active immunity, takes time to develop but confers long-lasting, durable protection. Therefore, the combination ensures that the patient is protected immediately by the passive antibodies from HBIG, while their own body builds a long-term active immune response stimulated by the vaccine.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_016",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Carefully observe Figure I, II and III given below: Which of the following statements provides the most accurate and comprehensive synthesis of information derived exclusively from the figures and the drug classes they represent? The molecule in Figure I is extracted from the latex of its source plant and its diacetylation yields a depressant. The active principles from the plant in Figure II interact with receptors in the brain and affect the cardiovascular system. The plant in Figure III is ingested for its properties of altering</p>",
+      "options": [
+        "thoughts and perceptions",
+        "The molecule in Figure I is a potent sedative obtained from the leaves of its source plant. The chemicals from the plant in Figure II are taken by snorting and are known as 'smack'. The plant in Figure II is the source of cannabinoids which affect the cardiovascular system",
+        "The substance represented by Figure I is a stimulant that slows down body functions. The plant in Figure II is the source of opioids obtained from its inflorescences. The plant in Figure III contains chemicals that interfere with the transport of dopamine",
+        "All three figures represent substances that are primarily classified as hallucinogens. The molecule in Figure I is taken by inhalation, the chemicals from the plant in Figure II are processed into a bitter crystalline compound, and the plant in Figure III is native to South America"
+      ],
+      "answer": 0,
+      "explanation": "<p>The correct option is A. Figure I displays the chemical structure of morphine, an opioid alkaloid derived from the latex of the opium poppy. The diacetylation of morphine produces diacetylmorphine, commonly known as heroin, which is a central nervous system depressant. Figure II is a leaf from the Cannabis plant. The primary active compounds are cannabinoids, which interact with specific cannabinoid receptors located in the brain and are also known to have pronounced effects on the cardiovascular system. Figure III illustrates the Datura plant, which contains tropane alkaloids. These substances are known for their potent hallucinogenic effects, leading to altered thoughts and perceptions upon ingestion. Statement A provides an accurate and comprehensive description of all three figures. The remaining options contain factual errors. For example, statement B incorrectly identifies the source of morphine and the common name for cannabis products. Statement C misclassifies morphine as a stimulant and erroneously links opioids to the Cannabis plant. Statement D incorrectly classifies all three substances primarily as hallucinogens.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_26_016.png"
+    },
+    {
+      "id": "bio_26_017",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Label B is</p>",
+      "options": [
+        "IgM",
+        "IgG",
+        "IgD",
+        "IgA"
+      ],
+      "answer": 1,
+      "explanation": "<p>Different types of antibodies are produced in our body. IgA, IgM, IgE, IgG are some of them. When our body encounters a pathogen for the first time it produces a response called primary response which is of low intensity. Subsequent encounter with the same pathogen elicits a highly intensified secondary or anamnestic response. IgM is involved in primary immune response while IgG is produced during secondary immune response. IgE antibodies are produced during allergic response.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_26_017.png"
+    },
+    {
+      "id": "bio_26_018",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "assertion_reason",
+      "stem": "<p>Read the following statements (assertion-A and reason- R) and select the correct option: A: 'Coke' or 'Crack' or cocaine is usually snored. R: Cocaine has a potent stimulating action on CNS, producing a sense of euphoria and increased energy. Both A and R are true and R is correct explanation</p>",
+      "options": [
+        "of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "Both A and R are false statements"
+      ],
+      "answer": 1,
+      "explanation": "<p>Both A and R are true but R is not the correct explanation of A. Coca alkaloid or cocaine is obtained from coca plant Erythroxylum coca, native to South America. Itinterferes with the transport of the neuro-transmitter dopamine. Cocaine, commonly called coke or crack is usually snorted. It has a potent stimulating action on central nervous system, producing a sense of Solutions to euphoria and increased energy. Excessive dosage of cocaine causes hallucinations.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_019",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Arrange these stages of life cycle of Plasmodium in the correct sequence and select the correct option: (i) Sporozoites leave the blood stream and enter the liver cells of man. (ii) Sporozoites present in the salivary glands of female Anopheles mosquito are injected into the blood stream of man. (iii) The parasite reproduces asexually in RBCs, resulting in bursting of RBCs and causing the cycles of fever; released parasites infect new RBCs. (iv) The parasite reproduces asexually in liver cells, ultimately causing the rupturing of cells. (v) Gametocytes, the sexual stages of the pathoge, develop in the RBCs. (vi) Female Anopheles mosquito takes up the gametocytes with blood meal of an infected person. (vii) Mature infective stage of the parasite, i.e., sporozoites escape from intestine and migrate to the mosquito's salivary glands. (viii) Fertilisation and developmental stages of the parasite take place in mosquito's gut.</p>",
+      "options": [
+        "(ii) → (i) → (iv) → (iii) → (v) → (vi) → (viii) → (vii)",
+        "(ii) → (iv) → (i) → (iii) → (v) → (vi) → (vii) → (viii)",
+        "(i) → (ii) → (iv) → (iii) → (v) → (vi) → (viii) → (vii)",
+        "(vi) → (viii) → (vii) → (iv) → (v) → (ii) → (iii) → (i)"
+      ],
+      "answer": 0,
+      "explanation": "<p>(ii) → (i) → (iv) → (iii) → (v) → (vi) → (viii) → (vii) is the correct sequence of events during life cycle of Plsmodium. Plasmodium enters the human body as sporozoites (infectious form) through the bite of infected female Anopheles mosquito (statement ii). The parasites enter liver cells from the blood (statement i) and initially multiply asexually within the liver cells and forms sporozoites. Sporozoites are released by the lysis of hepatocytes (statement iv). The sporozoites then attack the red blood cells (RBCs) and reproduce in the RBCs asexually resulting in their rupture (statement iii). The rupture of RBCs is associated with release of a toxic substance, haemozoin, which is responsible for the chill and high fever recurring every three to four days. The pathogen reproduces asexually in the RBCs to increase in number. Later the sexual stages also develop in the RBCs (statement v). Gametocytes are sexual precursor cells of the malaria parasite that mediate the transmission of the parasite from its mammalian host (man) to the Anopheles mosquito (statement vi). When a female Anopheles mosquito bites an infected person, these parasites enter the mosquito’s body and undergo further development. Fertilization takes place in the gut of mosquito (statement viii). The parasites multiply within the cells of mosquito gut to form sporozoites that later migrate and are stored in the mosquito salivary glands (statement vii). When these mosquitoes bite a human, the sporozoites are introduced into his/her body, thereby causing malarial infection.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_020",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Among the following diseases, for which one is vaccine available?</p>",
+      "options": [
+        "Polio",
+        "Pneumonia",
+        "Tetanus",
+        "All of these"
+      ],
+      "answer": 3,
+      "explanation": "<p>Vaccines are available for polio, pneumonia and tetanus among other diseases. Hence, the diseases mentioned in options A, B and C have vaccines available for their prevention. The use of vaccines and immunisation programmes have enabled us to completely eradicate a deadly disease like smallpox. A large number of other infectious diseases like polio, diphtheria, pneumonia and tetanus have been controlled to a large extent by the use of vaccines.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_021",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Cancer of Muscle: Sarcoma Cancer of melanocytes: _________</p>",
+      "options": [
+        "Sarcoma",
+        "Leukemia",
+        "Melanoma",
+        "Glaucoma"
+      ],
+      "answer": 2,
+      "explanation": "<p>The cancer of mesodermal organs, like muscles, is called sarcoma. Carcinoma of melanocytes of skin is called as melanoma. The cancer of blood (WBCs) is called leukaemia. Cancerous Bone marrow cells produce excess of WBCs, so WBC count increases. Leukemia is of two types: Myeloid leukemiais the cancer of granulocytes (basophils, eosinophils and neutrophils) while Lymphoid leukemia is the cancer of lymphocytes. Galucoma is an eye disorder caused due nto increased pressure of fluid in the eye ball due to blocking of canal of Schlemm.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_022",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Read the following statements regarding the various techniques used in cancer detection and select the incorrect one: Cancer detection is based on biopsy and histopathological studies of the tissue, and blood and bone marrow tests for increased cell counts in</p>",
+      "options": [
+        "case of leukaemia",
+        "In biopsy, a piece of the suspected tissue cut into thin sections is stained and examined under microscope by a pathologist",
+        "Techniques like radiography (use of X-rays), CT (computed tomography) and MRI (magnetic resonance imaging) are very useful to detect cancers of the internal organs",
+        "Computed tomography uses strong magnetic fields and non-ionising radiations to detect physiological changes in living tissues"
+      ],
+      "answer": 3,
+      "explanation": "<p>Statement D is incorrect. Computed tomography uses X-rays to generate a three-dimensional image of the internals of an object. MRI uses strong magnetic fields and non-ionising radiations to accurately detect pathological and physiological changes in the living tissues. Early detection of cancers is essential as it allows the disease to be treated successfully in many cases. Cancer detection is based on biopsy and histopathological studies of the tissue and blood and bone marrow tests for increased cell counts in the case of leukemias. In biopsy, a piece of the suspected tissue cut into thin sections is stained and examined under microscope (histopathological studies) by a pathologist. Techniques like radiography (use of X-rays), CT (computed tomography) and MRI (magnetic resonance imaging) are very useful to detect cancers of the internal organs.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_023",
+      "chapter_id": "bio_26",
+      "source_test": "RT11_02_1845246",
+      "type": "mcq",
+      "stem": "<p>Which of the following is correct for the chemical structure shown in the diagram below?</p>",
+      "options": [
+        "It is generally taken by snorting and injection",
+        "It is obtained from Datura and Erythroxylum coca",
+        "It is generally taken by inhalation and oral ingestion",
+        "It is always taken by injection"
+      ],
+      "answer": 2,
+      "explanation": "<p>The structure shown in the diagram is of a cannabinoid molecule. Cannabinoids are a group of chemicals, which interact with cannabinoid receptors present principally in the brain. Natural cannabinoids are obtained from the inflorescences of the plant Cannabis sativa. The flower tops, leaves and the resin of cannabis plant are used in various combinations to produce marijuana, hashish, charas and ganja. Generally taken by inhalation and oral ingestion, these are known for their effects on cardiovascular system of the body.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_26_023.png"
+    },
+    {
+      "id": "bio_26_024",
+      "chapter_id": "bio_26",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Opium is obtained from:</p>",
+      "options": [
+        "Papaver somniferum",
+        "Rauwolfia serpentina",
+        "Cannabis sativus",
+        "Claviceps purpurea"
+      ],
+      "answer": 0,
+      "explanation": "<p>Opioids are the drugs, which bind to specific opioid receptors present in our central nervous system and gastrointestinal tract. Heroin, commonly called smack is chemically diacetylmorphine which is a white, odourless, bitter crystalline compound. This is obtained by acetylation of morphine, which is extracted from the latex of poppy plant Papaver somniferum.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_025",
+      "chapter_id": "bio_26",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Identify the enzyme that catalyses the step labelled as 'M' in the given Schematic representation of Replication of retrovirus:</p>",
+      "options": [
+        "RNA polymerase",
+        "DNA ligase",
+        "Reverse transcriptase",
+        "Recombinase"
+      ],
+      "answer": 2,
+      "explanation": "<p>The schematic illustrates the replication cycle of a retrovirus within an animal host cell. The crucial step, labeled 'M', shows the conversion of viral RNA into viral DNA. This process is known as reverse transcription, a hallmark of retroviruses. The enzyme that catalyzes the synthesis of DNA from an RNA template is called reverse transcriptase. Therefore, the correct answer is C: Reverse transcriptase.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_26_025.png"
+    },
+    {
+      "id": "bio_26_026",
+      "chapter_id": "bio_26",
+      "source_test": "PT03_1851311",
+      "type": "mcq",
+      "stem": "<p>Identify the statement that is NOT correct:</p>",
+      "options": [
+        "Each antibody has two light and two heavy chains",
+        "The heavy and light chains are held together by disulfide bonds",
+        "Antigen binding site is located at C-terminal region of antibody molecules",
+        "Constant region of heavy and light chains are located at C-terminus of antibody molecules"
+      ],
+      "answer": 2,
+      "explanation": "<p>Each antibody molecule has four peptide chains, two small called light chains and two longer called heavy chains. Hence, an antibody is represented as H2L2. The constant region of heavy and light chains are located at C-terminus of antibody molecules while the variable region which has antigen binding sites, is located at the N-terminus of the antibody molecule.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_027",
+      "chapter_id": "bio_26",
+      "source_test": "PT03_1851311",
+      "type": "statement",
+      "stem": "<p>Find out the true (T) / false (F) statements and choose the correct option: I. Infectious diseases like polio, diptheria, pneumonia and tetanus have been controlled to a large extent by the use of vaccines. II. Memory-based innate immunity evolved in higher vertebrates based on the ability to differentiate foreign organisms from self-cells. III. Due to decrease in helper T-cells, the AIDS patient starts suffering from infections like Mycobacterium, viruses, fungi and even parasites like Toxoplasma. IV. Small pox has been eradicated from the world by the use of vaccines.</p>",
+      "options": [
+        "I - T, II - F, III - T, IV - F",
+        "I - F, II - F, III - T, IV - T",
+        "I - T, II - F, III - F, IV - T",
+        "I - T, II - F, III - T, IV - T"
+      ],
+      "answer": 3,
+      "explanation": "<p>Statement II is false, all other statements are true. The use of vaccines and immunisation programmes have enabled us to completely eradicate a deadly disease like smallpox. A large number of other infectious diseases like polio, diphtheria, pneumonia and tetanus have been controlled to a large extent by the use of vaccines. Memory-based acquired immunity evolved in higher vertebrates based on the ability to differentiate foreign organisms (e.g., pathogens) from self-cells. Due to decrease in the number of helper T-lymphocytes, the AIDS patient starts suffering from infections that could have been otherwise overcome such as those due to bacteria especially Mycobacterium, viruses, fungi and even parasites like Toxoplasma. The patient becomes so immuno-deficient that he/she is unable to protect himself/herself against these infections.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    }
+  ]
+}
