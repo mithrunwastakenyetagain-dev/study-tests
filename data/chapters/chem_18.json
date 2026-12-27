@@ -3,8 +3,8 @@
   "num": 18,
   "subject": "Chemistry",
   "name": "Practical Chemistry & p-Block (NMC)",
-  "questionCount": 2,
-  "count": 2,
+  "questionCount": 115,
+  "count": 115,
   "questions": [
     {
       "id": "chem_18_001",
@@ -36,6 +36,1927 @@
       ],
       "answer": 2,
       "explanation": "<p>Acetate ion (CH<sub>3</sub>COO<sup>&minus;</sup>) evolves acetic acid vapours (vinegar-like odour) on heating with conc. H<sub>2</sub>SO<sub>4</sub> (note: dil. H<sub>2</sub>SO<sub>4</sub> gives no characteristic gas at room temperature without heating in the prompt's wording). Its confirmatory test is the neutral FeCl<sub>3</sub> test, which gives a deep blood-red coloration due to formation of [Fe<sub>3</sub>(OH)<sub>2</sub>(CH<sub>3</sub>COO)<sub>6</sub>]<sup>+</sup> that disappears on adding dilute HCl. Chromyl chloride and AgNO<sub>3</sub> curdy white precipitate confirm Cl<sup>&minus;</sup>; brown ring test confirms NO<sub>3</sub><sup>&minus;</sup>.</p>\n<p><strong>Therefore, option (C) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_003",
+      "chapter_id": "chem_18",
+      "source_test": "59_08_08_2026 · Q63",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following properties of glucose cannot be explained by its open chain structure? (i) Glucose does not form hydrogen sulphite with NaHSO3 (ii) On oxidation with HNO3 glucose gives saccharic acid. (iii) Glucose is found to exist in two different crystalline forms which are named as 𝛼 and 𝛽.</p>",
+      "options": [
+        "(ii) only",
+        "(i) and (iii)",
+        "(ii) and (iii)",
+        "(i) and (ii)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>(ii) only</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/chem_18_003.png"
+    },
+    {
+      "id": "chem_18_004",
+      "chapter_id": "chem_18",
+      "source_test": "59_08_08_2026 · Q75",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Select the evidence for the open chain structure of glucose</p>",
+      "options": [
+        "Reaction with Tollen’s reagent",
+        "Reduction with Fehling’s solution",
+        "Reaction with 𝐻𝐼/∆",
+        "Cyanohydrin formation with 𝐻𝐶𝑁"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Reaction with Tollen’s reagent</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/chem_18_004.png"
+    },
+    {
+      "id": "chem_18_005",
+      "chapter_id": "chem_18",
+      "source_test": "59_08_08_2026 · Q83",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Glucose give silver mirror test with Tollen’s reagent. It shows the presence of</p>",
+      "options": [
+        "Acidic group",
+        "Alcoholic group",
+        "Ketonic group",
+        "Aldehydic group"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Acidic group</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_006",
+      "chapter_id": "chem_18",
+      "source_test": "60_17_08_2026 · Q46",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The maximum covalency of a non &ndash; metallic group 15 element ′𝐸′ with weakest 𝐸 − 𝐸 bond is</p>",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_007",
+      "chapter_id": "chem_18",
+      "source_test": "60_17_08_2026 · Q47",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>𝑃𝐶𝑙5 is well known but 𝑁𝐶𝑙5 is not, because</p>",
+      "options": [
+        "nitrogen is less reactive than phosphorus",
+        "nitrogen doesn’t have d &ndash; orbitals in its valence shell",
+        "catenation tendency is weaker in nitrogen than phosphorus",
+        "size of phosphorus is larger than nitrogen"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>nitrogen is less reactive than phosphorus</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_008",
+      "chapter_id": "chem_18",
+      "source_test": "60_17_08_2026 · Q49",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>A group 15 element, which is a metal and forms a hydride with strongest reducing power among group 15 hydrides. The element is</p>",
+      "options": [
+        "𝑆𝑏",
+        "𝑃",
+        "𝐴𝑠",
+        "𝐵𝑖"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑆𝑏</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_009",
+      "chapter_id": "chem_18",
+      "source_test": "60_17_08_2026 · Q53",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Identify the incorrect statements about group 15 elements : (A) Dinitrogen is a diatomic gas which acts like an inert gas at room temperature (B) The common oxidation states of these elements are −3, +3 𝑎𝑛𝑑 + 5. (C) Nitrogen has unique ability to form 𝑝𝜋 − 𝑝𝜋 multiple the group (D) The stability of +5 oxidation states increases down the group (E) Nitrogen shows a maximum covalency of 6. Choose the correct answer from the options given below :</p>",
+      "options": [
+        "(A), (C), (E) only",
+        "(D) and (E) only",
+        "(B),(D),(E) only",
+        "(A),(B),(D) only"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>(A), (C), (E) only</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_010",
+      "chapter_id": "chem_18",
+      "source_test": "60_17_08_2026 · Q54",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Choose the correct statements about the hydrides of group 15 elements. A. The stability of the hydrides decreases in the order 𝑁𝐻3 < 𝑃𝐻3 > 𝐴𝑠𝐻3 > 𝑆𝑏𝐻3 > 𝐵𝑖𝐻3 B. The reducing ability of the hydride increases in the order 𝑁𝐻3 < 𝑃𝐻3𝐴𝑠𝐻3 < 𝑆𝑏𝐻3 < 𝐵𝑖𝐻3 C. Among the hydride, 𝑁𝐻3 is strong reducing agent while 𝐵𝑖𝐻3 is mild reducing agent D. The basicity of the hydrides increases in the order 𝑁𝐻3 < 𝑃𝐻3 < 𝐴𝑠𝐻3 < 𝑆𝑏𝐻3 < 𝐵𝑖𝐻3 Choose the most appropriate from the options given below :</p>",
+      "options": [
+        "𝐴 𝑎𝑛𝑑 𝐷 𝑜𝑛𝑙𝑦",
+        "𝐵 𝑎𝑛𝑑 𝐶 𝑜𝑛𝑙𝑦",
+        "𝐶 𝑎𝑛𝑑 𝐷 𝑜𝑛𝑙𝑦",
+        "𝐴 𝑎𝑛𝑑 𝐵 𝑜𝑛𝑙𝑦"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐴 𝑎𝑛𝑑 𝐷 𝑜𝑛𝑙𝑦</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_011",
+      "chapter_id": "chem_18",
+      "source_test": "60_17_08_2026 · Q58",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The compound that gives a positive iodoform test is :-</p>",
+      "options": [
+        "1-pentanol",
+        "2- pentanone",
+        "3- pentanone",
+        "pentanal"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1-pentanol</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_012",
+      "chapter_id": "chem_18",
+      "source_test": "60_17_08_2026 · Q62",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>On reaction of lead sulphide with dilute nitric acid which of the following is not formed ?</p>",
+      "options": [
+        "Sulphur",
+        "Nitric oxide",
+        "Lead nitrate",
+        "Nitrous oxide"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Sulphur</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_013",
+      "chapter_id": "chem_18",
+      "source_test": "60_17_08_2026 · Q71",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following compound on treatment with 𝐿𝑖𝐴𝐼𝐻4 will give a product that will give positive iodoform test ?</p>",
+      "options": [
+        "𝐶𝐻3𝐶𝐻2𝐶𝐻𝑂",
+        "𝐶𝐻3𝐶𝐻2𝐶𝑂2𝐶𝐻3",
+        "𝐶𝐻3𝐶𝐻2𝑂𝐶𝐻2𝐶𝐻3",
+        "𝐶𝐻3𝐶𝑂𝐶𝐻3"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐶𝐻3𝐶𝐻2𝐶𝐻𝑂</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_014",
+      "chapter_id": "chem_18",
+      "source_test": "61_22_08_26 · Q46",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>A solution of aluminium chloride is electrolysed for 30 minutes using a current of 2𝐴. The amount of the aluminium deposited at eh cathode is _______[Given , molar mass of aluminium and chlorine are 27 𝑔 𝑚𝑜𝑙−1 and 35.5 𝑔 𝑚𝑜𝑙−1 respectively. Faraday constant = 96500 𝐶 𝑚𝑜𝑙−1]</p>",
+      "options": [
+        "1.007 𝑔",
+        "0.336 𝑔",
+        "0.441 𝑔",
+        "1.660 𝑔"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1.007 𝑔</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_015",
+      "chapter_id": "chem_18",
+      "source_test": "61_22_08_26 · Q47",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following electroyte can be used to obtained 𝐻2𝑆2𝑂8 by the process of electrolysis ?</p>",
+      "options": [
+        "Acidified dilute solution of sodium sulphare",
+        "Dilute solution of sulphuric acid",
+        "Concentrated solution of sulphuric acid",
+        "Dilute solution of sodium sulphate"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Acidified dilute solution of sodium sulphare</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_016",
+      "chapter_id": "chem_18",
+      "source_test": "62_29_08_2026_CT05 · Q56",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Two products 𝑋 𝑎𝑛𝑑 𝑌 are formed in the following reaction sequence. The suitable method that can be used for the separation of products 𝑋 𝑎𝑛𝑑 𝑌 is :</p>",
+      "options": [
+        "Fractional distillation",
+        "Sublimation",
+        "Differential extraction",
+        "Continuous extraction"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Fractional distillation</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_017",
+      "chapter_id": "chem_18",
+      "source_test": "62_29_08_2026_CT05 · Q71",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Consider the following reaction, and choose the correct option</p>",
+      "options": [
+        "On treating compound 𝑃 with saturated 𝑁𝑎𝐻𝐶𝑂3 solution, brisk effervescence is observed",
+        "Compound 𝑃 can be prepared by treating benzene with anhydrous 𝐴𝑙𝐶𝑙3 and 𝐶𝐻3𝐶𝑂𝐶𝑙",
+        "On treatment with bromine water compound 𝑃 gives a white precipitate",
+        "Compound 𝑃 is obtained by the hydrogenation of benzoyl chloride with 𝑃𝑑 𝑜𝑛 𝐵𝑎𝑆𝑂4"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>On treating compound 𝑃 with saturated 𝑁𝑎𝐻𝐶𝑂3 solution, brisk effervescence is observed</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_018",
+      "chapter_id": "chem_18",
+      "source_test": "24_01_11_2025 · Q54",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In the Lassaigne’s test for nitrogen in an organic compound, the Prussian blue colour is obtained due to the formation of</p>",
+      "options": [
+        "𝑁𝑎4[𝐹𝑒 𝐶𝑁 6]",
+        "𝐹𝑒4 𝐹𝑒 𝐶𝑁 6 3",
+        "𝐹𝑒2[𝐹𝑒 𝐶𝑁 6]",
+        "𝐹𝑒3 𝐹𝑒 𝐶𝑁 6 4"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑁𝑎4[𝐹𝑒 𝐶𝑁 6]</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_019",
+      "chapter_id": "chem_18",
+      "source_test": "24_01_11_2025 · Q56",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>A sample of 0.50 𝑔 of an organic compound was treated according to Kjeldahl’s method. The ammonia evolved was absorbed in 50 𝑚𝐿 of 0.5 𝑀 𝐻2𝑆𝑂4. The residual acid required 60 𝑚𝐿 of 0.5 𝑀 solution of 𝑁𝑎𝑂𝐻 for neutralization. The percentage composition of nitrogen in the compound.</p>",
+      "options": [
+        "65%",
+        "56%",
+        "35%",
+        "53%"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>65%</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_020",
+      "chapter_id": "chem_18",
+      "source_test": "24_01_11_2025 · Q57",
+      "type": "match_table",
+      "section": "Chemistry",
+      "stem": "<p>Match Column &ndash; I and Column &ndash; II and select the correct option. Column &ndash; I Column &ndash; II (P) Dumas method (i) 𝐴𝑔𝑁𝑂3 (Q) Kjeldahl’s method (ii) 𝑆𝑖𝑙𝑖𝑐𝑎 𝑔𝑒𝑙 (R) Carius method (iii) 𝑁𝑖𝑡𝑟𝑜𝑔𝑒𝑛 𝑔𝑎𝑠 (S) Chromatography (iv) 𝐴𝑚𝑚𝑜𝑛𝑖𝑢𝑚 𝑠𝑢𝑙𝑝𝑕𝑎𝑡𝑒 P Q R S P Q R S</p>",
+      "options": [
+        "(iii) (i) (ii) (iv)",
+        "(i) (ii) (iii) (iv)",
+        "(i) (iv) (iii) (ii)",
+        "(iii) (iv) (i) (ii)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>(iii) (i) (ii) (iv)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_021",
+      "chapter_id": "chem_18",
+      "source_test": "24_01_11_2025 · Q59",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In the sulphur estimation, 0.157 𝑔 of an organic compound gave 0.4813 𝑔 of barium sulphate, what is the percentage of sulphur in the compound ?</p>",
+      "options": [
+        "42%",
+        "24%",
+        "14%",
+        "25%"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>42%</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_022",
+      "chapter_id": "chem_18",
+      "source_test": "24_01_11_2025 · Q60",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In an organic compound, phosphorus is estimated as</p>",
+      "options": [
+        "𝑀𝑔2𝑃2𝑂7",
+        "𝑀𝑔3 𝑃𝑂4 2",
+        "𝐻3𝑃𝑂4",
+        "𝑃2𝑂5"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑀𝑔2𝑃2𝑂7</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_023",
+      "chapter_id": "chem_18",
+      "source_test": "24_01_11_2025 · Q75",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Glycerol can be separated from spent &ndash; lye in soap industry by</p>",
+      "options": [
+        "Chromatogrphy",
+        "sublimation",
+        "fractional distillation",
+        "distillation under reduced pressure"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Chromatogrphy</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_024",
+      "chapter_id": "chem_18",
+      "source_test": "24_01_11_2025 · Q76",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>A mixture of 𝑜− nitrophenol and 𝑝−nitrophenol can be separated by</p>",
+      "options": [
+        "fractional distillation",
+        "sublimation",
+        "chemical separation",
+        "steam distillation"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>fractional distillation</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_025",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q46",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In diamond, carbon have</p>",
+      "options": [
+        "𝑠𝑝3 hybridisation",
+        "𝑠𝑝 hybridisation",
+        "𝑠𝑝2 hybridisation",
+        "𝑠𝑝3𝑑2 hybridisation"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑠𝑝3 hybridisation</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_026",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q47",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which one of the following elements of group 13 𝑐𝑎𝑛 react with alkali solutions to give 𝐻2 gas ?</p>",
+      "options": [
+        "Boron",
+        "Aluminium",
+        "Gallium",
+        "All of these"
+      ],
+      "answer": 3,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>All of these</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_027",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q48",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which one of the following elements is unable to form 𝑀𝐹6 3− ion ?</p>",
+      "options": [
+        "Boron",
+        "Aluminium",
+        "Galium",
+        "Indium"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Boron</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_028",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q50",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In graphite and diamond, the percentage of 𝑃−𝑐ℎ𝑎𝑟𝑎𝑐𝑡𝑒𝑟𝑠 of the hybrid orbitals in hybridization are respectively :</p>",
+      "options": [
+        "33 𝑎𝑛𝑑 25",
+        "67 𝑎𝑛𝑑 75",
+        "50 𝑎𝑛𝑑 75",
+        "33 𝑎𝑛𝑑 75"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>33 𝑎𝑛𝑑 25</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_029",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q51",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which one of the following is NOT correct ?</p>",
+      "options": [
+        "Boron shows a diagonal relationship with silicon",
+        "Boron occurs in nature as its oxide (borates)",
+        "Boron shows allotropy but silicon does not",
+        "Boron and silicon form a number of hydrides"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Boron shows a diagonal relationship with silicon</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_030",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q52",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In graphite, the bond is</p>",
+      "options": [
+        "Ionic",
+        "Covalent",
+        "Co &ndash;ordinate",
+        "Metallic"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Ionic</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_031",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q56",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Group 14 elements have general electronic configuration</p>",
+      "options": [
+        "𝑛𝑠2",
+        "𝑛𝑠2𝑛𝑝4",
+        "𝑛𝑠2𝑛𝑝6",
+        "𝑛𝑠2𝑛𝑝2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑛𝑠2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_032",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q58",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Aluminium forms 𝐴𝑙𝐹6 3− but boron doesnot form 𝐵𝐹6 3− because</p>",
+      "options": [
+        "The atomic size of 𝐵 is small",
+        "of absence of vacant d &ndash; orbital in B atom",
+        "of high 𝑙.𝑃 of B &ndash; atom",
+        "B is non &ndash; metal"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>The atomic size of 𝐵 is small</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_033",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q59",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The metallic character of group 14</p>",
+      "options": [
+        "Decreases from to bottom",
+        "Increases from top to bottom",
+        "Does not change gradually",
+        "Metallic character is not seen"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Decreases from to bottom</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_034",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q62",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Given below are the atomic numbers of some group 14 elements. The atomic number of the element with lowest melting point is :</p>",
+      "options": [
+        "14",
+        "6",
+        "82",
+        "50"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>14</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_035",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q63",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The elements of group 13 with highest and lowest first ionization enthalpies are respectively</p>",
+      "options": [
+        "B and Ga",
+        "B and Tl",
+        "Tl and B",
+        "B and ln"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>B and Ga</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_036",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q64",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following elements can be involved in 𝑝𝜋−𝜌𝜋 bonding ?</p>",
+      "options": [
+        "Carbon",
+        "Nitrogen",
+        "Phosphorus",
+        "Boron"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Carbon</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_037",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q65",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In which of the following reaction boron does not act as a reducing</p>",
+      "options": [
+        "𝐵 +𝐶𝑂2→",
+        "𝐵 +𝑀𝑔→",
+        "𝐵 +𝑆𝑖𝑂2→",
+        "𝐵 +𝐻𝑁𝑂3→"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐵 +𝐶𝑂2→</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_038",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q66",
+      "type": "statement",
+      "section": "Chemistry",
+      "stem": "<p>Given below are two statements : Statement I : The first ionization enthalpy of group elements is higher than the corresponding element group 13. Statement II : Melting points and boiling points of 13 elements are in general much higher than those corresponding elements of group 14. In the light of the above statements, choose the most appropriate answer from the options given below :</p>",
+      "options": [
+        "Statement I is correct but statement II is incorrect",
+        "statement I is incorrect but statement II is correct",
+        "Both statement I and II are correct",
+        "Both the statement I and II are incorrect"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Statement I is correct but statement II is incorrect</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_039",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q69",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Boron is unable to form 𝐵𝐹6 3− ions due to</p>",
+      "options": [
+        "non &ndash; availability of 𝑑−orbitals",
+        "small size of boron atom",
+        "non &ndash; metallic nature",
+        "less reactivity towards halogens"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>non &ndash; availability of 𝑑−orbitals</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_040",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q70",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>All elements except carbon in group 14 have a tend to show maximum covalency of six</p>",
+      "options": [
+        "Due to absence of vacant d &ndash; orbital",
+        "Due to presence of vacant d &ndash; orbitals",
+        "Due to presence of partially filled d &ndash; orbitals",
+        "Due to presence of completely filled d &ndash; orbitals"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Due to absence of vacant d &ndash; orbital</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_041",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q74",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Tendency of carbon for catenation is because carbon atom bond energy is</p>",
+      "options": [
+        "Low",
+        "High",
+        "zero",
+        "Negative"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Low</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_042",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q75",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which group 14 element from acidic oxide in +4 oxidation state ?</p>",
+      "options": [
+        "Carbon",
+        "Silicon",
+        "Both (a) and (b)",
+        "Lead"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Carbon</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_043",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q76",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following property does not support anomalous behavior of Boron ?</p>",
+      "options": [
+        "Small size",
+        "High electronegativity",
+        "High ionization energy",
+        "Formation of trihalides"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Small size</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_044",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q77",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The most abundant metal by mass in earth’s crust is</p>",
+      "options": [
+        "Silicon",
+        "Germanium",
+        "Aluminium",
+        "Arsenic"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Silicon</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_045",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q78",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Choose the correct statements about allotropes of carbon I. Graphite has layered structure II. Buckminster fullerence is not aromatic in nature III. The distance between two adjacent layers in gra is 141.5 𝑝𝑚 IV. The hybridization of carbons in graphite and Buckminster fullerene is same</p>",
+      "options": [
+        "𝐼 𝑎𝑛𝑑 𝐼𝑉",
+        "𝐼 𝑎𝑛𝑑 𝐼𝐼",
+        "𝐼𝐼 𝑎𝑛𝑑 𝐼𝐼𝐼",
+        "𝐼𝐼𝐼 𝑎𝑛𝑑 𝐼𝑉"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐼 𝑎𝑛𝑑 𝐼𝑉</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_046",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q80",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The element that does not show catenation is</p>",
+      "options": [
+        "𝑆𝑛",
+        "𝐺𝑒",
+        "𝑃𝑏",
+        "𝑆𝑖"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑆𝑛</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_047",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q82",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Identify the correct statements from the following : (I) 𝐶𝑂2(𝑔) is used as a refrigerant for ice &ndash; cream and frozen food (II) The structure of 𝐶60 contains twelve six &ndash; carbon and twenty five &ndash; carbon rings (III) 𝑍𝑆𝑀− 5, a type of Zeolite, is used to convert alco into gasoline. (IV) 𝐶𝑂 is a colorless and odorless gas</p>",
+      "options": [
+        "(III) and (IV) only",
+        "(I) and (II) and (III) only",
+        "(I) and (III) only",
+        "(II) and (III) only"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>(III) and (IV) only</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_048",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q83",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>On moving down the group 13 density</p>",
+      "options": [
+        "Increases",
+        "decreases",
+        "First decreases then increases",
+        "Remains same"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Increases</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_049",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q84",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the statements about aluminium is not correct</p>",
+      "options": [
+        "It liberates hydrogen from acids as well as alkalies.",
+        "It liberates hydrogen from acids but not from alkalies",
+        "It liberates hydrogen from hot alkali solution",
+        "It liberates hydrogen from boiling water"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>It liberates hydrogen from acids as well as alkalies.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_050",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q86",
+      "type": "statement",
+      "section": "Chemistry",
+      "stem": "<p>Given below are two statements : Statement I : Boron is extremely hard indicating its high lattice energy Statement II : Boron has highest melting and boiling point compared to its other group members. In the light of the above statements, choose the most appropriate answer from the options given below :</p>",
+      "options": [
+        "Statement I is correct but statement II is incorrect",
+        "statement I is incorrect but statement II is correct",
+        "Both statement I and II are correct",
+        "Both the statement I and II are incorrect"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Statement I is correct but statement II is incorrect</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_051",
+      "chapter_id": "chem_18",
+      "source_test": "30_13_12_2025 · Q89",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The correct order of atomic radii of group 13 elements is</p>",
+      "options": [
+        "𝐴𝑙 >𝑇𝑙 >𝐺𝑎 >𝑙𝑛",
+        "𝐴𝑙 >𝐺𝑎 > ln >𝑇𝑙",
+        "𝑇𝑙 >𝑙𝑛 >𝐺𝑎 >𝐴𝑙",
+        "𝑇𝑙 >𝑙𝑛 >𝐴𝑙 >𝐺𝑎"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐴𝑙 >𝑇𝑙 >𝐺𝑎 >𝑙𝑛</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_052",
+      "chapter_id": "chem_18",
+      "source_test": "44_04_04_2026 · Q48",
+      "type": "assertion_reason",
+      "section": "Chemistry",
+      "stem": "<p>Given below are two statements: one is labeled as Assertion(A) and the other is labeled as Reason(R). Assertion(A): Melting point of Boron (2453 K) is unusually high in group 13 elements Reason(R): Solid Boron has a very strong crystalline lattice. In the light of the above statements, choose the most appropriate answer from the options given below</p>",
+      "options": [
+        "Both A and R are correct but R is not the correct explanation of A",
+        "Both A and R are correct and R is the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both A and R are correct but R is not the correct explanation of A</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/chem_18_052.png"
+    },
+    {
+      "id": "chem_18_053",
+      "chapter_id": "chem_18",
+      "source_test": "44_04_04_2026 · Q52",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Given below are two statements Statement (I): The first ionization enthalpy of group 14 elements is higher than the corresponding elements of group 13 Statement (II): Melting points and boiling points of group 13 elements are in general much higher than those the corresponding elements of group 14 In the light of the above statements, choose the most appropriate answer from the options given below</p>",
+      "options": [
+        "Statement I is correct but Statement II is incorrect",
+        "Statement I is incorrect but Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Statement I is correct but Statement II is incorrect</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/chem_18_053.png"
+    },
+    {
+      "id": "chem_18_054",
+      "chapter_id": "chem_18",
+      "source_test": "44_04_04_2026 · Q57",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In which of the following reaction boron does not act as a reducing agent?</p>",
+      "options": [
+        "𝐵 +𝐶𝑂2 →",
+        "𝐵 +𝑀𝑔 →",
+        "𝐵 +𝑆𝑖𝑂2 →",
+        "𝐵 +𝐻𝑁𝑂3 →"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐵 +𝐶𝑂2 →</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_055",
+      "chapter_id": "chem_18",
+      "source_test": "44_04_04_2026 · Q84",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Boron cannot form which one of the following anions?</p>",
+      "options": [
+        "𝐵𝐻4 −",
+        "𝐵 𝑂𝐻 4 −",
+        "𝐵𝑂2 −",
+        "𝐵𝐹6 3−"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐵𝐻4 −</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_056",
+      "chapter_id": "chem_18",
+      "source_test": "44_04_04_2026 · Q89",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The number of neutrons present in the more abundant isotope of boron is ‘𝑥’. Amorphous boron upon heating with air forms a product, in which the oxidation state of boron is ‘𝑦’. The value of 𝑥 +𝑦 is</p>",
+      "options": [
+        "4",
+        "6",
+        "3",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_057",
+      "chapter_id": "chem_18",
+      "source_test": "45_11_04_2026 · Q59",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>A purple compound of manganese 𝑋 decomposes on heating to give manganese compounds 𝑌, 𝑍 and evolve oxygen gas. Also, compound 𝑍 reacts with potassium hydroxide in the presence of potassium nitrate to given compound 𝑌. From the given information, identify 𝑋 to 𝑍. X Y Z X Y Z</p>",
+      "options": [
+        "𝐾𝑀𝑛𝑂4 𝐾2𝑀𝑛𝑂4 𝑀𝑛𝑂2",
+        "𝐾2𝑀𝑛𝑂4 𝐾𝑀𝑛𝑂4 𝑀𝑛𝑂2",
+        "𝐾𝑀𝑛𝑂4 𝑀𝑛𝑂2 𝐾2𝑀𝑛𝑂4",
+        "𝑀𝑛𝑂2 𝐾𝑀𝑛𝑂4 𝐾2𝑀𝑛𝑂4"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐾𝑀𝑛𝑂4 𝐾2𝑀𝑛𝑂4 𝑀𝑛𝑂2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_058",
+      "chapter_id": "chem_18",
+      "source_test": "45_11_04_2026 · Q88",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In neutral or faintly alkaline medium, 𝐾𝑀𝑛𝑂4 being a powerful oxidant can oxidize, thiosulphate almost quantitatively, to sulphate. In this reaction overall change in oxidation state of manganese will be</p>",
+      "options": [
+        "5",
+        "1",
+        "0",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>5</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_059",
+      "chapter_id": "chem_18",
+      "source_test": "46_18_04_2026_CT02 · Q54",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Atomic radius of 𝐺𝑎(135 𝑝𝑚) is less than that of 𝐴𝑙 143 𝑝𝑚 because</p>",
+      "options": [
+        "of the small variation in the inner core of the electronic configuration",
+        "of poor screening effect of 𝑑-electrons for the outer electrons from the increased nuclear charge in gallium",
+        "of the large difference in 𝑑-electrons",
+        "of the inert pair effect"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>of the small variation in the inner core of the electronic configuration</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_060",
+      "chapter_id": "chem_18",
+      "source_test": "46_18_04_2026_CT02 · Q55",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The relative stability of +1 oxidation state of group 13 elements follows the order</p>",
+      "options": [
+        "𝐴𝑙 <𝐺𝑎 <𝑇𝑙 >𝐼𝑛",
+        "𝐴𝑙 <𝐺𝑎 <𝐼𝑛 <𝑇𝑙",
+        "𝑇𝑙 <𝐼𝑛 <𝐺𝑎 <𝐴𝑙",
+        "𝐺𝑎 <𝐴𝑙 <𝐼𝑛 <𝑇𝑙"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐴𝑙 <𝐺𝑎 <𝑇𝑙 >𝐼𝑛</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_061",
+      "chapter_id": "chem_18",
+      "source_test": "46_18_04_2026_CT02 · Q56",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following statements is correct regarding group 13 elements?</p>",
+      "options": [
+        "Density increases down the group from B to 𝐺𝑎 and then decrease upto 𝑇𝑙",
+        "Boiling point of gallium is very high 2676 𝐾",
+        "Boron is a soft non-metal",
+        "Boron has high electrical conductivity"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Density increases down the group from B to 𝐺𝑎 and then decrease upto 𝑇𝑙</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_062",
+      "chapter_id": "chem_18",
+      "source_test": "46_18_04_2026_CT02 · Q57",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following is the correct order of first ionization enthalpy of group 14 elements?</p>",
+      "options": [
+        "𝑆𝑖 >𝐺𝑒 >𝑆𝑛 >𝑃𝑏",
+        "𝑆𝑖 >𝐺𝑒 >𝑆𝑛 <𝑃𝑏",
+        "𝑆𝑖 <𝐺𝑒 <𝑆𝑛 <𝑃𝑏",
+        "𝑆𝑖 <𝐺𝑒 <𝑆𝑛 >𝑃𝑏"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑆𝑖 >𝐺𝑒 >𝑆𝑛 >𝑃𝑏</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_063",
+      "chapter_id": "chem_18",
+      "source_test": "46_18_04_2026_CT02 · Q58",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The tendency of group 14 elements to show +2 oxidation state increases in the sequence of</p>",
+      "options": [
+        "𝐺𝑒 =𝑆𝑛 <𝑃𝑏 <𝐶 <𝑆𝑖",
+        "𝐶 <𝑆𝑖 <𝐺𝑒 <𝑆𝑛 <𝑃𝑏",
+        "𝐶 >𝑆𝑖 >𝐺𝑒 >𝑆𝑛 >𝑃𝑏",
+        "𝐶 <𝑆𝑖 <𝐺𝑒 >𝑆𝑛 =𝑃𝑏"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐺𝑒 =𝑆𝑛 <𝑃𝑏 <𝐶 <𝑆𝑖</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_064",
+      "chapter_id": "chem_18",
+      "source_test": "46_18_04_2026_CT02 · Q84",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following are the examples of pseudounimolecular reactions? (1) Acid catalyzed hydrolysis of an ester (2) Inversion of cane sugar (3) Decomposition of ozone (4) Decomposition of 𝑁2𝑂5 Select the correct answers using the codes given below:</p>",
+      "options": [
+        "1 and 2",
+        "1 and 3",
+        "2,3 and 4",
+        "1,2 and 4"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1 and 2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/chem_18_064.png"
+    },
+    {
+      "id": "chem_18_065",
+      "chapter_id": "chem_18",
+      "source_test": "49_13_05_2026 · Q71",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following lanthanoid shows +4 oxidation state to acquire noble gas configuration ? (At nos : 𝐿𝑎 = 57,𝐶𝑒 = 58,𝐸𝑢 = 63 𝑎𝑛𝑑 𝑌𝑏 = 70)</p>",
+      "options": [
+        "𝐶𝑒",
+        "𝑌𝑏",
+        "𝐿𝑎",
+        "𝐸𝑢"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐶𝑒</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_066",
+      "chapter_id": "chem_18",
+      "source_test": "49_13_05_2026 · Q79",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which one of the following statements related to lanthanons is incorrect ?</p>",
+      "options": [
+        "Europium shows +2 oxidation state",
+        "The basicity decreases as the ionic radius decreases from Pr𝑡𝑜 𝐿𝑢",
+        "All the lanthanons are much more reactive than aluminium",
+        "𝐶𝑒(+4) solutions are widely used as oxidizing agent in volumetric analysis"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Europium shows +2 oxidation state</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_067",
+      "chapter_id": "chem_18",
+      "source_test": "50_06_06_2026_CT03 · Q74",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In a qualitative analysis, 𝐵𝑖3+ is detected by appearance of precipitate of 𝐵𝑖𝑂 𝑂𝐻 𝑠 . Calculate 𝑝𝐻 when the following equilibrium exists at 298 𝐾. 𝐵𝑖𝑂 𝑂𝐻 𝑠 ⇌𝐵𝑖𝑂+ 𝑎𝑞 +𝑂𝐻− 𝑎𝑞 , 𝐾 = 4 &times; 10−10 (Given: log 2 = 0.3010)</p>",
+      "options": [
+        "8.714",
+        "4.699",
+        "5.286",
+        "9.301"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>8.714</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_068",
+      "chapter_id": "chem_18",
+      "source_test": "55_11_07_2026_CT04 · Q60",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following is not true about hydroboration &ndash; oxidation reaction?</p>",
+      "options": [
+        "𝐵𝐻3 acts as electrophile",
+        "Markownikoff rule is followed for major product",
+        "Electrophilic addition forms the product",
+        "Boric acid is formed as a by &ndash; product"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐵𝐻3 acts as electrophile</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_069",
+      "chapter_id": "chem_18",
+      "source_test": "55_11_07_2026_CT04 · Q75",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Aryl halides are extremely less reactive towards nucleophilic substitution than alkyl halides. Which of the following accounts for this? (i) Due to resonance in aryl halides (ii) In alkyl halides, carbon atom in 𝐶 − 𝑋 bond is 𝑠𝑝2 hybridized whereas in aryl halides carbon atom in 𝐶 − 𝑋 bond is 𝑠𝑝3 hybridized (iii) Due to stability of phenyl cation (iv) Due to possible repulsion there are less chances of neucleophile to approach electron rich arenes</p>",
+      "options": [
+        "(i), (ii) and (iv)",
+        "(i), (ii) and (iii)",
+        "(i) and (iv)",
+        "(ii), (iii) and (iv)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>(i), (ii) and (iv)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_070",
+      "chapter_id": "chem_18",
+      "source_test": "55_11_07_2026_CT04 · Q76",
+      "type": "match_table",
+      "section": "Chemistry",
+      "stem": "<p>Match the following Column I Column II (A) Chloroform (p) Antiseptic (B) Iodoform (q) Insecticide (C) Dichloromethane (r) Anaesthetic (D) DDT (s) Propellant</p>",
+      "options": [
+        "A &ndash; s, B &ndash; p, C &ndash; r, D &ndash; q",
+        "A &ndash; r, B &ndash; p, C &ndash; s, D &ndash; q",
+        "A &ndash; q, B &ndash; s, C &ndash; p, D &ndash; q",
+        "A &ndash; r, B &ndash; s, C &ndash; p, D &ndash; q"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>A &ndash; s, B &ndash; p, C &ndash; r, D &ndash; q</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_071",
+      "chapter_id": "chem_18",
+      "source_test": "PT03_21_12_2026 · Q52",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following reactions can be classified as disproportionation reactions?</p>",
+      "options": [
+        "P4 + 3NaOH + 3H2O ⟶ PH3 + 3NaH2PO2",
+        "Cl2 + 2𝑁𝑎𝑂𝐻(𝑐𝑜𝑙𝑑, 𝑑𝑖𝑙. ) ⟶ 𝑁𝑎𝐶𝑙 + 𝑁𝑎𝐶𝑙𝑂 + H2O",
+        "IO3 ⁻ + 5I⁻ + 6H+ ⟶ 3I2 + 3H2O",
+        "NH4NO3 →(Δ) N2O + 2H2O Select the correct option from the following: (a) (a) and (b) only (b) (b) and (c) only (c) (a), (b) and (d) (d) (a), (c) and (d)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>P4 + 3NaOH + 3H2O ⟶ PH3 + 3NaH2PO2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_072",
+      "chapter_id": "chem_18",
+      "source_test": "PT03_21_12_2026 · Q53",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The complex compounds [Co(NH3)5SO4]Br and [Co(NH3)5Br]SO4 are</p>",
+      "options": [
+        "Coordination isomers",
+        "Geometrical isomers",
+        "Optical isomers",
+        "Ionisation isomers"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Coordination isomers</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_073",
+      "chapter_id": "chem_18",
+      "source_test": "PT03_21_12_2026 · Q57",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>For the reaction, 2SO2 + O2 ⇌ 2SO3 if the rate of disappearance of O2 is 2 &times; 10−4 mol L−1 s−1, determine the rate of appearance of SO3.</p>",
+      "options": [
+        "2 &times; 10−4 mol L−1 s−1",
+        "4 &times; 10−4 mol L−1 s−1",
+        "1 &times; 10−1 mol L−1 s−1",
+        "6&times;10−4 mol L−1 s−1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2 &times; 10−4 mol L−1 s−1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_074",
+      "chapter_id": "chem_18",
+      "source_test": "PT03_21_12_2026 · Q70",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following complexes is not expected to exhibit isomerism?</p>",
+      "options": [
+        "[Ni(NH3)4(H2O)2]2+",
+        "[Pt(NH3)2Cl2]",
+        "[Ni(NH3)2Cl2]",
+        "[Ni(en)3]2+"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>[Ni(NH3)4(H2O)2]2+</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_075",
+      "chapter_id": "chem_18",
+      "source_test": "PT03_21_12_2026 · Q86",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The formula of penta aquanitrato chromium (III) nitrate is,</p>",
+      "options": [
+        "[Cr(H2O)6] (NO3)3",
+        "[Cr(H2O)6] (NO2)2",
+        "[Cr(H2O)5NO3] (NO3)2",
+        "[Cr(H2O)5NO2] NO3"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>[Cr(H2O)6] (NO3)3</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_076",
+      "chapter_id": "chem_18",
+      "source_test": "PT03_21_12_2026 · Q90",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The electrolysis of a solution resulted in the formation of H2 at the cathode and Cl2 at the anode. The liquid is-</p>",
+      "options": [
+        "Pure water",
+        "H2SO4 solution",
+        "NaCl solution in water",
+        "CuCl2 solution in water"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Pure water</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_077",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q47",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The covalency and oxidation state respectively of boron in [𝐵𝐹4]−, are</p>",
+      "options": [
+        "4 𝑎𝑛𝑑 3",
+        "3 𝑎𝑛𝑑 5",
+        "3 𝑎𝑛𝑑 4",
+        "4 𝑎𝑛𝑑 4"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4 𝑎𝑛𝑑 3</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_078",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q50",
+      "type": "assertion_reason",
+      "section": "Chemistry",
+      "stem": "<p>Given below are two statements, one is labelled as Assertion A and the other is labelled as Reason R Assertion A : Boron is unable to form 𝐵𝐹6 3−, Reason R : Size of B is very small In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both A and R are true and R is the correct explanation of A</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_079",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q51",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Choose the correct stability order of group 13 elements in their +1 oxidation state.</p>",
+      "options": [
+        "𝐴𝑙 < 𝐺𝑎 < 𝐼𝑛 < 𝑇𝑙",
+        "𝑇𝑙 < 𝐼𝑛 < 𝐺𝑎 < 𝐴𝑙",
+        "𝐴𝑙 < 𝐺𝑎 < 𝑇𝑙 < 𝐼𝑛",
+        "𝐴𝑙 < 𝑇𝑙 < 𝐺𝑎 < 𝐼𝑛"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐴𝑙 < 𝐺𝑎 < 𝐼𝑛 < 𝑇𝑙</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_080",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q53",
+      "type": "assertion_reason",
+      "section": "Chemistry",
+      "stem": "<p>Given below are two statements. One is labelled as Assertion A and other is labelled as Reason R. Assertion A : The stability order of +1 oxidation state of 𝐺𝑎, 𝐼𝑛 𝑎𝑛𝑑 𝑇𝑙 𝑖𝑠 𝐺𝑎 < 𝐼𝑛 < 𝑇𝑙 Reason R : The inert pair effect stabilises the lower oxidation state down the group In the light of the above statements, choose the correct answer from the options given below</p>",
+      "options": [
+        "A is false, but R is true",
+        "Both A and R are true but R is not the correct explanation of A",
+        "Both A and R are true and R is the correct explanation of A",
+        "A is true, but R is false"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>A is false, but R is true</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_081",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q54",
+      "type": "statement",
+      "section": "Chemistry",
+      "stem": "<p>Given below are two statements. Statement I : In group 13, the stability of +1 oxidation state increases down the group. Statement II : The atomic size of gallium is greater than that of aluminium. In the light of the above statements, choose the most appropriate answer from the options given below.</p>",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect but statement II is correct",
+        "Statement I is correct but statement II is incorrect",
+        "Both statement I and statement II are incorrect"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both Statement I and Statement II are correct</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_082",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q55",
+      "type": "statement",
+      "section": "Chemistry",
+      "stem": "<p>Given below are two statements. Statement I :Group 13 trivalent halides get easily hydrolysed by water due to their convalent nature. Statement II : 𝐴𝑙𝐶𝑙3 upon hydrolysis in acidified aqueous soluiton forms octahedral [𝐴𝑙(𝐻2𝑂)6]3+ ion. In the light of the above statements, choose the most appropriate answer from the options given below.</p>",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect but statement II is correct",
+        "Statement I is correct but statement II is incorrect",
+        "Both statement I and statement II are incorrect"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both Statement I and Statement II are correct</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_083",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q57",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The correct statements among 𝐼 𝑡𝑜 𝐼𝐼𝐼 regarding group 13 element oxides are : I . Boron trioxide is acidic II. Oxides of aluminium and gallium are amphoteric III. Oxides of indium and thallium are basic</p>",
+      "options": [
+        "𝐼, 𝐼𝐼 𝑎𝑛𝑑 𝐼𝐼𝐼",
+        "𝐼 𝑎𝑛𝑑 𝐼𝐼𝐼 𝑜𝑛𝑙𝑦",
+        "𝐼 𝑎𝑛𝑑 𝐼𝐼 𝑜𝑛𝑙𝑦",
+        "𝐼𝐼 𝑎𝑛𝑑 𝐼𝐼𝐼 𝑜𝑛𝑙𝑦"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐼, 𝐼𝐼 𝑎𝑛𝑑 𝐼𝐼𝐼</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_084",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q59",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The correct statements from the following are</p>",
+      "options": [
+        "The decreasing order of atomic radii of group 13 elements is 𝑇𝑙 > 𝐼𝑛 > 𝐺𝑎 > 𝐴𝑙 > 𝐵 .",
+        "Down the group 13 electronegativity decreases from top to bottom",
+        "Al dissolves in dil. 𝐻𝐶𝑙 and liberates 𝐻2 but conc. 𝐻𝑁𝑂3 renders 𝐴𝑙 passive by forming a protective oxide. Layer on the surface.",
+        "All elements of group 13 exhibits highly stable +1 oxidation state. (E) Hybridisation of 𝐴𝑙 in [𝐴𝑙(𝐻2𝑂6)]3+ ion is 𝑠𝑝3𝑑2. Choose the correct answer from the options given below. (a) 𝐶 𝑎𝑛𝑑 𝐸 𝑜𝑛𝑙𝑦 (b) 𝐴, 𝐶 𝑎𝑛𝑑 𝐸 𝑜𝑛𝑙𝑦 (c) 𝐴, 𝐵, 𝐶 𝑎𝑛𝑑 𝐸 𝑜𝑛𝑙𝑦 (d) 𝐴 𝑎𝑛𝑑 𝐶 𝑜𝑛𝑙𝑦"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>The decreasing order of atomic radii of group 13 elements is 𝑇𝑙 > 𝐼𝑛 > 𝐺𝑎 > 𝐴𝑙 > 𝐵 .</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_085",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q60",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Boron can’t form which one of the following anions ?</p>",
+      "options": [
+        "𝐵𝐹6 3−",
+        "𝐵𝐻4 −",
+        "𝐵(𝑂𝐻)4 −",
+        "𝐵𝑂2 −"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐵𝐹6 3−</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_086",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q62",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The correct order of catenation is</p>",
+      "options": [
+        "𝐶 > 𝑆𝑛 > 𝑆𝑖 ≈ 𝐺𝑒",
+        "𝑆𝑖 > 𝑆𝑛 > 𝐶 > 𝐺𝑒",
+        "𝐶 > 𝑆𝑖 > 𝐺𝑒 ≈ 𝑆𝑛",
+        "𝐺𝑒 > 𝑆𝑛 > 𝑆𝑖 > 𝐶"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐶 > 𝑆𝑛 > 𝑆𝑖 ≈ 𝐺𝑒</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_087",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q64",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Consider the oxides of group 14 elements. 𝑆𝑖𝑂2, 𝐺𝑒𝑂2, 𝑆𝑛𝑂2, 𝑃𝑏𝑂2, 𝐶𝑂 𝑎𝑛𝑑 𝐺𝑒𝑂. The amphoteric oxides are</p>",
+      "options": [
+        "𝑆𝑛𝑂2, 𝐶𝑂",
+        "𝑆𝑛𝑂2, 𝑃𝑏𝑂2",
+        "𝑆𝑖𝑂2, 𝐺𝑒𝑂2",
+        "𝐺𝑒𝑂, 𝐺𝑒𝑂2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑆𝑛𝑂2, 𝐶𝑂</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_088",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q65",
+      "type": "statement",
+      "section": "Chemistry",
+      "stem": "<p>Given below are two statements . Statement I : The electronegativity of group 14 elements from 𝑆𝑖 𝑡𝑜 𝑃𝑏, gradually decreases. Statement II : Group 14 contains non &ndash; metallic, metallic, as well as metalloid elements. In the light of the above statements, choose the most appropriate answer from the options given below.</p>",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect but statement II is correct",
+        "Statement I is correct but statement II is incorrect",
+        "Both statement I and statement II are incorrect"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both Statement I and Statement II are correct</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_089",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q68",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Evaluate the following statements related to group 14 elements for their correctness. A. Covalent radius decreases down the group from C to 𝑃𝐵 in regular manner B. Electronegativity decreases from C to 𝑃𝑏 down the group gradually C. Maximum covalence of 𝐶 𝑖𝑠 4 where as other elements can expand their covalence due to presence of 𝑑 − orbitals D. Heavier elements do not form 𝑝𝜋 − 𝑝𝜋 bonds E. Carbon can exhibit negative oxidation states Choose the correct option :</p>",
+      "options": [
+        "𝐶, 𝐷",
+        "𝐶, 𝐷, 𝐸",
+        "𝐴, 𝐵",
+        "𝐴, 𝐵, 𝐶"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐶, 𝐷</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_090",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q76",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Choose the correct statement about the hydrides of group 15 elements A. The stability of the hydrides decreases in the order 𝑁𝐻3 > 𝑃𝐻3 > 𝐴𝑠𝐻3 > 𝑆𝑏𝐻3 > 𝐵𝑖𝐻3. B. The reducing ability of the hydride increases in the order 𝑁𝐻3 < 𝑃𝐻3 < 𝐴𝑠𝐻3 < 𝑆𝑏𝐻3 < 𝐵𝑖𝐻3 C. Among the hydride, 𝑁𝐻3 is strong reducing agent while 𝐵𝑖𝐻3 is mild reducing agent. D. The basicity of the hydrides increases in the order 𝑁𝐻3 < 𝑃𝐻3 < 𝐴𝑠𝐻3 < 𝑆𝑏𝐻3 < 𝐵𝑖𝐻3. Choose the most appropriate form the options given below :</p>",
+      "options": [
+        "A and D only",
+        "B and C only",
+        "C and D only",
+        "A and B only"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>A and D only</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_091",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q77",
+      "type": "statement",
+      "section": "Chemistry",
+      "stem": "<p>Given below are two statements . Statement I : The pentavalent oxide of group −15 element. 𝐸2𝑂5, is less acidic than trivalent oxide, 𝐸2𝑂3 of the same element. Statement II : The acidic character of trivalent oxide of group 15 elements, 𝐸2𝑂3, decrease down the group. In light of the above statements, choose most appropriate answer from the options given below</p>",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect but statement II is correct",
+        "Statement I is correct but statement II is incorrect",
+        "Both statement I and statement II are incorrect"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both Statement I and Statement II are correct</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_092",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q79",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>A group 15 element forms 𝑑𝜋 − 𝑑𝜋 bond with transition metals. It also forms hydride, which is a strongest base among the hydrides of other group members that form 𝑑𝜋 − 𝑑𝜋 bond. The atomic number of the element is ___________.</p>",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "18"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>10</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_093",
+      "chapter_id": "chem_18",
+      "source_test": "RT05_06_11_2026 · Q13",
+      "type": "statement",
+      "section": "Chemistry",
+      "stem": "<p>Statement II : Melting points and boiling points of 13 elements are in general much higher than those corresponding elements of group 14. In the light of the above statements, choose the most appropriate answer from the options given below :</p>",
+      "options": [
+        "Statement I is correct but statement II is incorrect",
+        "statement I is incorrect but statement II is correct",
+        "Both statement I and II are correct",
+        "Both the statement I and II are incorrect"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Statement I is correct but statement II is incorrect</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_094",
+      "chapter_id": "chem_18",
+      "source_test": "RT10_12_12_2026 · Q57",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>𝐴, 𝐵 𝑎𝑛𝑑 𝐶 are hydroxy &ndash; compounds of the elements, 𝑋, 𝑌 𝑎𝑛𝑑 𝑍 respectively. 𝑋, 𝑌 𝑎𝑛𝑑 𝑍 are in the same period of the periodic table. A gives an aqueous solution of 𝑝𝐻 less than seven. B reacts with both strong acids and strong alkalis. C gives an aqueous solution which is strongly alkaline. Which of the following statements is/are true ? (i) The three elements are metals (ii) The electronegativities decrease from 𝑋 𝑡𝑜 𝑌 𝑡𝑜 𝑍. (iii) The atomic radius decrease in the order 𝑋, 𝑌 𝑎𝑛𝑑 𝑍. (iv) 𝑋, 𝑌 𝑎𝑛𝑑 𝑍 could be phosphorus, aluminium and sodium respectively</p>",
+      "options": [
+        "𝑂𝑛𝑙𝑦 (𝑖), (𝑖𝑖), (𝑖𝑖𝑖)𝑐𝑜𝑟𝑟𝑒𝑐𝑡",
+        "𝑂𝑛𝑙𝑦 (𝑖), (𝑖𝑖𝑖)𝑐𝑜𝑟𝑟𝑒𝑐𝑡",
+        "𝑂𝑛𝑙𝑦 (𝑖𝑖), (𝑖𝑣)𝑐𝑜𝑟𝑟𝑒𝑐𝑡",
+        "𝑂𝑛𝑙𝑦 (𝑖𝑖), (𝑖𝑖𝑖), (𝑖𝑣)𝑐𝑜𝑟𝑟𝑒𝑐𝑡"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑂𝑛𝑙𝑦 (𝑖), (𝑖𝑖), (𝑖𝑖𝑖)𝑐𝑜𝑟𝑟𝑒𝑐𝑡</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_095",
+      "chapter_id": "chem_18",
+      "source_test": "RT10_12_12_2026 · Q60",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following elements will have the highest electron affinity ?</p>",
+      "options": [
+        "Chlorine",
+        "Nitrogen",
+        "Phosphorus",
+        "Flourine"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Chlorine</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_096",
+      "chapter_id": "chem_18",
+      "source_test": "RT10_12_12_2026 · Q77",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The number of moles of acidified 𝐾𝑀𝑛𝑂4 required to convert one mole sulphite ion into sulphate ion is</p>",
+      "options": [
+        "2/5",
+        "3/5",
+        "4/5",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2/5</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_097",
+      "chapter_id": "chem_18",
+      "source_test": "RT10_12_12_2026 · Q85",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In the Ceric Ammonium Nitrate test, a few drops of reagent are shaken with 1 𝑚𝐿 of an organic compound to produce a distinct red colouration. What is the chemical formula fo the coloured coordination complex formed during this reaction ?</p>",
+      "options": [
+        "[𝐶𝑒(𝑁𝑂3)6(𝑅𝑂𝐻)2]",
+        "[𝐶𝑒(𝑁𝑂3)4(𝑅𝑂𝐻)2]",
+        "[𝐶𝑒(𝑁𝑂3)2(𝑅𝑂𝐻)4]",
+        "[𝐶𝑒(𝑅𝑂𝐻)6](𝑁𝑂3)2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>[𝐶𝑒(𝑁𝑂3)6(𝑅𝑂𝐻)2]</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_098",
+      "chapter_id": "chem_18",
+      "source_test": "RT10_12_12_2026 · Q86",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Three isomeric alcohols X, Y, and Z are separately treated with Lucas reagent (anhydrous 𝑍𝑛𝐶𝑙2 + 𝑐𝑜𝑛𝑐. 𝐻𝐶𝑙) at room temperature. Compound X shows no cloudiness even after long standing, Y produces turbidity after 2&ndash;3 minutes, and Z gives immediate cloudiness. Identify X, Y, and Z respectively.</p>",
+      "options": [
+        "Tertiary alcohol, Secondary alcohol, Primary alcohol",
+        "Secondary alcohol, Primary alcohol, Tertiary alcohol",
+        "Primary alcohol, Secondary alcohol, Tertiary alcohol",
+        "Primary alcohol, Tertiary alcohol, Secondary alcohol"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Tertiary alcohol, Secondary alcohol, Primary alcohol</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_099",
+      "chapter_id": "chem_18",
+      "source_test": "RT10_12_12_2026 · Q88",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following correctly describes the composition of Fehling’s reagent and its reactivity toward carbonyl compounds?</p>",
+      "options": [
+        "Fehling solution A is alkaline sodium potassium tartarate and Fehling solution B is aqueous 𝐶𝑢𝑆𝑂4 ; simple ketones readily reduce it to red 𝐶𝑢2𝑂.",
+        "Fehling solution A is aqueous CuSO4 and Fehling solution B is alkaline Rochelle salt; α hydroxy ketones (−CH(OH)−CO−R) also give a positive test.",
+        "Benedict’s reagent uses sodium potassium tartarate instead of sodium citrate, making it less stable than Fehling’s reagent.",
+        "Tollens’ reagent contains [𝐴𝑔(𝑁𝐻3)2]+ ions in acidic medium and reduces aldehydes to primary alcohols."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Fehling solution A is alkaline sodium potassium tartarate and Fehling solution B is aqueous 𝐶𝑢𝑆𝑂4 ; simple ketones readily reduce it to red 𝐶𝑢2𝑂.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_100",
+      "chapter_id": "chem_18",
+      "source_test": "RT11_19_12_2026 · Q70",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In qualitative analyasis, the group reagent for precipitation of group II cations is :-</p>",
+      "options": [
+        "𝐻2𝑆 in the presence of 𝑁𝐻4𝑂𝐻 𝑎𝑛𝑑 𝑁𝐻4𝐶𝑙",
+        "𝐻2𝑆 in the presence of dilute 𝐻𝐶𝑙",
+        "𝑁𝐻4𝑂𝐻 in the presence of 𝑁𝐻4𝐶𝑙",
+        "(𝑁𝐻4)2𝐶𝑂3 in the presence of 𝑁𝐻4𝑂𝐻"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐻2𝑆 in the presence of 𝑁𝐻4𝑂𝐻 𝑎𝑛𝑑 𝑁𝐻4𝐶𝑙</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_101",
+      "chapter_id": "chem_18",
+      "source_test": "RT11_19_12_2026 · Q71",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The brown precipitate obtained when 𝑁𝐻4 + ions react with Nessler’s reagent in alkaline medium is :</p>",
+      "options": [
+        "𝐻𝑔2𝐼2",
+        "𝐻𝑔𝑂. 𝐻𝑔(𝑁𝐻2)𝐼",
+        "𝐾2𝐻𝑔𝐼4",
+        "𝑁𝐻4𝐼"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐻𝑔2𝐼2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_102",
+      "chapter_id": "chem_18",
+      "source_test": "RT11_19_12_2026 · Q73",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which Group 𝑉 cation forms a yellow precipitate with potassium chromate (𝐾2𝐶𝑟𝑂4) solution ?</p>",
+      "options": [
+        "𝐶𝑎2+",
+        "𝑀𝑔2+",
+        "𝐵𝑎2+",
+        "𝑁𝐻4 +"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐶𝑎2+</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_103",
+      "chapter_id": "chem_18",
+      "source_test": "RT11_19_12_2026 · Q74",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>When 𝐾4[𝐹𝑒(𝐶𝑁)6] is added to a solution of 𝐶𝑢2+ ions, the precipitate obtained is :</p>",
+      "options": [
+        "Prussian blue",
+        "Chocolate brown",
+        "Bright red lake",
+        "Dirty white"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Prussian blue</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_104",
+      "chapter_id": "chem_18",
+      "source_test": "RT11_19_12_2026 · Q76",
+      "type": "match_table",
+      "section": "Chemistry",
+      "stem": "<p>Match List &ndash; I (Test ) with List &ndash; II (Colour / Precipitate ): List &ndash; I List &ndash; II (A) 𝑃𝑏2+ + 𝐾2𝐶𝑟𝑂4 (I) Blue precipitate (B) 𝐹𝑒3+ + 𝐾4[𝐹𝑒(𝐶𝑁)6] (II) Yellow precipitate (C) 𝑀𝑔2+ + 𝑀𝑎𝑔𝑛𝑒𝑠𝑜𝑛 (III) Blood red colouration (D) 𝐹𝑒3+ + 𝑁𝐻4𝑆𝐶𝑁 (IV) Blue colouration</p>",
+      "options": [
+        "𝐴 − 𝐼𝐼, 𝐵 − 𝐼𝑉, 𝐶 − 𝐼, 𝐷 − 𝐼𝐼𝐼",
+        "𝐴 − 𝐼𝐼, 𝐵 − 𝐼, 𝐶 − 𝐼𝑉, 𝐷 − 𝐼𝐼𝐼",
+        "𝐴 − 𝐼, 𝐵 − 𝐼𝑉, 𝐶 − 𝐼𝐼, 𝐷 − 𝐼𝐼𝐼",
+        "𝐴 − 𝐼𝐼𝐼, 𝐵 − 𝐼𝐼, 𝐶 − 𝐼, 𝐷 − 𝐼𝑉"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐴 − 𝐼𝐼, 𝐵 − 𝐼𝑉, 𝐶 − 𝐼, 𝐷 − 𝐼𝐼𝐼</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_105",
+      "chapter_id": "chem_18",
+      "source_test": "RT11_19_12_2026 · Q77",
+      "type": "assertion_reason",
+      "section": "Chemistry",
+      "stem": "<p>Assertion (A) : 𝑍𝑛2+ gives a white precipitate with 𝑁𝑎𝑂𝐻 that dissolves in excess 𝑁𝑎𝑂𝐻. Reason (R) : 𝑍𝑛(𝑂𝐻)2 dissolves in excess 𝑁𝑎𝑂𝐻 due to formation of a soluble zincate species</p>",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both A and R are true and R is the correct explanation of A</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_106",
+      "chapter_id": "chem_18",
+      "source_test": "RT11_19_12_2026 · Q78",
+      "type": "assertion_reason",
+      "section": "Chemistry",
+      "stem": "<p>Assertion (A) : Alumin on reagent is used for the confirmatory test of 𝐹𝑒3+ ions. Reason (R) : Aluminon reagent with 𝑁𝐻4𝑂𝐻 gives a bright red lake with 𝐴𝑙3+ ions.</p>",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both A and R are true and R is the correct explanation of A</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_107",
+      "chapter_id": "chem_18",
+      "source_test": "RT11_19_12_2026 · Q79",
+      "type": "assertion_reason",
+      "section": "Chemistry",
+      "stem": "<p>Assertion (A) : Nessler’s reagent in alkaline medium confirms the presence of 𝑁𝐻4 + ions Reason (R) : A reddish &ndash; brown precipitate is obtained when Nessler’s reagent reacts with 𝑁𝐻4 +</p>",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is not the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both A and R are true and R is the correct explanation of A</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_108",
+      "chapter_id": "chem_18",
+      "source_test": "RT11_19_12_2026 · Q80",
+      "type": "statement",
+      "section": "Chemistry",
+      "stem": "<p>Statement I : Potassium ferrocyanide gives a blue colouration with 𝐹𝑒3+ ions. Statement II : Potassium ferrocyanide gives a chocolate brown precipitate with 𝐶𝑢2+ ions.</p>",
+      "options": [
+        "Both statement I and statement II are correct",
+        "Both statement I and statement II are incorrect",
+        "Statement I is correct but statement II is incorrect",
+        "statement I is incorrect but Statement II is correct"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both statement I and statement II are correct</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_109",
+      "chapter_id": "chem_18",
+      "source_test": "RT11_19_12_2026 · Q84",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>The hydrolysis of ethyl acetate. 𝐶𝐻3𝐶𝑂𝑂𝐶2𝐻5 + 𝐻2𝑂 𝐻+ → 𝐶𝐻3𝐶𝑂𝑂𝐻 + 𝐶2𝐻5𝑂𝐻 is a reaction of</p>",
+      "options": [
+        "zero order",
+        "pseudo first order",
+        "second order",
+        "third order"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>zero order</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_110",
+      "chapter_id": "chem_18",
+      "source_test": "RT12_26_12_2026 · Q47",
+      "type": "match_table",
+      "section": "Chemistry",
+      "stem": "<p>Match List &ndash; I (Flame / Ash Test Observation) with List &ndash; II (Probable cation) : List &ndash; I List &ndash; II A Brick red flame (i) 𝐵𝑎2+ B Apple green flame (ii) 𝐶𝑢2+ C Bluish green flame (iii) 𝐶𝑎2+ D Blue ash (𝑤𝑖𝑡ℎ 𝐶𝑜(𝑁𝑂3)2 + 𝐻𝑁𝑂2) (iv) 𝐴𝑙3+</p>",
+      "options": [
+        "𝐴 − 𝑖𝑖𝑖, 𝐵 − 𝑖, 𝐶 − 𝑖𝑖, 𝐷 − 𝑖𝑣",
+        "𝐴 − 𝑖𝑖, 𝐵 − 𝑖𝑖𝑖, 𝐶 − 𝑖, 𝐷 − 𝑖𝑣",
+        "𝐴 − 𝑖𝑖𝑖, 𝐵 − 𝑖𝑖, 𝐶 − 𝑖, 𝐷 − 𝑖𝑣",
+        "𝐴 − 𝑖𝑣, 𝐵 − 𝑖, 𝐶 − 𝑖𝑖, 𝐷 − 𝑖𝑖𝑖"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐴 − 𝑖𝑖𝑖, 𝐵 − 𝑖, 𝐶 − 𝑖𝑖, 𝐷 − 𝑖𝑣</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_111",
+      "chapter_id": "chem_18",
+      "source_test": "RT12_26_12_2026 · Q53",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>A student adds dilute 𝐻2𝑆𝑂4 to a pinch of salt and observes a colourless gas with a smell of rotten eggs that turns moist lead acetate paper black. Which anion is indicated ?</p>",
+      "options": [
+        "𝐶𝑂3 2−",
+        "𝑆2−",
+        "𝑆𝑂4 2−",
+        "𝑁𝑂3 −"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐶𝑂3 2−</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_112",
+      "chapter_id": "chem_18",
+      "source_test": "RT12_26_12_2026 · Q58",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>When a small amount of HCl is added to a buffer solution of acetic acid and sodium acetate</p>",
+      "options": [
+        "pH Increases",
+        "[H⁺] decreases",
+        "Dissociation of acetic acid decreases",
+        "[CH₃COO⁻] increases"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>pH Increases</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_113",
+      "chapter_id": "chem_18",
+      "source_test": "RT12_26_12_2026 · Q76",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which among the following salt solutions is basic in nature?</p>",
+      "options": [
+        "Sodium acetate",
+        "Ammonium chloride",
+        "Ammonium sulphate",
+        "Ammonium nitrate"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Sodium acetate</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_114",
+      "chapter_id": "chem_18",
+      "source_test": "RT12_26_12_2026 · Q78",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>In the confirmatory test for acetate (𝐶𝐻3𝐶𝑂𝑂−) using neutral 𝐹𝑒𝐶𝑙3 solution, a deep red coloration is produced. What happens upon adding dilute 𝐻𝐶𝑙 to this solution ?</p>",
+      "options": [
+        "It turns into a curdy white precipitate",
+        "It forms a dark brown ring",
+        "The deep red coloration disappears",
+        "A yellow precipitate is formed"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>It turns into a curdy white precipitate</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "chem_18_115",
+      "chapter_id": "chem_18",
+      "source_test": "RT12_26_12_2026 · Q80",
+      "type": "mcq",
+      "section": "Chemistry",
+      "stem": "<p>Which of the following observations is incorrectly paried with its inference in the systematic / confirmatiory anion analysis ?</p>",
+      "options": [
+        "𝐵𝑎𝐶𝑙2 + white ppt insoluble in conc. 𝐻𝐶𝑙 → 𝑆𝑂4 2−",
+        "East test + fruity smell → 𝐶𝐻3𝐶𝑂𝑂−",
+        "Freshly prepared 𝐹𝑒𝑆𝑂4 + 𝑐𝑜𝑛𝑐. 𝐻2𝑆𝑂4 along sides + dark brown ring → 𝑆𝑂4 2−",
+        "Lead acetate + acetic acid + white ppt insoluble in excess ammonium acetate → 𝑆𝑂4 2−"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Practical Chemistry & p-Block Elements):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐵𝑎𝐶𝑙2 + white ppt insoluble in conc. 𝐻𝐶𝑙 → 𝑆𝑂4 2−</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
       "diagram": null
     }
   ]

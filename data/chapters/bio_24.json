@@ -3,8 +3,8 @@
   "num": 24,
   "subject": "Biology",
   "name": "Molecular Basis of Inheritance",
-  "questionCount": 47,
-  "count": 47,
+  "questionCount": 166,
+  "count": 166,
   "questions": [
     {
       "id": "bio_24_001",
@@ -757,6 +757,2029 @@
       "answer": 3,
       "explanation": "<p>NHC structural proteins are required for packaging of chromatin at higher level. The beads-on-string structure in chromatin is packaged to form chromatin fibers that are further coiled and condensed at metaphase stage of cell division to form chromosomes. The packaging of chromatin at higher level requires additional set of proteins that collectively are referred to as Non- histone Chromosomal (NHC) proteins. Solutions to</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
       "diagram": null
+    },
+    {
+      "id": "bio_24_048",
+      "chapter_id": "bio_24",
+      "source_test": "59_08_08_2026 · Q146",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The species diversity of plants (22 %) is much less than that of animals (72 %), what could be the explanation to how animals achieved greater diversification ?</p>",
+      "options": [
+        "Animal are non-motile",
+        "Their movement to diverse habitats resulted in more evolutionary changes occurring in animals",
+        "Animals use carbohydrate and lipid as a source of energy",
+        "Animal DNA is different from plant DNA in terms of type of nitrogen bases"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Animal are non-motile</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_049",
+      "chapter_id": "bio_24",
+      "source_test": "60_17_08_2026 · Q168",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which phenomenon leads to variation in DNA ?</p>",
+      "options": [
+        "Mutations",
+        "Recombination",
+        "Mutagens",
+        "Both (1) and (2)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Mutations</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_050",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q91",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In the given mRNA strand, 5′ − 𝐴𝑈𝐺 𝐺𝑈𝐺 𝐶𝑈𝐴 𝐴𝐶𝐴 𝑈𝑈𝐶 𝐺𝑈𝐶 𝑈𝐴𝐺 − 3′ if the 15th nitrogenous base gets mutated to G, then which type of mutation could be observed?</p>",
+      "options": [
+        "Point mutation",
+        "Wobbling",
+        "Gross mutation",
+        "More than one option is correct"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Point mutation</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_051",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q92",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Imagine an error occurring during DNA replication in a cell, so that where there is supposed to be an A in one of the genes there is a C instead. What effect will this probably have on the cell?</p>",
+      "options": [
+        "The amino acid sequence will be completely hanged",
+        "An amino acid will be missing",
+        "An incorrect amino acid will appear",
+        "An additional amino acid will appear"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>The amino acid sequence will be completely hanged</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_052",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q93",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In a given DNA segment ATG ACC AGG ACC CCA ACA, the first base gets mutated. The effect of this on coding by this DNA segment will result in</p>",
+      "options": [
+        "complete change in the type as well as sequence of amino acids",
+        "change in the first amino acid only",
+        "no change in the sequence",
+        "one amino acid less in the protein"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>complete change in the type as well as sequence of amino acids</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_053",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q94",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Mutations are</p>",
+      "options": [
+        "heritable changes in the DNA bases that do not produce an observable phenotype",
+        "heritable changes in the sequence of DNA bases",
+        "mistakes in the incorporation of amino acids into proteins",
+        "heritable changes in the mRNA of an organism"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>heritable changes in the DNA bases that do not produce an observable phenotype</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_054",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q95",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is not produced by E.coli in the lactose medium?</p>",
+      "options": [
+        "𝛽 −galactosidase",
+        "Transacetylase",
+        "Lactose dehydrogenase",
+        "Permease"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝛽 −galactosidase</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_055",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q96",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In the 𝑙𝑎𝑐 operon system, transacetylase is coded by</p>",
+      "options": [
+        "𝑎 gene",
+        "𝑖 gene",
+        "𝑙 gene",
+        "𝑧 gene"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑎 gene</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_056",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q97",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Regulator gene controls chemical synthesis (operon system) by inhibiting</p>",
+      "options": [
+        "substrate enzyme action",
+        "transcription of mRNA",
+        "passage of mRNA",
+        "enzymes"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>substrate enzyme action</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_057",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q99",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>E. coli cells with a mutated z gene of the lac operon cannot grow in medium containing only lactose as the source of energy because</p>",
+      "options": [
+        "they cannot synthesise functional 𝛽 −galactosidase",
+        "they cannot transport lactose from the medium into the cell",
+        "the lac operonis constitutively active in these cells",
+        "in the presence of glucose, E. coli cells do not utilize lactose"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>they cannot synthesise functional 𝛽 −galactosidase</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_058",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q101",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In bacteria, the structural genes can be turned off when</p>",
+      "options": [
+        "the product of a reaction combines with the repressor protein and activates it",
+        "the substrate combines with a repressor protein and inactivates it",
+        "the substrate combines with the promoter",
+        "the substrate combines with its enzyme and produces a repressor molecule"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>the product of a reaction combines with the repressor protein and activates it</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_059",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q102",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which enzyme will be produced in a cell in which there is a mutation in the lac y gene?</p>",
+      "options": [
+        "Lactose permease",
+        "Transacetylase",
+        "Lactose permease and transcetylase",
+        "𝛽 −galactosidase"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Lactose permease</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_060",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q103",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is not correct with respect to lac operon?</p>",
+      "options": [
+        "The presence of lactose acts as an inducer",
+        "It exerts negative control through i-gene product",
+        "The repressor binds to the promoter",
+        "Regulator gene functions all the time constitutively"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>The presence of lactose acts as an inducer</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_061",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q104",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Identify ′𝐴′ in the following figure</p>",
+      "options": [
+        "Co-repressor",
+        "Tryptophan",
+        "Lactose",
+        "Apo-repressor"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Co-repressor</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_24_061.png"
+    },
+    {
+      "id": "bio_24_062",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q105",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Human Genome project (HGP) was closely associated with the rapid development of a new area in biology called</p>",
+      "options": [
+        "biotechnology",
+        "bioinformatics",
+        "biogeography",
+        "bioscience"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>biotechnology</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_063",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q106",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Under HGP, scientists have located 1.4 million locations where difference in single DNA base exists. It is termed as</p>",
+      "options": [
+        "microsatellites",
+        "single nucleotide polymorphism",
+        "polymorphonuclear regions",
+        "sequential nucleotide polymorphism"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>microsatellites</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_064",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q111",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>If there are 999 bases in an RNA that codes for a protein with 333 amino acids, and the base at position 901 is deleted such that the length of the RNA becomes 998 bases, how many codons will be altered?</p>",
+      "options": [
+        "333",
+        "1",
+        "11",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>333</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_065",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q112",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>How many amino acids will be coded by the mRNA sequence - 5′- CCCUCAUAGUCAUAC -3′ if a adenosine residue is inserted after 12th nucleotide?</p>",
+      "options": [
+        "Five amino acids",
+        "Six amino acids",
+        "Two amino acids",
+        "Three amino acids"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Five amino acids</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_066",
+      "chapter_id": "bio_24",
+      "source_test": "61_22_08_26 · Q121",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Sequence of which of the following is used to know the phylogeny?</p>",
+      "options": [
+        "mRNA",
+        "rRNA",
+        "tRNA",
+        "DNA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>mRNA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_067",
+      "chapter_id": "bio_24",
+      "source_test": "62_29_08_2026_CT05 · Q97",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The DNA fragments have sticky ends due to</p>",
+      "options": [
+        "Endonuclease",
+        "Unpaired bases",
+        "Calcium ions",
+        "Free methylation"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Endonuclease</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_068",
+      "chapter_id": "bio_24",
+      "source_test": "62_29_08_2026_CT05 · Q98",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The expression of a transgene in the target tissue is identified by a</p>",
+      "options": [
+        "Transgene",
+        "Promoter",
+        "Enhancer",
+        "Reporter"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Transgene</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_069",
+      "chapter_id": "bio_24",
+      "source_test": "62_29_08_2026_CT05 · Q102",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Before examining the biological basis of the hereditary human illness sickle-cell anemia, a researcher first isolates DNA from an affected person’s cells. The subsequent step involves using</p>",
+      "options": [
+        "Restriction enzymes, which fragment DNA into smaller pieces at known places.",
+        "Gel electrophoresis, which isolates the DNA from other cell fragments.",
+        "DNA ligases that help DNA bind to one another",
+        "DNA polymerase, which creates new copies of DNA."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Restriction enzymes, which fragment DNA into smaller pieces at known places.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_070",
+      "chapter_id": "bio_24",
+      "source_test": "62_29_08_2026_CT05 · Q103",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A successful polymerase chain reaction cannot be carried out without which of the following?</p>",
+      "options": [
+        "All four DNA bases",
+        "DNA Polymerase",
+        "Both A and B",
+        "Only A"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>All four DNA bases</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_071",
+      "chapter_id": "bio_24",
+      "source_test": "62_29_08_2026_CT05 · Q104",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Why is it that species as different as bacteria and humans can have their DNA analyzed using the same fundamental methods?</p>",
+      "options": [
+        "Every cell in every creature is identical.",
+        "Every organism has the same quantity of DNA.",
+        "All creatures have the same DNA sequence.",
+        "All organisms have the same DNA structure."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Every cell in every creature is identical.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_072",
+      "chapter_id": "bio_24",
+      "source_test": "62_29_08_2026_CT05 · Q105",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>What enzyme is responsible for the removal of nucleotides from DNA’s ends?</p>",
+      "options": [
+        "Endonuclease",
+        "Exonuclease",
+        "DNA ligase",
+        "Hind II"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Endonuclease</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_073",
+      "chapter_id": "bio_24",
+      "source_test": "62_29_08_2026_CT05 · Q107",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which animals are transgenic?</p>",
+      "options": [
+        "Animals with foreign DNA in some cells",
+        "Animals with foreign DNA in all cells",
+        "Animals with foreign RNA in all cells",
+        "Both (a) and (c)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Animals with foreign DNA in some cells</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_074",
+      "chapter_id": "bio_24",
+      "source_test": "62_29_08_2026_CT05 · Q111",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Why are separated DNA strands transferred (blotted) from an agarose gel onto a nitrocellulose or nylon membrane?</p>",
+      "options": [
+        "Agarose gel is soft, fragile, and tear easily for washing and probing steps.",
+        "Probes cannot freely or efficiently bind to target DNA trapped inside a thick gel matrix.",
+        "The membrane binds and immobilizes the DNA permanently for stable detection.",
+        "All of the above."
+      ],
+      "answer": 3,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>All of the above.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_075",
+      "chapter_id": "bio_24",
+      "source_test": "62_29_08_2026_CT05 · Q112",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>EcoRI, Hind II and Hind III cut DNA strands to form</p>",
+      "options": [
+        "Blunt ends, Blunt ends, Sticky ends",
+        "Sticky ends, Blunt ends, Sticky ends",
+        "Sticky ends, Blunt ends, Blunt ends",
+        "none of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Blunt ends, Blunt ends, Sticky ends</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_076",
+      "chapter_id": "bio_24",
+      "source_test": "62_29_08_2026_CT05 · Q120",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>RNA interference gene interferes with</p>",
+      "options": [
+        "translation in nematode",
+        "transcription in nematode",
+        "both transcription and translation in nematode",
+        "synthesis of 𝑟𝑅𝑁𝐴 in nematode"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>translation in nematode</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_077",
+      "chapter_id": "bio_24",
+      "source_test": "62_29_08_2026_CT05 · Q122",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is the source of complementary strand in 𝑚𝑅𝑁𝐴 silencing ?</p>",
+      "options": [
+        "An infection by viruses having RNA genome",
+        "Mobile genetic elements (Transposons)",
+        "Both (1) and (2)",
+        "Proteins"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>An infection by viruses having RNA genome</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_078",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q91",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The histone protein that attaches to DNA strands between nucleosomes is ________</p>",
+      "options": [
+        "𝐻1",
+        "𝐻4",
+        "𝐻2𝐴",
+        "𝐻2𝐵"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐻1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_079",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q92",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The length of DNA is usually defined as number of ______ present in it.</p>",
+      "options": [
+        "hydrogen bonds",
+        "nucleotides",
+        "nucleosides",
+        "helices"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>hydrogen bonds</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_080",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q93",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>During the Hershey and Chase experiment, the viral coats were removed from the bacteria by the process called</p>",
+      "options": [
+        "radiolabelling",
+        "infection",
+        "blending",
+        "centrifugation"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>radiolabelling</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_081",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q95",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The Okazaki fragments in DNA chain growth</p>",
+      "options": [
+        "result in transcription",
+        "polymerise in the 3′→ 5′ direction and forms replication fork",
+        "prove semi-conservative nature of DNA replication.",
+        "polymerise in the 5′→ 3′ direction and explain 3′→ 5′ DNA replication"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>result in transcription</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_082",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q97",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Chargaff ’s rule is applicable to</p>",
+      "options": [
+        "single stranded DNA and RNA",
+        "single stranded RNA",
+        "double stranded DNA",
+        "single stranded DNA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>single stranded DNA and RNA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_083",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q99",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Find out the correct sequence of steps with respect to Hershey and Chase experiment?</p>",
+      "options": [
+        "Blending →Infection → Centrifugation",
+        "Infection →Blending →Centrifugation",
+        "Centrifugation →Blending →Infection",
+        "Infection→Centrifugation→Blending"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Blending →Infection → Centrifugation</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_084",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q100",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Haploid content of human DNA contains</p>",
+      "options": [
+        "4.6 &times; 106𝑏𝑝",
+        "3.3 &times; 108 𝑏𝑝",
+        "6.6 &times; 109𝑏𝑝",
+        "3.3 &times; 109𝑏𝑝"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4.6 &times; 106𝑏𝑝</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_085",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q102",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Chargaff’s Rule is not applicable for</p>",
+      "options": [
+        "𝜙 &times;174 bacteriophage",
+        "Lamda bacteriophage",
+        "T4 bacteriophage",
+        "none of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝜙 &times;174 bacteriophage</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_086",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q103",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>DNA synthesis can be measured by estimating the incorporation of radiolabelled</p>",
+      "options": [
+        "Thymine",
+        "Guanine",
+        "Cytosine",
+        "Adenine"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Thymine</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_087",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q104",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A DNA strand is directly involved in the synthesis of all the following except</p>",
+      "options": [
+        "another DNA",
+        "𝑚𝑅𝑁𝐴",
+        "protein",
+        "B-DNA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>another DNA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_088",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q105",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In Hershey and Chase experiments, radioactive 35S was used to culture bacteriophages which resulted in radioactive</p>",
+      "options": [
+        "viral DNA",
+        "bacterial capsule",
+        "viral proteins",
+        "DNA of bacteria"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>viral DNA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_089",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q107",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>True replication of DNA is due to</p>",
+      "options": [
+        "Phosphate backbone",
+        "Hydrogen bonding",
+        "Complementary base pairing rule",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Phosphate backbone</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_090",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q109",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Beads-on-string structure in chromatin is packaged to form _______</p>",
+      "options": [
+        "nucleosomes",
+        "solenoids",
+        "chromatin fibres",
+        "chromatids"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>nucleosomes</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_24_090.png"
+    },
+    {
+      "id": "bio_24_091",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q110",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which is true about the structure of heterochromatin?</p>",
+      "options": [
+        "Tightly packed; involved in genetic variation",
+        "Loosely packed; involved in gene regulation",
+        "Densely packed; involved in genetic variation",
+        "Highly condensed; involved in gene regulation"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Tightly packed; involved in genetic variation</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_24_091.png"
+    },
+    {
+      "id": "bio_24_092",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q111",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The experiment which provides unequivocal proof that DNA is a genetic material came from the experiment of</p>",
+      "options": [
+        "Watson and Crick",
+        "Wilkins and Franklin",
+        "Hershey and Chase",
+        "Avery, MacLeod and McCarty"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Watson and Crick</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_093",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q112",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In Hershey and Chase experiment the 35S was used to label proteins. Which amino acids were actually labeled by it?</p>",
+      "options": [
+        "Tryptophan and Tyrosine",
+        "Proline and Histidine",
+        "Threonine and Serine",
+        "Methionine and Cysteine"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Tryptophan and Tyrosine</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_094",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q113",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Bacterial nucleoid has</p>",
+      "options": [
+        "one single stranded DNA",
+        "one double stranded DNA",
+        "two single stranded DNA",
+        "many double stranded DNAs."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>one single stranded DNA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_095",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q114",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Nu body of nucleosome consists of</p>",
+      "options": [
+        "𝐻1 𝑎𝑛𝑑 𝐻2𝐴",
+        "𝐻2𝐴 𝑎𝑛𝑑 𝐻2𝐵",
+        "𝐻3 𝑎𝑛𝑑 𝐻4",
+        "Both (b) and (c)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐻1 𝑎𝑛𝑑 𝐻2𝐴</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_096",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q115",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Cytidine is a</p>",
+      "options": [
+        "nucleoside",
+        "nitrogen base",
+        "nucleotide",
+        "common dinucleotide in DNA and RNA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>nucleoside</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_097",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q116",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following structures are present in core particle of nucleosome?</p>",
+      "options": [
+        "Octamer of histone proteins",
+        "200 bp of DNA",
+        "Non-histone proteins",
+        "Linker DNA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Octamer of histone proteins</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_098",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q118",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>If the length of DNA in 𝐸.𝑐𝑜𝑖𝑙 is 1.36 mm, calculate the number of base pairs in 𝐸.𝑐𝑜𝑖𝑙</p>",
+      "options": [
+        "0.4 &times; 1013",
+        "4.6 &times; 10−7",
+        "4 &times; 106",
+        "0.4 &times; 106"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>0.4 &times; 1013</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_099",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q120",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is not the salient feature of the double-helix structure of DNA?</p>",
+      "options": [
+        "The two chains have anti-parallel polarity.",
+        "The bases in two strands are paired through hydrogen bond (H-bonds) forming base pairs (bp).",
+        "The plane of one base pair stacks over the other in double helix",
+        "The distance between a base pair in a helix is approximately equal to 3.4 nm."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>The two chains have anti-parallel polarity.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_24_099.png"
+    },
+    {
+      "id": "bio_24_100",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q121",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Calculate the base ratio for a DNA sample if 22% cytosine was found in it.</p>",
+      "options": [
+        "0.78",
+        "1.27",
+        "1.0",
+        "0.93"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>0.78</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_101",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q122",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A diploid cell of an organism has 8.4 &times; 1010 base pairs. The length of the total DNA could be</p>",
+      "options": [
+        "28.56 m",
+        "28.56 A",
+        "2.86 m",
+        "2.86 mm"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>28.56 m</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_102",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q123",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A single strand of the DNA double helix had 600 nitrogenous bases. The total number of phosphodiester bond in this DNA double helix could be</p>",
+      "options": [
+        "1200",
+        "600",
+        "598",
+        "1198"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1200</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_103",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q124",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is correct?</p>",
+      "options": [
+        "𝐴+𝐺 𝑇+𝐶 = 1.55 for humans",
+        "Sugar + Phosphate =Nucleoside",
+        "𝐴 𝐺 = 1 𝑎𝑛𝑑 𝑇 𝐶 = 1",
+        "S-strain→Injected into to mice →Mine died"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐴+𝐺 𝑇+𝐶 = 1.55 for humans</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_104",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q125",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Calculate the number of hydrogen bonds in DNA molecule having 500 deoxyribose sugar. Assume that 30% of nitrogenous bases is cytosine.</p>",
+      "options": [
+        "850",
+        "650",
+        "1300",
+        "2000"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>850</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_105",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q127",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Fill in the blanks and select the option with all the correct answers.</p>",
+      "options": [
+        "In eukaryotes there is a set of 𝑖 charged 𝑖𝑖 proteins called histones.",
+        "Histones are rich in the basic amino acid residues ___(iii)____and ____(iv)____",
+        "Histones are organized to form a unit of molecules called 𝑣",
+        "a typical nucleosome contains 𝑣𝑖 of DNA helix. (1) (i) − negatively; (iii) − glycine;(vi) − 800 bp (2) (ii) &ndash; basic; (iv) &ndash; arginine; (v) &ndash; octamer (3) (i)− positively; (ii)− acidic;(v)− solenoid (4) (iii) &ndash; Lysine ;(iv) &ndash; Valine;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>In eukaryotes there is a set of 𝑖 charged 𝑖𝑖 proteins called histones.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_106",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q128",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Mark the mismatched pair</p>",
+      "options": [
+        "Lamda bacteriophage − 48502 bp",
+        "Beads-on-string − Nucleosomes in Chromatin structure",
+        "QB bacteriophage − RNA genetic material",
+        "𝜙 &times; 174 bacteriophage − 5386 bp in DNA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Lamda bacteriophage − 48502 bp</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_107",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q130",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>If the sequence of one strand of DNA is 5′𝐴𝑇𝐺𝐶𝐴𝑇𝐶𝐺 3′, find the sequence of complementary strand in 5′→ 3′ direction.</p>",
+      "options": [
+        "TACGTAGC",
+        "CGATGCAT",
+        "ATGCATCG",
+        "ATCGTACG"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>TACGTAGC</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_108",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q131",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following present in the nucleotide of RNA that makes RNA labile?</p>",
+      "options": [
+        "2'-OH group",
+        "CH3 group",
+        "Phosphate group",
+        "none of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2'-OH group</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_109",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q132",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Antiparallel strands of a DNA molecule means that</p>",
+      "options": [
+        "one strand turns clockwise",
+        "one strand turns anti-clockwise",
+        "the phosphate groups of two DNA strands, at their ends, share the same position",
+        "the phosphate groups at the start of two DNA strands are in opposite position(pole)."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>one strand turns clockwise</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_110",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q133",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Calculate the length of DNA sample in Angstrom, if it had 240 bp.</p>",
+      "options": [
+        "340 A",
+        "816 A",
+        "1024 A",
+        "120 A"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>340 A</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_111",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q134",
+      "type": "statement",
+      "section": "Biology",
+      "stem": "<p>Which of the following statement is not correct?</p>",
+      "options": [
+        "The length of DNA is usually defined as a number of nucleotides present in it.",
+        "Escherichia coli has 3.3 &times; 109 bp.",
+        "A nucleotide has three components &ndash; a nitrogenous base, a pentose sugar and a phosphate group",
+        "Cytosine is common for both DNA and RNA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>The length of DNA is usually defined as a number of nucleotides present in it.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_112",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q137",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>If there are 10,000 base pairs in DNA, then its length will be</p>",
+      "options": [
+        "340 nm",
+        "3400 nm",
+        "34000 nm",
+        "340000 nm"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>340 nm</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_113",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q138",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A DNA molecule in which both strands have radioactive thymidine is allowed to duplicate in an environment containing non-radioactive thymidine. What will be the exact number of DNA molecules that contains the radioactive thymidine after three duplications?</p>",
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Eight"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>One</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_114",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q139",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In the DNA molecule,</p>",
+      "options": [
+        "the proportion of adenine in relation to thymine varies with the organism",
+        "there are two stands which run anti parallel one in 5′ → 3′ direction and other 3′→ 5′.",
+        "the total amount of purine nucleotides and pyrimidine nucleoitides is not always equal",
+        "there are two strands which run parallel in the 5′ → 3′ direction."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>the proportion of adenine in relation to thymine varies with the organism</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_115",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q140",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The determination of complete nucleotide sequence of human genome during last decade has set in a new era of</p>",
+      "options": [
+        "genetics",
+        "genomics",
+        "molecular biology",
+        "genome"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>genetics</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_116",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q141",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Hershey and Chase experiment was precisely aimed to</p>",
+      "options": [
+        "use radioactive compound for DNA as genetic material",
+        "prove that proteins and not DNA enters the bacterium as genetic material",
+        "know as tow which compound of virus is injected into bacterial cell and which is not",
+        "study the incorporation of 32P and 35S isotopes"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>use radioactive compound for DNA as genetic material</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_117",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q143",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>What confers additional stability to double helix model of DNA apart from the H-bond?</p>",
+      "options": [
+        "One base pair provides inductive effect to the other",
+        "One base pair is stacked over the other",
+        "One base pair is perpendicular to another",
+        "One base pair interacts with another base pair via steric hindrance."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>One base pair provides inductive effect to the other</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_118",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q144",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The length of human DNA is approximately</p>",
+      "options": [
+        "2.2 meters considering all cells of body",
+        "3.1 meters considering only one cell",
+        "2.2 meters considering only one cell",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2.2 meters considering all cells of body</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_119",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q147",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>DNA is a preferred genetic material over RNA due to one of the following reasons</p>",
+      "options": [
+        "Bases are arranged linearly in a single strand",
+        "Bases show more propensity of mutation",
+        "2′−𝑂𝐻 group in RNA is more labile",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Bases are arranged linearly in a single strand</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_120",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q148",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Deoxyribonucleotide triphosphate serves the dual purpose of _____ and ______ in the process of replication of DNA</p>",
+      "options": [
+        "enzyme; substrate",
+        "catalyst; substrate",
+        "substrate; energy provider",
+        "energy; mutagen provider"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>enzyme; substrate</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_121",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q150",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Packaging of DNA helix</p>",
+      "options": [
+        "involves polymines in eukaryotes",
+        "occurs with the help of NHC proteins only",
+        "requires acidic proteins that help in coiling of DNA in prokaryotes",
+        "is more complex in eukaryotes that prokaryotes"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>involves polymines in eukaryotes</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_122",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q151",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following feature is correct for bacteria?</p>",
+      "options": [
+        "Presence of intervening sequences in DNA",
+        "DNA does not show coiling",
+        "Liner ssDNA representing single chromosome",
+        "DNA can be chromosomal as well as extrachromosomal"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Presence of intervening sequences in DNA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_123",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q153",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The length of DNA molecule greatly exceeds the dimensions of the nucleus in eukaryotic cells. How is this DNA accommodated?</p>",
+      "options": [
+        "Super coiling in nucleosomes",
+        "DNAase digestion",
+        "Through elimination of repetitive DNA",
+        "Deletion of non-essential genes"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Super coiling in nucleosomes</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_124",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q154",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Nucleotide is</p>",
+      "options": [
+        "nitrogen base, pentose sugar and phosphoric acid",
+        "nitrogen, hexose sugar and phosphoric acid",
+        "nitrogen base and pentose sugar",
+        "nitrogen base, trioses and phosphoric acid"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>nitrogen base, pentose sugar and phosphoric acid</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_125",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q156",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The following diagram is the polynucleotide chain. Identify</p>",
+      "options": [
+        ",",
+        ",",
+        ",",
+        "and (e). (a) (b) (c) (d) (e) (1) (1) Hydrogen bonds Pyr pyrimidine base He Hexose (deoxyribose) sugar 5′ 5’end Pur purine base (2) (2) Hydrogen bonds Pur purine base He Hexose (deoxyribose) sugar 5′ 5’ end Pyr pyrimidine base (3) (3) Hydrogen bonds Pyr pyrimid"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>,</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_24_125.png"
+    },
+    {
+      "id": "bio_24_126",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q157",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Chargaff ’s rule is</p>",
+      "options": [
+        "molar amount of guanine is equal to that of adenine",
+        "A + T/C + G is more than unity in bacteria",
+        "applicable to ssDNA",
+        "A + G/T +C is equal to one"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>molar amount of guanine is equal to that of adenine</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_127",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q158",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Find the correct statement with respect to DNA.</p>",
+      "options": [
+        "Always form a double helical structure made up to two strands.",
+        "It is an acidic substance present in nucleus was first identified by F. Miescher in 1869.",
+        "Phosphate group is linked to 5′−𝑂𝐻 of the same nucleoside by glycosidic linkage for backbone formation.",
+        "All four deoxynucleotides are always equally present in both the strands."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Always form a double helical structure made up to two strands.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_128",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q161",
+      "type": "statement",
+      "section": "Biology",
+      "stem": "<p>Which of the following statement is/are correct?</p>",
+      "options": [
+        "Chromatin that is more densely packed, observed as transcriptionally active region",
+        "A typical nucleosome contains 200 nucleotides of DNA helix",
+        "The biochemical nature of genetic material was not defined from Griffith’s experiment",
+        "More than one option is correct"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Chromatin that is more densely packed, observed as transcriptionally active region</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_129",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q162",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Consider the following statements:</p>",
+      "options": [
+        "Backbone of helix is made up of sugar-phosphate",
+        "Parallel polarity of two chains.",
+        "Adenine binds to guanine by double hydrogen bonds",
+        "The two chains are coiled in right-handed fashion (e) Pitch of the helix is 3.4A (f)Presence of roughly 10bp in each turn The true statements with respect to B-DNA are (1) (a),(c) and (d) (2) (a),(d) and (f) (3) (b),(c) and (f) (4) (b),(d) and (e)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Backbone of helix is made up of sugar-phosphate</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_130",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q163",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Sigma factor is a component of</p>",
+      "options": [
+        "DNA ligase",
+        "DNA polymerase",
+        "Endonuclease",
+        "RNA polymerase"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>DNA ligase</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_131",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q165",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In 1953, James Watson and F. Crick proposed double helix mode of DNA and got Noble Prize. Their model of DNA was based on</p>",
+      "options": [
+        "X-ray diffraction of DNA produced by M Wilkins and R. Franklin",
+        "Griffith’s experiment",
+        "Hershey and Chase experiment",
+        "Chargaff’s rule of base equivalence, 𝐴 +𝐺 /(𝑇 +𝐶) = 1 (1) (a) and (d) (2) (a),(b),(c) and (d) (3) (b),(c) and (d) (4) (a),(b) and (c)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>X-ray diffraction of DNA produced by M Wilkins and R. Franklin</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_132",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q166",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>For a science fair project, two students decided to repeat the Hershey and Chase experiment, with modifications. They decided to label the nitrogen of the DNA, rather than the phosphate. They reasoned that each nucleotide as only one phosphate and two to five nitrogens. Thus, labeling the nitrogens would provide a stronger signal than labeling the phosphates. Why won't this experiment work?</p>",
+      "options": [
+        "There is no radioactive isotope of nitrogen.",
+        "Radioactive nitrogen has a half-life of 100,000 years, and the material would be too dangerous for too long.",
+        "Although there are more nitrogens in a nucleotide, labeled phosphates actually have 16 extra neutrons; therefore, they are more radioactive.",
+        "Amino acids (and thus proteins) also have nitrogen atoms. Thus, the radioactivity would not distinguish between DNA and proteins."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>There is no radioactive isotope of nitrogen.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_133",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q167",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In Hershey and chase experiment radioactive S35 detected in</p>",
+      "options": [
+        "Supernatant",
+        "Pellet",
+        "Both",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Supernatant</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_134",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q168",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>No. of of phosphoester bonds found in one turn of DNA is</p>",
+      "options": [
+        "18",
+        "10",
+        "40",
+        "38"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>18</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_135",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q170",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>If the DNA strand has nitrogenous base sequence ATTGCC, the mRNA will have?</p>",
+      "options": [
+        "ATTGCA",
+        "UGGACC",
+        "UAACGG",
+        "ATCGCC"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>ATTGCA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_136",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q171",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The type of coiling in DNA is</p>",
+      "options": [
+        "Zig-zag",
+        "Left-handed",
+        "Opposite",
+        "Right-handed"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Zig-zag</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_137",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q172",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Cytoplasmic DNA resides in</p>",
+      "options": [
+        "chloroplast",
+        "mitochondria",
+        "nucleus",
+        "(a) and(b)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>chloroplast</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_138",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q173",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The bases are held together in a DNA double helix by hydrogen bonds. These bonds are</p>",
+      "options": [
+        "Ionic bonds",
+        "Covalent bonds",
+        "Non-covalent bonds",
+        "Van der Waals forces"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Ionic bonds</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_139",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q177",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A DNA sequence is read by an RNA polymerase that produces complementary antiparallel RNA strand known as</p>",
+      "options": [
+        "Hexa transcript",
+        "secondary transcript",
+        "primary transcript",
+        "tertiary transcript"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Hexa transcript</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_140",
+      "chapter_id": "bio_24",
+      "source_test": "44_04_04_2026 · Q178",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Transcription in eukaryotes is initiated when</p>",
+      "options": [
+        "RNA strand is present",
+        "RNA polymerase is present",
+        "Core promoter sequence is present",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>RNA strand is present</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_141",
+      "chapter_id": "bio_24",
+      "source_test": "45_11_04_2026 · Q98",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The external supply of tryptophan in Escherichia coli brings about</p>",
+      "options": [
+        "switching on of lactose operon",
+        "switching off of lactose operon",
+        "switching on of tryptophan operon",
+        "switching off tryptophan operon"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>switching on of lactose operon</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_142",
+      "chapter_id": "bio_24",
+      "source_test": "45_11_04_2026 · Q125",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>E. coli has only 4.6 x 106 base pairs and completes the process of replication within 18 minutes, then the average rate of polymerisation is approximately</p>",
+      "options": [
+        "2000 bp/s",
+        "3000 bp/s",
+        "4000 bp/s",
+        "1000 bp/s"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2000 bp/s</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_143",
+      "chapter_id": "bio_24",
+      "source_test": "45_11_04_2026 · Q126",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The term ‘Nuclein’ for the genetic material was used by</p>",
+      "options": [
+        "Franklin",
+        "Meischer",
+        "Chargaff",
+        "Mendel"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Franklin</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_144",
+      "chapter_id": "bio_24",
+      "source_test": "45_11_04_2026 · Q127",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following RNAs should be most abundant in animals cell?</p>",
+      "options": [
+        "rRNA",
+        "tRNA",
+        "mRNA",
+        "miRNA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>rRNA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_145",
+      "chapter_id": "bio_24",
+      "source_test": "45_11_04_2026 · Q128",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following rRNAs act as structural RNA as well as ribozyme in bacteria?</p>",
+      "options": [
+        "5 srRNA",
+        "18 srRNA",
+        "23 srRNA",
+        "5⋅8 srRNA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>5 srRNA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_146",
+      "chapter_id": "bio_24",
+      "source_test": "45_11_04_2026 · Q129",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The equivalent of a structural gene is</p>",
+      "options": [
+        "muton",
+        "cistron",
+        "operon",
+        "recon"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>muton</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_147",
+      "chapter_id": "bio_24",
+      "source_test": "45_11_04_2026 · Q131",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which among the following statements is not true w.r.t Human genome project</p>",
+      "options": [
+        "Dystrophin is the largest known human gene with 2.4million bases.",
+        "Less than 2percent of the human genome codes for proteins.",
+        "Single nucleotide polymorphism occurs at 1.4billion locations inhuman genome.",
+        "Repeated sequences makeup very large portion of human genome."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Dystrophin is the largest known human gene with 2.4million bases.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_148",
+      "chapter_id": "bio_24",
+      "source_test": "50_06_06_2026_CT03 · Q95",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which one of the following also acts as a catalyst in a bacterial cell?</p>",
+      "options": [
+        "sn RNA",
+        "hn RNA",
+        "23S rRNA",
+        "5S rRNA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>sn RNA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_149",
+      "chapter_id": "bio_24",
+      "source_test": "50_06_06_2026_CT03 · Q98",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The eukaryotic genome differs from the prokaryotic genome because</p>",
+      "options": [
+        "DNA is complexed with histones in prokaryotes",
+        "repetitive sequences are present in eukaryotes",
+        "extrachromosomal DNA is absent in prokaryotes",
+        "DNA is circular and single stranded in prokaryotes"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>DNA is complexed with histones in prokaryotes</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_150",
+      "chapter_id": "bio_24",
+      "source_test": "50_06_06_2026_CT03 · Q102",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is an incorrect statement?</p>",
+      "options": [
+        "Mature sieve tube elements possess a conspicuous nucleus and usual cytoplasmic organelles",
+        "Microbodies are present both in plant and animal cells",
+        "The perinuclear space forms a barrier between the materials present inside the nucleus and that of the cytoplasm",
+        "Nuclear pores act as passages for proteins and RNA molecules in both directions between nucleus and cytoplasm"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Mature sieve tube elements possess a conspicuous nucleus and usual cytoplasmic organelles</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_151",
+      "chapter_id": "bio_24",
+      "source_test": "50_06_06_2026_CT03 · Q141",
+      "type": "statement",
+      "section": "Biology",
+      "stem": "<p>Regarding meiosis, which statement is incorrect?</p>",
+      "options": [
+        "Four haploid cells form at the end of meiosis-II",
+        "In meiosis, there are two stages: meiosis I and II",
+        "DNA replication occurs in the S phase of meiosis-II",
+        "The pairing of homologous and recombination chromosomes occurs during meiosis-1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Four haploid cells form at the end of meiosis-II</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_152",
+      "chapter_id": "bio_24",
+      "source_test": "50_06_06_2026_CT03 · Q178",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The first acellular form of life on the earth was</p>",
+      "options": [
+        "organelles.",
+        "free DNA.",
+        "RNA and protein.",
+        "free protein."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>organelles.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_153",
+      "chapter_id": "bio_24",
+      "source_test": "55_11_07_2026_CT04 · Q132",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which hormone is a modified form of a purine base?</p>",
+      "options": [
+        "kinetin",
+        "zeatin",
+        "ethylene",
+        "ABA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>kinetin</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_154",
+      "chapter_id": "bio_24",
+      "source_test": "RT05_06_11_2026 · Q111",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>ATP is a _________ that functions as energy currency of the cell.</p>",
+      "options": [
+        "nucleoside",
+        "nucleotide",
+        "purine base",
+        "none of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>nucleoside</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_155",
+      "chapter_id": "bio_24",
+      "source_test": "RT05_06_11_2026 · Q139",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Nucleoside is</p>",
+      "options": [
+        "sugar and base",
+        "phosphoric acid and base",
+        "polymer of nucleic acid",
+        "phosphoric acid, sugar and base"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>sugar and base</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_156",
+      "chapter_id": "bio_24",
+      "source_test": "RT05_06_11_2026 · Q147",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>At 𝐺1 stage which Phenomenon takes place?</p>",
+      "options": [
+        "DNA synthesis",
+        "RNA synthesis",
+        "Reverse transcription",
+        "All of these"
+      ],
+      "answer": 3,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>All of these</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_157",
+      "chapter_id": "bio_24",
+      "source_test": "RT05_06_11_2026 · Q148",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Calculate amount of DNA in a cell after meiosis II, if DNA content of cell is 4 pg at 𝑠 Phase.</p>",
+      "options": [
+        "4 𝑝𝑔.",
+        "2 𝑝𝑔.",
+        "1 𝑝𝑔.",
+        "8 𝑝𝑔."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4 𝑝𝑔.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_158",
+      "chapter_id": "bio_24",
+      "source_test": "RT05_06_11_2026 · Q149",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Mark the Correct match. Stage Ploidy DNA content</p>",
+      "options": [
+        "𝐺1 phase n 2 C",
+        "S phase 2𝑛 4C",
+        "𝐺2 𝑝ℎ𝑎𝑠𝑒 4𝑛 4C",
+        "prophase 2𝑛 2C"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐺1 phase n 2 C</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_159",
+      "chapter_id": "bio_24",
+      "source_test": "RT05_06_11_2026 · Q151",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>𝑆 phase is not characterised by</p>",
+      "options": [
+        "DNA duplication.",
+        "no increase in chromosome number.",
+        "DNA replication.",
+        "duplication of centriole in nucleus of eukaryotic animal cell."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>DNA duplication.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_160",
+      "chapter_id": "bio_24",
+      "source_test": "RT05_06_11_2026 · Q153",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which one is the false statement about 𝐺2 phase ?</p>",
+      "options": [
+        "It is post S phase and pre M phase.",
+        "In this phase, cell quantity of DNA in each cell is 4C, if the DNA is in 𝐺1 phase, the cell quantity is 2C.",
+        "𝐺0 resides in this phase.",
+        "proteins like tubulin is formed for mitosis as well as cell growth continues."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>It is post S phase and pre M phase.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_161",
+      "chapter_id": "bio_24",
+      "source_test": "RT05_06_11_2026 · Q158",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Mark the correct statements.</p>",
+      "options": [
+        "In the 24 hour average duration of cell cycle of a human cell, cell division proper lasts for only about an hour.",
+        "Interphase lasts more than 95% of the duration of cell cycle.",
+        "DNA content gets half at S phase of interphase.",
+        "𝐺2 phase is also called post mitotic phase. (1) (a) and (b) (2) (b) and (c) (3) (a), (b) and (d) (4) (c) and (d)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>In the 24 hour average duration of cell cycle of a human cell, cell division proper lasts for only about an hour.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_162",
+      "chapter_id": "bio_24",
+      "source_test": "RT05_06_11_2026 · Q159",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Colchicine disturbs</p>",
+      "options": [
+        "assembly of miscrotubules to form spindle.",
+        "condensation of chromosomes.",
+        "disassembly of microtubule.",
+        "DNA replication."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>assembly of miscrotubules to form spindle.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_163",
+      "chapter_id": "bio_24",
+      "source_test": "RT10_12_12_2026 · Q141",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which one of the following statements about morula in humans is correct?</p>",
+      "options": [
+        "It has almost equal quantity of cytoplasm as an uncleaved zygote but much more DNA",
+        "It has far less cytoplasm as well as less DNA than in an uncleaved zygote",
+        "It has more or less equal quantity of cytoplasm and DNA",
+        "It has more cytoplasm and more DNA than an uchleaved zygote"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>It has almost equal quantity of cytoplasm as an uncleaved zygote but much more DNA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_164",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_19_12_2026 · Q105",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In the given mRNA strand, 5′ − AUG GUG CUA ACA UUC GUC UAG − 3′ if the 15th nitrogenous base gets mutated to G, then which type of mutation could be observed?</p>",
+      "options": [
+        "Point mutation",
+        "Wobbling",
+        "Gross mutation",
+        "More than one option is correct"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Point mutation</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_165",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_19_12_2026 · Q110",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In the lac operon system, transacetylase is coded by</p>",
+      "options": [
+        "a gene",
+        "i gene",
+        "l gene",
+        "z gene"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>a gene</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_24_166",
+      "chapter_id": "bio_24",
+      "source_test": "RT11_19_12_2026 · Q118",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Identify ′A′ in the following figure</p>",
+      "options": [
+        "Co-repressor",
+        "Tryptophan",
+        "Lactose",
+        "Apo-repressor"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Molecular Basis of Inheritance):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Co-repressor</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_24_166.png"
     }
   ]
 }

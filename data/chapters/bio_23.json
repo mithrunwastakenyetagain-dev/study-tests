@@ -3,8 +3,8 @@
   "num": 23,
   "subject": "Biology",
   "name": "Principles of Inheritance and Variation",
-  "questionCount": 1,
-  "count": 1,
+  "questionCount": 92,
+  "count": 92,
   "questions": [
     {
       "id": "bio_23_001",
@@ -20,6 +20,1553 @@
       ],
       "answer": 3,
       "explanation": "<p>The question asks for the mechanism that moves a gene from one linkage group to another. A linkage group is defined as all the genes on a single chromosome. Therefore, moving a gene to a new linkage group means moving it to a different, non- homologous chromosome. Crossing-over is the exchange of genetic material between homologous chromosomes. It creates new combinations of alleles on the same chromosome but does not move genes to a different linkage group. Inversion and Duplication are chromosomal Solutions to rearrangements that occur within a single chromosome. Translocation is a type of chromosomal rearrangement where a segment of one chromosome breaks off and attaches to a non-homologous chromosome. This process directly results in a gene or a group of genes moving from its original linkage group to a new one. Thus, the correct mechanism is translocation.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_002",
+      "chapter_id": "bio_23",
+      "source_test": "59_08_08_2026 · Q125",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>What is the biodiversity of a geographical region?</p>",
+      "options": [
+        "endangered species found in the region.",
+        "the diversity in the organisms living in the region.",
+        "genetic diversity present in the dominant species of the region.",
+        "species endemic to the region."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>endangered species found in the region.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_003",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q151",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Heterozygous tall plants were crossed with dwarf plants what will be the ratio of dwarf plants in the following progeny?</p>",
+      "options": [
+        "50%",
+        "25 %",
+        "75%",
+        "100%"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>50%</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_004",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q152",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In a plant, gene “T” is responsible for tallness and its recessive allele “t” for dwarfness and “R” is responsible for red colour flower and its recessive allele “r” of white flower colour. A tall and red-flowered plant with genotype TtRr crossed with dwarf and red-flowered ttRr. What is the percentage of dwarf white-flowered offspring of the above cross?</p>",
+      "options": [
+        "50%",
+        "6.25%",
+        "12.5 %",
+        "15 %"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>50%</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_005",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q160",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following conditions represent a case of co-dominant genes?</p>",
+      "options": [
+        "A gene expresses itself, suppressing the phenotypic effect of its alleles",
+        "genes that are similar in phenotypic effect when present separately, but when together interact to produce a different trait",
+        "Alleles, both of which interact to produce an effect in homozygous condition",
+        "Alleles, both of which interact to produce an independent effect in heterozygous conditions"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>A gene expresses itself, suppressing the phenotypic effect of its alleles</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_006",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q163",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The longer the chromosome of an organism, the more genetic variability it gets from,</p>",
+      "options": [
+        "Independent assortment",
+        "Linkage",
+        "Crossing over",
+        "Mutation."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Independent assortment</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_007",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q165",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>How many sickle cell genotypes are there in the population?</p>",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>One</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_008",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q166",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In the dihybrid cross conducted by Morgan (given below) the percentage of parental type of progeny in 𝐹2 generation was</p>",
+      "options": [
+        "89.5 %",
+        "98.7 %",
+        "62.8 %",
+        "96.4%"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>89.5 %</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_23_008.png"
+    },
+    {
+      "id": "bio_23_009",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q170",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Monosomy and trisomy can be represented as</p>",
+      "options": [
+        "2𝑛 + 1, 2𝑛 + 3",
+        "2𝑛 − 1, 2𝑛 − 2",
+        "2𝑛, 2𝑛 + 1",
+        "2𝑛 − 1, 2𝑛 + 1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2𝑛 + 1, 2𝑛 + 3</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_010",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q171",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>When heterozygous tall plants are self-pollinated, then tall and dwarf plants are obtained. This explains</p>",
+      "options": [
+        "law of impurity of gamete",
+        "law of segregation",
+        "law of dominance",
+        "law of independent assortment"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>law of impurity of gamete</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_011",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q172",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>How many genotypes are formed in Mendelian dihybrid cross ?</p>",
+      "options": [
+        "1",
+        "9",
+        "6",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_012",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q173",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Shape of a seed depends on starch granules size; so inheritance of seed shape shows ___ relationship , while inheritance of starch grains show ______.</p>",
+      "options": [
+        "dominant recessive ; codominance",
+        "incomplete dominance ; codominance",
+        "dominant recessive ; incomplete dominance",
+        "codominance ; incomplete dominance"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>dominant recessive ; codominance</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_013",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q174",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Law of independent assortment is always true or applicable if two genes are located on</p>",
+      "options": [
+        "same homologous chromosome",
+        "different chromosomes",
+        "same locus of different chromosomes",
+        "different locus of same chromosome"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>same homologous chromosome</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_014",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q177",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Starch synthesis in the pea seed is controlled by one gene. It has two alleles 𝐵 and . If starch grain size is considered as the phenotype, then from this angle allele shows</p>",
+      "options": [
+        "multiple allele",
+        "incomplete dominance",
+        "co-dominance",
+        "polygenic inheritance"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>multiple allele</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_015",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q178",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is dominant character according to Mendel?</p>",
+      "options": [
+        "Dwarf plant and yellow fruit",
+        "Terminal fruit and wrinkled seed",
+        "White testa and yellow pericarp",
+        "Green coloured pod and rounded seed"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Dwarf plant and yellow fruit</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_016",
+      "chapter_id": "bio_23",
+      "source_test": "60_17_08_2026 · Q180",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>If a cross between two individuals produces offspring with 50 % dominant character (A) and 50 % recessive character</p>",
+      "options": [
+        ", the genotype of parents are (a) 𝐴𝑎 &times; 𝐴𝑎",
+        "𝐴𝑎 &times; 𝑎𝑎",
+        "𝐴𝐴 &times; 𝑎𝑎",
+        "𝐴𝐴 &times; 𝐴𝑎"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>, the genotype of parents are (a) 𝐴𝑎 &times; 𝐴𝑎</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_017",
+      "chapter_id": "bio_23",
+      "source_test": "61_22_08_26 · Q126",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Frequency of a character increases when it is</p>",
+      "options": [
+        "recessive",
+        "dominant",
+        "inheritable",
+        "adaptable"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>recessive</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_018",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q91",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>If a plant with genotype AaBb is self-fertilized, the probability of getting AABB genotype will be (A and B are not linked)</p>",
+      "options": [
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1/2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_019",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q95",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is the significance of dominance?</p>",
+      "options": [
+        "organisms with dominant genes have stronger vitality",
+        "the dominant gene does not express the deleterious mutation",
+        "heterosis is due to a dominant gene",
+        "all of the above"
+      ],
+      "answer": 3,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>all of the above</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_020",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q98",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A man marries a woman and both do not show any apparent traits of inherited disease. Five sons and two daughters are born, and three of their sons suffer from a disease. However, none of the daughters is affected. The following mode of inheritance for the disease is</p>",
+      "options": [
+        "Sex-linked recessive",
+        "Sex-linked dominant",
+        "Autosomal dominant",
+        "None of the above"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Sex-linked recessive</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_021",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q100",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Study the Pedigree Analysis and find that the trait is :</p>",
+      "options": [
+        "Autosomal Dominant",
+        "Autosomal recessive",
+        "X-linked dominant",
+        "X-linked recessive"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Autosomal Dominant</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/bio_23_021.png"
+    },
+    {
+      "id": "bio_23_022",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q106",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>What is the ratio of homozygous plants for both dominant characters in F2 of a dihybrid cross?</p>",
+      "options": [
+        "1/16",
+        "3/16",
+        "4/16",
+        "9/16"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1/16</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_023",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q109",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A useful process for recovering elite genotypes and producing offsprings that are genetically similar or closer to parents is</p>",
+      "options": [
+        "cross-breeding",
+        "self-fertilization",
+        "Back-cross",
+        "Test cross"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>cross-breeding</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_024",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q113",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Types of phenotypes of the F2 generation of dihybrid cross?</p>",
+      "options": [
+        "4",
+        "16",
+        "8",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_025",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q114",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The genotypic ratio of dihybrid cross is</p>",
+      "options": [
+        "1:2:1:2:4:2:1:1:1",
+        "1:2:1:2:4:2:1:2:1",
+        "1:2:1:2:4:2:1:2:2",
+        "1:2:1:2:1:2:1:2:1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1:2:1:2:4:2:1:1:1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_026",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q116",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A carrier woman having a gene for colour blindness and haemophilia on the same X-chromosome marries a colour blind man. What percentage of children will suffer from both the traits?</p>",
+      "options": [
+        "50%",
+        "75%",
+        "25%",
+        "100%"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>50%</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_027",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q118",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Blood grouping in humans is controlled by</p>",
+      "options": [
+        "4 alleles in which IA is dominant",
+        "3 alleles in which IA and IB are dominant",
+        "2 alleles in which none is dominant",
+        "3 alleles in which IA is recessive"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4 alleles in which IA is dominant</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_028",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q120",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The F2 generation is produced as a result of</p>",
+      "options": [
+        "Crossing F1 individuals with the dominant parent",
+        "Crossing F1 individuals with a recessive parent",
+        "Crossing one of the parental individuals with the dominant individual",
+        "Crossing F1 individuals amongst themselves."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Crossing F1 individuals with the dominant parent</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_029",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q121",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>When a cross is made between tall plants with yellow seeds (TtYy) and tall plant with green seed (Ttyy), what proportions of phenotype in the offspring could be expected to be tall and green.</p>",
+      "options": [
+        "1/8",
+        "3/8",
+        "4/8",
+        "5/8"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1/8</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_030",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q122",
+      "type": "match_table",
+      "section": "Biology",
+      "stem": "<p>Match the following Column I Column II 1 Codominance a. More than two optional forms of a gene 2 Polygenic inheritance b. Multiple effects of a single gene 3 Multiple alleles c. Quantitative inheritance 4 Pleiotropism d. Both gene express their expression independently</p>",
+      "options": [
+        "(1 &ndash; d) (2 &ndash; c) (3 &ndash; a) (4 &ndash; b)",
+        "(1 &ndash; a) (2 &ndash; c) (3 &ndash; b) (4 &ndash; d)",
+        "(1 &ndash; d) (2 &ndash; a) (3 &ndash; c) (4 &ndash; b)",
+        "(1 &ndash; a) (2 &ndash; b) (3 &ndash; d) (4 &ndash; c)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>(1 &ndash; d) (2 &ndash; c) (3 &ndash; a) (4 &ndash; b)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_031",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q123",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Phenotype of an organism is the result of</p>",
+      "options": [
+        "genotype and environmental interactions",
+        "mutations and linkages",
+        "Cytoplasmic effects and nutrition",
+        "environmental changes and sexual dimorphism"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>genotype and environmental interactions</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_032",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q124",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>How many different gametes will be produced by a plant having the genotype AABbCC?</p>",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Nine"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Two</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_033",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q125",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In Mendel‟s experiments with the garden pea, round seed shape (RR) was dominant over wrinkled seeds (rr), Yellow cotyledon (YY) was dominant over green cotyledon (yy). What are the expected Phenotypes in the F2 generation of the cross RRYY x rryy?</p>",
+      "options": [
+        "Round Seeds with yellow cotyledons, and wrinkled seeds with yellow cotyledons",
+        "Only round seeds with green cotyledons",
+        "Only wrinkled seeds with yellow cotyledons",
+        "Only wrinkled seeds with green cotyledons"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Round Seeds with yellow cotyledons, and wrinkled seeds with yellow cotyledons</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_034",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q126",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Test cross involves</p>",
+      "options": [
+        "Crossing between two genotypes with a dominant trait",
+        "Crossing between two genotypes with a recessive trait",
+        "Crossing between two F1 hybrids",
+        "Crossing the F1 hybrid with a double recessive genotype"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Crossing between two genotypes with a dominant trait</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_035",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q127",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>What will be expected blood groups in the offspring when there is a cross between AB blood group mother and heterozygous B blood group father?</p>",
+      "options": [
+        "25 % AB group 25 % A group 50 % B group",
+        "50 % AB group 25 % A group 25 % B group",
+        "25% AB group 50% O group 25 % A group",
+        "25 % O group 50 % B group 25 % A group"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>25 % AB group 25 % A group 50 % B group</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_036",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q128",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which law of Mendel can be explained on the chromosomal basis of inheritance?</p>",
+      "options": [
+        "Law of dominance",
+        "Law of segregation",
+        "Law of independent assortment",
+        "All the above"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Law of dominance</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_037",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q129",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which one of the following traits of garden pea studied by Mendel was a recessive feature?</p>",
+      "options": [
+        "Axial flower position",
+        "Green Seed colour",
+        "Green pod colour",
+        "Round Seed shape"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Axial flower position</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_038",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q130",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In a plant, red fruit (R) is dominant over yellow fruit (r) and tallness (T) is dominant over shortness (t). If a plant with RRTt genotype is crossed with a plant that is rrtt.</p>",
+      "options": [
+        "25% will be tall with red fruit",
+        "50% will be tall with red fruit",
+        "75% will be tall with red fruit",
+        "All the offspring will be tall with red fruit."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>25% will be tall with red fruit</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_039",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q131",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following disorder is also called the Royal disease?</p>",
+      "options": [
+        "Colour blindness",
+        "Haemophilia",
+        "Sickle cell anaemia",
+        "Alzheimer‟s disease"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Colour blindness</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_040",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q132",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>If the father in a family has a disease while the mother is normal, the daughters only are inherited by this disease and not the sons. Name this type of disease?</p>",
+      "options": [
+        "Autosomal recessive",
+        "Autosomal dominant",
+        "Sex-linked recessive",
+        "Sex-linked dominant"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Autosomal recessive</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_041",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q133",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following genotypes and phenotypes in a man may be the correct result of aneuploidy in sex chromosomes?</p>",
+      "options": [
+        "22 pairs + Y females",
+        "22 pairs + XY females",
+        "22 pairs + XXY females",
+        "22 pairs + XXXY females"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>22 pairs + Y females</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_042",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q134",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>What will be the condition of the progeny if the father is normal, while the mother has one gene for haemophilia and one gene for colour blindness on one of the X chromosomes?</p>",
+      "options": [
+        "Only daughters are haemophilic and colour blind",
+        "Both sons and daughters will be haemophilic and colour blind",
+        "50 per cent haemophilic and colour blind sons and 50% normal sons",
+        "50 per cent haemophilic colour blind daughters and 50% colour blind daughters"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Only daughters are haemophilic and colour blind</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_043",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q135",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Phenylketonuria is an autosomal recessive genetic disorder. What are the chances that any of the offspring do not express the disease phenotype if both parents have genotype (Aa)?</p>",
+      "options": [
+        "100 per cent",
+        "75 per cent",
+        "50 per cent",
+        "25 per cent"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>100 per cent</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_044",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q137",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Thalassemia and sickle cell anemia are caused due to a problem in globin molecule synthesis. Select the correct statement.</p>",
+      "options": [
+        "Sickle cell anemia is due to a quantitative problem of both globin molecules.",
+        "Sickle cell anemia is due to qualitative defect in both globin chain synthesis.",
+        "Thalassemia is due to a quantitative defect in only alpha globin chain synthesis.",
+        "Thalassemia is due to less synthesis of globin molecules."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Sickle cell anemia is due to a quantitative problem of both globin molecules.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_045",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q139",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A person suffering from Klinefelter syndrome will have how many barr bodies?</p>",
+      "options": [
+        "2",
+        "All of the above",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>All of the above</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_046",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q146",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Beta-thalassemia is caused by which chromosomal mutation?</p>",
+      "options": [
+        "10",
+        "21",
+        "13",
+        "11"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>10</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_047",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q150",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>When heterozygous tall plants are self &ndash; pollinated, then tall and dwarf plants are obtained. This explains</p>",
+      "options": [
+        "law of impurity of gamete",
+        "law of segregation",
+        "law of dominance",
+        "law of independent assortment"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>law of impurity of gamete</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_048",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q156",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Starch synthesis in the pea seed is controlled by one gene. It has two alleles B and b . If starch grain size is considered as the phenotype, then from this angle allele shows</p>",
+      "options": [
+        "multiple allele",
+        "incomplete dominance",
+        "co &ndash; dominance",
+        "polygenic inheritance"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>multiple allele</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_049",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q158",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The percentage of heterozygous individuals obtained in 𝐹2 generation from selfing the plants with genotype Rr would be</p>",
+      "options": [
+        "24",
+        "50",
+        "75",
+        "100"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>24</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_050",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q160",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Mendel was not able to get any linkage due to the</p>",
+      "options": [
+        "law of dominance",
+        "law of unit character",
+        "law of independent assortment",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>law of dominance</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_051",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q162",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Mendel crossed a pure white &ndash; flowered recessive pea plant with a dominant pure red &ndash; flowered plant. The first generation of hybrids from the cross should show</p>",
+      "options": [
+        "50% white &ndash; flowered and 50% red &ndash; flowered plants",
+        "all red &ndash; flowered plants",
+        "75% red &ndash; flowered and 25% white &ndash; flowered plants",
+        "all white &ndash; flowered plants"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>50% white &ndash; flowered and 50% red &ndash; flowered plants</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_052",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q163",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In Mendelian dihybrid cross, when plants heterozygous for round yellow seeds are self &ndash; crossed , round green offspring are represented by the genotype</p>",
+      "options": [
+        "RrYy , RrYY and RRYy",
+        "Rryy , RRyy and rryy",
+        "rrYy and rrYY",
+        "Rryy and RRyy"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>RrYy , RrYY and RRYy</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_053",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q164",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Law of segregation is based on the fact that</p>",
+      "options": [
+        "expression of only one of the parental characters in a monohybrid cross",
+        "expression of both of the parental characters in the 𝐹2",
+        "phenotypic ratio of 𝐹2 is 3 : 1",
+        "alleles do not show any blending and both the characters are recovered as such in the 𝐹2 generation"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>expression of only one of the parental characters in a monohybrid cross</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_054",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q166",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following statements is correct?</p>",
+      "options": [
+        "Each back cross is a test cross",
+        "Each test cross is a back cross",
+        "Both test have the same meaning",
+        "Reappearance of similar characters in a test cross is called a back cross"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Each back cross is a test cross</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_055",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q167",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The main reason for the success of Mendel was</p>",
+      "options": [
+        "study of all the characters at the same time",
+        "study of one character at one time",
+        "study of all the plants at the same time",
+        "counting of plants"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>study of all the characters at the same time</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_056",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q168",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is not true regarding dihybrid cross performed by Mendal?</p>",
+      "options": [
+        "Phenotypic ratio is 9 : 3 : 3 : 1",
+        "The number of genotype possible are 23 = 8",
+        "The true heterozygous form is AaBb",
+        "Sixteen mini squares are possible in the punnet square"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Phenotypic ratio is 9 : 3 : 3 : 1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_057",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q169",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The best example of multiple allelism is</p>",
+      "options": [
+        "human skin colour",
+        "sickle cell anaemia",
+        "colour blindness",
+        "human blood groups"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>human skin colour</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_058",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q170",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following laws is without any exceptions?</p>",
+      "options": [
+        "Law of independent assortment",
+        "Law of dominance",
+        "Law of unit pair alleles",
+        "Law of segregation"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Law of independent assortment</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_059",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q171",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A gene showing codominance</p>",
+      "options": [
+        "has both alleles independently expressed in the heterozygote",
+        "has one allele dominant to the other",
+        "has alleles tightly linked on the same chromosome",
+        "has alleles expressed at the same time in development"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>has both alleles independently expressed in the heterozygote</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_060",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q172",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In maize, chromosome number is 2n = 20 . The number of linkage groups in it will be</p>",
+      "options": [
+        "20",
+        "40",
+        "10",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>20</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_061",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q173",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Find out the incorrect statement</p>",
+      "options": [
+        "Morgan carried out several dihybrid crosses in Drosophila to study genes that were sex linked",
+        "Sturtevant used the frequency of recombination between gene pairs on the same chromosome as a measure of the distance between genes and mapped their position on chromosome",
+        "Henking gave the term X &ndash; body",
+        "Boveri united the knowledge of chromosomal segregation with Mendelian principles and called it the chromosomal theory of inheritance"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Morgan carried out several dihybrid crosses in Drosophila to study genes that were sex linked</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_062",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q174",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Two genes A and B are linked. In a dihybrid cross involving these two genes, the 𝐹1 heterozygote is crossed with homozygous recessive parental type (aabb) . What would be the ratio of offspring in the next generation?</p>",
+      "options": [
+        "1 : 1 : 1 : 1",
+        "9 : 3 : 3 : 1",
+        "3 : 1",
+        "1 : 1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1 : 1 : 1 : 1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_063",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q175",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Morgan carried out several dihybrid crossed in fruit fly and found that</p>",
+      "options": [
+        "loosely linked genes show low recombination",
+        "the strength of linkage between genes of white eye and miniature wing is lower than the genes of yellow body and white eye",
+        "tightly linked genes show equal amount of parental and recombinant types in 𝐹2 generation",
+        "all genes segregate independently of each other and the 𝐹2 ratio deviated very significantly from the 9 : 3 : 3 :1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>loosely linked genes show low recombination</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_064",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q176",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The fruit fly (Drosophila melanogaster) was found to be very suitable for experimental verification of chromosomal theory of inheritance by Morgan and his colleagues because</p>",
+      "options": [
+        "it reproduces parthenogenetically",
+        "a single mating produces two young flies",
+        "smaller female is easily recognizable from larger male",
+        "it completes life cycle in about two weeks"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>it reproduces parthenogenetically</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_065",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q177",
+      "type": "statement",
+      "section": "Biology",
+      "stem": "<p>Which statement is incorrect about linkage?</p>",
+      "options": [
+        "It helps in maintaining the valuable traits of new varieties",
+        "It helps in forming new recombinants",
+        "Knowledge of linkage helps the breeder to combine all desirable traits in a single variety",
+        "It helps in locating genes on chromosome"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>It helps in maintaining the valuable traits of new varieties</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_066",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q179",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Select the correct statement from the following with respect to dihybrid cross</p>",
+      "options": [
+        "Genes loosely linked on the same chromosomes show similar recombination as tightly linked ones",
+        "Tightly linked genes on the same chromosomes show very few recombination",
+        "Tightly linked genes on the same chromosomes show higher recombination",
+        "Genes far apart on the same chromosomes show very few recombination"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Genes loosely linked on the same chromosomes show similar recombination as tightly linked ones</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_067",
+      "chapter_id": "bio_23",
+      "source_test": "43_28_03_2026 · Q180",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>All are correct for Drosophila, except</p>",
+      "options": [
+        "could be grown only on complex natural medium",
+        "complete their life cycle in about two weeks",
+        "single mating could produce a large number of progeny",
+        "has many hereditary variations that can be seen under low power microscope"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>could be grown only on complex natural medium</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_068",
+      "chapter_id": "bio_23",
+      "source_test": "46_18_04_2026_CT02 · Q146",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The tendrils of the pea plant Pisum are modifications of</p>",
+      "options": [
+        "branch",
+        "axillary bud",
+        "leaf",
+        "apical bud"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>branch</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_069",
+      "chapter_id": "bio_23",
+      "source_test": "46_18_04_2026_CT02 · Q169",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A useful process for determining whether an individual is homozygous or heterozygous is</p>",
+      "options": [
+        "cross-breeding",
+        "self-fertilization",
+        "Back-crossing",
+        "Test cross"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>cross-breeding</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_070",
+      "chapter_id": "bio_23",
+      "source_test": "46_18_04_2026_CT02 · Q179",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following examples of aneuploidy is false?</p>",
+      "options": [
+        "Turner's syndrome,",
+        "Down syndrome,",
+        "Klinefelter's syndrome,",
+        "Phenylketonuria."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Turner's syndrome,</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_071",
+      "chapter_id": "bio_23",
+      "source_test": "50_06_06_2026_CT03 · Q139",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The process of appearance of recombination nodules occurs at which sub-stage of prophase I in meiosis?</p>",
+      "options": [
+        "Diakinesis",
+        "Zygotene",
+        "Pachytene",
+        "Diplotene"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Diakinesis</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_072",
+      "chapter_id": "bio_23",
+      "source_test": "50_06_06_2026_CT03 · Q170",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Mutation theory explaining organic evolution was proposed by Hugo de Vries. He worked on</p>",
+      "options": [
+        "pisum sativum.",
+        "Drosophila melanogaster.",
+        "Oenothera lamarckiana.",
+        "Althea rosea."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>pisum sativum.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_073",
+      "chapter_id": "bio_23",
+      "source_test": "50_06_06_2026_CT03 · Q175",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In the Caucasian population of the US, 1 in 2500 babies is affected by a recessive condition &ndash; cystic fibrosis. In this population, the frequency of the dominant allele is</p>",
+      "options": [
+        "0.02",
+        "0.36",
+        "0.56",
+        "0.98"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>0.02</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_074",
+      "chapter_id": "bio_23",
+      "source_test": "50_06_06_2026_CT03 · Q176",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>This statement describes the Hardy-Weinberg law the best</p>",
+      "options": [
+        "it is impossible to predict expected allele frequencies mathematically",
+        "in large populations, dominant alleles become more prevalent",
+        "allele frequency changes over a period of time in a large population",
+        "mechanism of inheritance in a large population does not change allele frequency"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>it is impossible to predict expected allele frequencies mathematically</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_075",
+      "chapter_id": "bio_23",
+      "source_test": "PT03_21_12_2026 · Q135",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Jurassic period of the Mesozoic era is characterised by</p>",
+      "options": [
+        "radiation of reptiles and origin of mammal-like reptiles",
+        "dinosaurs become extinct and angiosperms appear",
+        "flowering plants and first dinosaurs appear",
+        "gymnosperms are dominant plants and first birds appear"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>radiation of reptiles and origin of mammal-like reptiles</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_076",
+      "chapter_id": "bio_23",
+      "source_test": "RT05_06_11_2026 · Q178",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Recombination of genes occur at</p>",
+      "options": [
+        "prophase in mitosis.",
+        "anphase I in meiosis.",
+        "prophase I in meiosis.",
+        "metaphase II in meiosis."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>prophase in mitosis.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_077",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q161",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>How many true breeding pea plant varieties did Mendel select as pairs, which were similar except in one character with contrasting traits?</p>",
+      "options": [
+        "7",
+        "14",
+        "8",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>7</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_078",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q162",
+      "type": "assertion_reason",
+      "section": "Biology",
+      "stem": "<p>Assertion : Punnett square is a tool that helps to show all possible allelic combinations of gametes in a cross of parents with known genotypes in order to predict the probability of their offspring possessing certain sets of alleles. Reason : Each box represents a 50% chance, allowing calculation of overall genotype and phenotype percentages.</p>",
+      "options": [
+        "If both assertion and reason are true and the reason is the correct explanation of the assertion",
+        "If both assertion and reason are true, but reason is not the correct explanation of the assertion",
+        "If assertion is true, but reason is false",
+        "If both assertion and reason are false"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>If both assertion and reason are true and the reason is the correct explanation of the assertion</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_079",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q163",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The number of characters and contrasting traits studied by Mendel for his experiments was</p>",
+      "options": [
+        "7 characters and 7 pairs of contrasting traits",
+        "7 pairs of characters and 7 contrasting traits",
+        "7 characters and 7 contrasting traits",
+        "14 characters and 7 contrasting traits"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>7 characters and 7 pairs of contrasting traits</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_080",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q164",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Identify the wrong statement with reference to the gene ‘I’ that controls ABO blood groups.</p>",
+      "options": [
+        "A person will have only two of the three alleles",
+        "When IA and IB are present together, they express same type of sugar",
+        "Allele ‘i’ does not produce any sugar",
+        "The gene ‘I’ has three alleles"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>A person will have only two of the three alleles</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_081",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q167",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Thalassemia and sickle-cell anaemia are caused due to a problem in globin molecule synthesis. Select the correct statement.</p>",
+      "options": [
+        "Both are due to a qualitative defect in global chain synthesis",
+        "Both are due to a quantitative defect in globin chain synthesis",
+        "Thalassemia is due to less synthesis of globin molecules",
+        "Sickle-cells anaemia is due to a quantitative problem of globin molecules"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both are due to a qualitative defect in global chain synthesis</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_082",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q168",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which one from those given below is the period of Mendel’s hybridisation experiments?</p>",
+      "options": [
+        "1856 - 1863",
+        "1840 &ndash; 1850",
+        "1857 - 1869",
+        "1870 - 1877"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1856 - 1863</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_083",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q169",
+      "type": "assertion_reason",
+      "section": "Biology",
+      "stem": "<p>Assertion : In codominance two alleles do not express dominant-recessive relationship instead fully expressed in heterozygous condition. Reason : Both the codominant alleles produce a distinct, active, and functional gene product (a protein or enzyme).</p>",
+      "options": [
+        "If both assertion and reason are true and the reason is the correct explanation of the assertion",
+        "If both assertion and reason are true, but reason is not the correct explanation of the assertion",
+        "If assertion is true, but reason is false",
+        "If both assertion and reason are false"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>If both assertion and reason are true and the reason is the correct explanation of the assertion</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_084",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q170",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In his classic experiments on pea plants, Mendel did not use</p>",
+      "options": [
+        "seed colour",
+        "pod length",
+        "seed shape",
+        "flower position"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>seed colour</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_085",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q171",
+      "type": "assertion_reason",
+      "section": "Biology",
+      "stem": "<p>Assertion :-The unmodified allele, which represents the orginal phenotype is the dominant allele and the modified allele is generally the recessive allele. Reason :- The modified allele could be responsible for production of a non functional enzyme or no enzyme at al.</p>",
+      "options": [
+        "If both assertion and reason are true and the reason is the correct explanation of the assertion",
+        "If both assertion and reason are true, but reason is not the correct explanation of the assertion",
+        "If assertion is true, but reason is false",
+        "If both assertion and reason are false"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>If both assertion and reason are true and the reason is the correct explanation of the assertion</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_086",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q173",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which Mendelian idea is depicted by a cross in which the F1 -generation resembles both the parents?</p>",
+      "options": [
+        "Incomplete dominance",
+        "Law of dominance",
+        "Inheritance of one gene",
+        "Codominance"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Incomplete dominance</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_087",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q174",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A common test to find the genotype of a hybrid is by</p>",
+      "options": [
+        "crossing of oneF2 progeny with male parent",
+        "crossing of oneF2 progeny with female parent",
+        "studying the sexual behaviour of F1 -progenies",
+        "crossing of oneF1 progeny with recessive parent"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>crossing of oneF2 progeny with male parent</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_088",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q175",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A human male produces sperms with the genotypes AB, Ab, aB and ab pertaining to two diallelic characters in equal proportions. What is the corresponding genotype of this person?</p>",
+      "options": [
+        "AaBb",
+        "AaBB",
+        "AABb",
+        "AABB"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>AaBb</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_089",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q177",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A plant of F1 -generation has genotype ‘AABbCC’. On selfing of this plant, the phenotypic ratio in F2 generation will be</p>",
+      "options": [
+        "3 : 1",
+        "1 : 1",
+        "9 : 3 : 3 : 1",
+        "27 : 9 : 9 : 9 : 3 : 3 : 3 : 1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>3 : 1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_090",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q178",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of these do not follow independent assortment?</p>",
+      "options": [
+        "Genes on non-homologous chromosomes and absence of linkage",
+        "Genes on homologous chromosomes",
+        "Linked genes on same chromosome",
+        "Unlinked genes on same chromosome"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Genes on non-homologous chromosomes and absence of linkage</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_091",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q179",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>An allele is dominant if it is expressed in</p>",
+      "options": [
+        "both homozygous and heterozygous states",
+        "second generation",
+        "heterozygous combination",
+        "homozygous combination"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>both homozygous and heterozygous states</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_23_092",
+      "chapter_id": "bio_23",
+      "source_test": "RT10_12_12_2026 · Q180",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Down’s syndrome is due to</p>",
+      "options": [
+        "crossing over",
+        "linkage",
+        "sex-linked inheritance",
+        "non-disjunction of chromosomes"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Principles of Inheritance and Variation):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>crossing over</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
       "diagram": null
     }
   ]

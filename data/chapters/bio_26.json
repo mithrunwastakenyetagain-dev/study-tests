@@ -3,8 +3,8 @@
   "num": 26,
   "subject": "Biology",
   "name": "Human Health and Disease",
-  "questionCount": 27,
-  "count": 27,
+  "questionCount": 186,
+  "count": 186,
   "questions": [
     {
       "id": "bio_26_001",
@@ -436,6 +436,2709 @@
       ],
       "answer": 3,
       "explanation": "<p>Statement II is false, all other statements are true. The use of vaccines and immunisation programmes have enabled us to completely eradicate a deadly disease like smallpox. A large number of other infectious diseases like polio, diphtheria, pneumonia and tetanus have been controlled to a large extent by the use of vaccines. Memory-based acquired immunity evolved in higher vertebrates based on the ability to differentiate foreign organisms (e.g., pathogens) from self-cells. Due to decrease in the number of helper T-lymphocytes, the AIDS patient starts suffering from infections that could have been otherwise overcome such as those due to bacteria especially Mycobacterium, viruses, fungi and even parasites like Toxoplasma. The patient becomes so immuno-deficient that he/she is unable to protect himself/herself against these infections.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_028",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q135",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A special feature of adaptive immunity is</p>",
+      "options": [
+        "speed of response to a foreign protein",
+        "its ability to recognize specific pathogen",
+        "short memory",
+        "none of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>speed of response to a foreign protein</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_029",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q138",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which cell in tissues is responsible for phagocytosis of pathogens?</p>",
+      "options": [
+        "macrophage",
+        "monocyte",
+        "neutrophil",
+        "none of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>macrophage</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_030",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q141",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which antibody mainly protects the newborn baby from infectious diseases?</p>",
+      "options": [
+        "IgM",
+        "IgG",
+        "IgD",
+        "IgE"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>IgM</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_031",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q142",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following cells contains an IgE receptor with a high affinity?</p>",
+      "options": [
+        "Neutrophils",
+        "Dendritic cells",
+        "Eosinophils",
+        "Basophils"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Neutrophils</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_032",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q143",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Spleen mainly contains</p>",
+      "options": [
+        "eosinophils and basophils",
+        "lymphocytes and phagocytes",
+        "lymphocytes and basophils",
+        "none of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>eosinophils and basophils</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_033",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q144",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In immunoglobulin, disulphides do not join</p>",
+      "options": [
+        "Two heavy chains",
+        "Light chain with heavy chain",
+        "Two light chains",
+        "All the above"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Two heavy chains</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_034",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q145",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>ELISA test is a ______test that looks for certain ____________ in human bloodstream.</p>",
+      "options": [
+        "blood, antigens",
+        "lymph, antigens",
+        "lymph, antibodies",
+        "blood, antibodies"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>blood, antigens</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_035",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q146",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>AIDS is caused by HIV that principally infect</p>",
+      "options": [
+        "all lymphocytes",
+        "activator B cells",
+        "cytotoxic T cells",
+        "helper T cells"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>all lymphocytes</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_036",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q147",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Cancer cells are</p>",
+      "options": [
+        "neoplastic cells",
+        "CD4 cells",
+        "plasma cells",
+        "memory cells"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>neoplastic cells</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_037",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q148",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Screening test for AIDS is</p>",
+      "options": [
+        "western blot",
+        "ELISA",
+        "PCR",
+        "southern blot"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>western blot</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_038",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q150",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Time lag between infection and appearance of AIDS symptoms can be few months to ____ years</p>",
+      "options": [
+        "2-3",
+        "5-10",
+        "> 15",
+        "1-2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2-3</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_039",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q151",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Death in AIDS is due to</p>",
+      "options": [
+        "aggravated immune response",
+        "opportunistic infections",
+        "inflammation of genitalia",
+        "diarrhoea and fever"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>aggravated immune response</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_040",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q152",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In which technique 3D image of the internals of an object are generated?</p>",
+      "options": [
+        "Election microscopy",
+        "Radiography",
+        "Computed tomography (CT) scan",
+        "magnetic resonance imaging (MRI)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Election microscopy</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_041",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q153",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>MRI uses strong magnetic field and ____ radiations to detect pathological and physiological changes</p>",
+      "options": [
+        "ionising",
+        "non-ionising",
+        "LASER",
+        "X-ray"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>ionising</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_042",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q154",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>For the treatment of cancer, biological response modifiers such and ___ are given</p>",
+      "options": [
+        "𝛽- interferons",
+        "𝛾- interferons",
+        "𝛼- interferons",
+        "𝛿- interferons"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝛽- interferons</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_043",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q155",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Choose the incorrect statement with respect to cancer</p>",
+      "options": [
+        "Cancer cells show high invasiveness in metastatic tumors",
+        "Cancer is a non- communicable disease",
+        "Proto-oncogenes are active cancer causing genes of the cells regulating rapid mitosis",
+        "Excessive use of radiography for diagnosis of various diseases may cause damage DNA (cancer)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Cancer cells show high invasiveness in metastatic tumors</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_044",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q167",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which drugs are often administered before and after organ transplant procedure?</p>",
+      "options": [
+        "Immunomodulators",
+        "Immunosuppressants",
+        "Vaccination",
+        "Anabolic steroids"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Immunomodulators</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_045",
+      "chapter_id": "bio_26",
+      "source_test": "61_22_08_26 · Q170",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Rennin used in cheese industry is an</p>",
+      "options": [
+        "antibiotic",
+        "enzyme",
+        "alkaloid",
+        "inhibitor"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>antibiotic</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_046",
+      "chapter_id": "bio_26",
+      "source_test": "62_29_08_2026_CT05 · Q106",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following component(s) does biotechnology include? (1) the creation of a gene (2) in vitro fertilization (3) fixing a gene that is incorrect; (4) creating a DNA vaccine;</p>",
+      "options": [
+        "(1) and (2);",
+        "(2) and (3);",
+        "(3) and (4);",
+        "(1), (2), (3), and (4)."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>(1) and (2);</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_047",
+      "chapter_id": "bio_26",
+      "source_test": "30_13_12_2025 · Q122",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Serum differs from blood in</p>",
+      "options": [
+        "lacking globulins",
+        "lacking albumins",
+        "lacking clotting factors",
+        "lacking antibodies"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>lacking globulins</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_048",
+      "chapter_id": "bio_26",
+      "source_test": "30_13_12_2025 · Q133",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Component of blood responsible for producing antibodies is</p>",
+      "options": [
+        "thrombocytes",
+        "monocytes",
+        "erythrocytes",
+        "lymphocytes"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>thrombocytes</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_049",
+      "chapter_id": "bio_26",
+      "source_test": "30_13_12_2025 · Q135",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Lymph ultimately release the absorbed substances into</p>",
+      "options": [
+        "lymphatic capillaries",
+        "blood stream (veins)",
+        "lymph node",
+        "lymphatic duct"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>lymphatic capillaries</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_050",
+      "chapter_id": "bio_26",
+      "source_test": "44_04_04_2026 · Q126",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Select the incorrect statement regarding R-strain of streptococcus pheumoniae which was used to prove the transforming principle</p>",
+      "options": [
+        "R-strain bacteria have a mucous coat around it.",
+        "It produced rough colonies.",
+        "R-strain is a non-virulent strain",
+        "Griffith used R strain in his transforming experiment"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>R-strain bacteria have a mucous coat around it.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_051",
+      "chapter_id": "bio_26",
+      "source_test": "44_04_04_2026 · Q135",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>When streptococcus pneumonia bacteria are grown on a culture plate, some produce smooth shiny colonies (s) because</p>",
+      "options": [
+        "these strains have a coat made up of lipid and oils",
+        "these strains have a mucous coat made up of polysaccharides",
+        "these strains do not have any external coat",
+        "these are non-virulent strains of bacteria."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>these strains have a coat made up of lipid and oils</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_052",
+      "chapter_id": "bio_26",
+      "source_test": "44_04_04_2026 · Q146",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The transforming principle in Griffith’s experiment was detected,</p>",
+      "options": [
+        "when live S-strain of S. pneumoniae were injected in R-strain",
+        "when live R-strain of S. pneumoniae were injected in S-strain",
+        "when heat killed R-strain of S. pneumonia were injected in S-strain",
+        "when heat killed S-strain of S. pneumonia were injected in R-strain"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>when live S-strain of S. pneumoniae were injected in R-strain</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_053",
+      "chapter_id": "bio_26",
+      "source_test": "44_04_04_2026 · Q159",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The unequivocal proof that DNA is the genetic material came from the experiment of</p>",
+      "options": [
+        "Avery, MacLeod and McCarty, they worked with 𝐸.𝑐𝑜𝑙𝑖",
+        "Frederick Griffith, he worked with streptococcus pneumonia",
+        "Avery, MacLeod and McCarty, they worked with Bacteriophage",
+        "Hershey and Chase, they worked with bacterio-phage and bacteria"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Avery, MacLeod and McCarty, they worked with 𝐸.𝑐𝑜𝑙𝑖</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_054",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q91",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is the most infectious disease?</p>",
+      "options": [
+        "Hepatitis B",
+        "AIDS",
+        "Common cold",
+        "Malaria"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Hepatitis B</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_055",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q93",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following diseases is contracted through wounds?</p>",
+      "options": [
+        "Tetanus",
+        "Cholera",
+        "Plague",
+        "Tuberculosis"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Tetanus</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_056",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q94",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Polio is a viral disease caused due to loss of</p>",
+      "options": [
+        "sensory neurons",
+        "motor neurons",
+        "interneurons",
+        "relay neurons"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>sensory neurons</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_057",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q95",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A person has developed interferon in his body. He seems to carry infection of</p>",
+      "options": [
+        "tetanus",
+        "malaria",
+        "measles",
+        "typhoid"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>tetanus</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_058",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q96",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is not correctly matched?</p>",
+      "options": [
+        "Dengue fever- Arbovirus",
+        "Common cold &ndash; Rhinovirus",
+        "Sleeping sickness &ndash; Trypanosoma gambiense",
+        "Syphilis &ndash; Enterobius"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Dengue fever- Arbovirus</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_059",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q97",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following pair of diseases can spread through blood transfusion?</p>",
+      "options": [
+        "Hepatitis and AIDS",
+        "Hay fever and AIDS",
+        "Cholera and hepatitis",
+        "Diatetes and malaria"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Hepatitis and AIDS</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_060",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q98",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is a non-contagious disease?</p>",
+      "options": [
+        "Chikungunia",
+        "Scurvy",
+        "Dengue",
+        "Rabies"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Chikungunia</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_061",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q100",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Salmonella typhi generally enters which part of the alimentary canal?</p>",
+      "options": [
+        "Stomach",
+        "Large intestine",
+        "Small intestine",
+        "Mouth"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Stomach</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_062",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q101",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Sustained high fever (39&deg;𝐶− 40&deg;𝐶) and intestinal perforation in severe cases is a symptom of which disease?</p>",
+      "options": [
+        "Malaria",
+        "Typhoid",
+        "Cholera",
+        "Common cold"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Malaria</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_063",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q102",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which test is performed to confirm typhoid fever?</p>",
+      "options": [
+        "ELISA test",
+        "Widal test",
+        "Biopsy",
+        "Schick test"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>ELISA test</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_064",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q103",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which part of the lungs is infected in pneumonia?</p>",
+      "options": [
+        "Alveoli",
+        "Trachea",
+        "Bronchus",
+        "Terminal bronchioles"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Alveoli</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_065",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q104",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Plasmodium enters the human body a ____.</p>",
+      "options": [
+        "merozoite",
+        "trophozoite",
+        "hypnozoite",
+        "sporozoite"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>merozoite</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_066",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q105",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In malaria, fever and chills occur every 3 to 4 days due to rupture of RBCs and release of which toxic substance?</p>",
+      "options": [
+        "Haemophilia",
+        "Hematocrit",
+        "Haemozoin",
+        "Haemoglobin"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Haemophilia</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_067",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q106",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Malarial parasites require two hosts. They are</p>",
+      "options": [
+        "humans and female anopheles mosquito",
+        "humans and Aedes egypti",
+        "cattle and female anopheles mosquito",
+        "cattle and Aedes egypti"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>humans and female anopheles mosquito</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_068",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q107",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Plasmodium parasite reproduces in liver by ____ and in female anopheles by _____.</p>",
+      "options": [
+        "sexual reproduction; asexual reproduction",
+        "asexual reproduction; sexual reproduction",
+        "Spore formation; sexual reproduction",
+        "sexual reproduction; spore formation"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>sexual reproduction; asexual reproduction</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_069",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q108",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Carrier for Amoebiasis is</p>",
+      "options": [
+        "Entamoebia histolytica",
+        "mosquito",
+        "house flies",
+        "plasmodium vivax"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Entamoebia histolytica</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_070",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q109",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Symptoms like internal bleeding, muscular pain, fever, anaemia, and blockage of intestinal passage occur in which of the following disease?</p>",
+      "options": [
+        "Typhoid",
+        "Ascariasis",
+        "Malaria",
+        "Pneumonia"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Typhoid</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_071",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q111",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Wuchereria bancrofti mostly infects which part of the human body?</p>",
+      "options": [
+        "Blood vessels of upper limbs",
+        "Lymph vessels of lower limb",
+        "Blood vessels of lower limb",
+        "Lymph vessels of upper limb"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Blood vessels of upper limbs</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_072",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q113",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>What are the main symptoms of ringworm?</p>",
+      "options": [
+        "Appearance of worms on skin",
+        "Appearance of dry scaly lesions",
+        "Inflammation of limbs",
+        "Fever and chills"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Appearance of worms on skin</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_073",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q114",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In ringworm, which parts of the body are usually affected?</p>",
+      "options": [
+        "Skin, hair and scalp",
+        "Skin, nails and hands",
+        "Skin, hair and lips",
+        "Skin, nails and scalp"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Skin, hair and scalp</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_074",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q115",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Combs of individuals infected with ____ can transmit the disease.</p>",
+      "options": [
+        "sebborhitis",
+        "dermatitis",
+        "ringworm",
+        "dandruff"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>sebborhitis</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_075",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q116",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Dengue is spread by which of the following vector?</p>",
+      "options": [
+        "Anopheles mosquito",
+        "Aedes mosquito",
+        "Apollo mosquito",
+        "Plasmodium"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Anopheles mosquito</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_076",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q117",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A deadly disease, small pox has been eradicated through</p>",
+      "options": [
+        "antiserum",
+        "vaccination",
+        "cauterization",
+        "antidote"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>antiserum</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_077",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q118",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Liver damage is termed as</p>",
+      "options": [
+        "leeching",
+        "cirrhosis",
+        "aplasia",
+        "haemorrhage"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>leeching</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_078",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q119",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Infection of Ascaris usually occurs by</p>",
+      "options": [
+        "eating imperfectly cooked pork",
+        "eating unhealthy fast food",
+        "mosquito bite",
+        "drinking water containing eggs of the parasite"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>eating imperfectly cooked pork</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_079",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q120",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which one is not spread by droplet infection?</p>",
+      "options": [
+        "Tuberculosis",
+        "Diphtheria",
+        "Pneumonia",
+        "Gonorrhoea"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Tuberculosis</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_080",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q122",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following fish is introduced in pond to control or eliminate the vector responsible for the transmission of malaria and filariasis ?</p>",
+      "options": [
+        "Exocoetus",
+        "Pristis",
+        "Scoliodon",
+        "Gambusia"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Exocoetus</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_081",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q123",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In the life cycle of plasmodium, sexual stages (gametocytes) begin to develop in</p>",
+      "options": [
+        "stomach of mosquito",
+        "intestine of man",
+        "liver of man",
+        "red blood cells of man"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>stomach of mosquito</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_082",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q124",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Out of the following diseases which are caused due to bacterial infection?</p>",
+      "options": [
+        "Typhoid",
+        "Elephantiasis",
+        "Cholera",
+        "Tuberculosis (1) (a) and (b) (2) (b) and (c) (3) (a), (c) and(d) (4) All of these"
+      ],
+      "answer": 3,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Tuberculosis (1) (a) and (b) (2) (b) and (c) (3) (a), (c) and(d) (4) All of these</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_083",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q125",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Wuchereia bancrofti, the filarial worm that causes elephantiasis belongs to phylum</p>",
+      "options": [
+        "Platyhelminthes",
+        "Aschelminthes",
+        "Coelenterate",
+        "Arthropoda"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Platyhelminthes</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_084",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q126",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Recently chikungunya and dengue cases were reported from various parts of the country. Choose the correct vector responsible for these diseases.</p>",
+      "options": [
+        "Anopheles mosquito",
+        "Xenopsylla (Rat flea)",
+        "Culex mosquito",
+        "Aedes mosquito"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Anopheles mosquito</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_085",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q127",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Vaccine is prepared by inactivating microbe which</p>",
+      "options": [
+        "cannot replicate but remain intact",
+        "cannot replicate and change in shape",
+        "cannot replicate but size increases",
+        "can replicate and spread the disease"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>cannot replicate but remain intact</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_086",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q128",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is the false statement about antibiotics?</p>",
+      "options": [
+        "Some persons have allergy from antibiotics",
+        "Antibiotics are capable of curing any disease",
+        "Mycoplasma is not killed by common antibiotics",
+        "Antibiotics are produced from bacteria and fungi"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Some persons have allergy from antibiotics</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_087",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q129",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Infection of pneumonia occurs due to</p>",
+      "options": [
+        "droplets released from an infected person",
+        "released droplets inhaled by healthy person",
+        "sharing contaminated objects such as glasses and utensils with an infected person",
+        "All of these"
+      ],
+      "answer": 3,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>All of these</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_088",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q130",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Where will you look for the sporozoites of the malarial parasite?</p>",
+      "options": [
+        "RBCs of humans suffering from malaria",
+        "Spleen of infected person",
+        "Salivary glands of freshly moulted female Anopheles mosquito",
+        "Saliva of infected female Anopheles mosquito"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>RBCs of humans suffering from malaria</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_089",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q131",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Commmon symptoms of Amoebiasis are</p>",
+      "options": [
+        "constipation, stool with blood clots",
+        "abdominal pain and cramp",
+        "weakness",
+        "All of these"
+      ],
+      "answer": 3,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>All of these</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_090",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q132",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Pneumonia is an infection of the _____. The most common cause of bacterial pneumonia is a type of bacteria known as _____ and _______ Most suitable combination to fill the blanks if</p>",
+      "options": [
+        "liver; Salmonella typhi; Streptococcus pneumoniae",
+        "lungs; Streptococcus pneumonia; Haemophilus influenzae",
+        "blood; Stretococcus pneumonia; Haemophilus infuenzae",
+        "heart; Salmonella typhi; Haemophilus influenza"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>liver; Salmonella typhi; Streptococcus pneumoniae</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_091",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q134",
+      "type": "match_table",
+      "section": "Biology",
+      "stem": "<p>Match Column-I with Column-II and choose the correct option. Column-I Column-II</p>",
+      "options": [
+        "Typhoid (i) Widal test",
+        "Malignant malaria (ii) Plasmodium falciparum",
+        "Common cold (iii) Rhinovirus",
+        "Trichophyton (iv) Ringworm (1) (a) &ndash; (i); (b) &ndash; (ii); (c) &ndash; (iii); (d) &ndash; (iv) (2) (a) &ndash; (ii); (b) &ndash; (iii); (c) &ndash; (iv); (d) &ndash; (i) (3) (a) &ndash; (iii); (b) &ndash; (iv); (c) &ndash; (i); (d) &ndash; (ii) (4) (a)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Typhoid (i) Widal test</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_092",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q135",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>What is the one thing that is common between common cold and pneumonia?</p>",
+      "options": [
+        "Both are caused by same pathogen",
+        "Both are caused by same vector",
+        "Both are caused by droplet infection",
+        "Both are incurable"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both are caused by same pathogen</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_093",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q136",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Vaccination of malaria is not possible because</p>",
+      "options": [
+        "they produce antibodies and antitoxins",
+        "life cycle is complicated and difficult to understand immune response",
+        "antibodies resistant to vaccines are produced",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>they produce antibodies and antitoxins</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_094",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q137",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which one of the following options gives the correct matching of a disease with its causative organisms and mode of infection? Disease Causative organisms Mode of infection</p>",
+      "options": [
+        "Elephantiasis Wuchereia bancrofti With infected water and food",
+        "Malaria Plasmodium vivax Bite of male anopheles mosquito",
+        "Typhoid Salmonella typhi With inspired air",
+        "Pneumonia Streptococcus pneumoniae Droplet infection"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Elephantiasis Wuchereia bancrofti With infected water and food</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_095",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q138",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Common cold is not cured by antibiotics as it is</p>",
+      "options": [
+        "caused by a Gram negative bacterium",
+        "not an infectious disease",
+        "caused by a virus",
+        "caused by a Gram positive bacterium"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>caused by a Gram negative bacterium</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_096",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q141",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A person suffering from a disease caused by plasmodium experiences recurring chill and fever at the time when</p>",
+      "options": [
+        "the sporozoites released from RBCs are being rapidly killed and broken down inside spleen",
+        "the infected RBCs get ruptured and give out certain toxins",
+        "the parasite after its rapid multiplication inside RBCs ruptures them, releasing the stage to enter fresh RBCs",
+        "the microgametocytes and megagametocytes are being destroyed by the WBCs"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>the sporozoites released from RBCs are being rapidly killed and broken down inside spleen</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_097",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q142",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Common cold differs from pneumonia in, the</p>",
+      "options": [
+        "pneumonia is a communicable disease, whereas the common cold is a nutritional deficiency disease",
+        "pneumonia can be prevented by a live attenuated bacterial vaccine, whereas the common cold has no effective vaccine",
+        "pneumonia is caused by a virus, while the common cold is caused by the bacterium Haemophilus influenza",
+        "pneumonia pathogen infects alveoli, whereas the common cold affects nose and respiratory passage but not the lungs"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>pneumonia is a communicable disease, whereas the common cold is a nutritional deficiency disease</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_098",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q143",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Malaria parasite can be obtained in RBCs of patient</p>",
+      "options": [
+        "when temperature reaches normal",
+        "an hour before rise in temperature",
+        "when temperature rises with rigor",
+        "a few hours after temperature reaches normal"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>when temperature reaches normal</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_099",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q144",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Mark the incorrect statement with respect to infection of Entamoeba histolytica</p>",
+      "options": [
+        "It is a protozoan parasite of human",
+        "It is characterized by constipation and abdominal pain",
+        "It is a parasite in small intestine of man",
+        "Houseflies act as mechanical carriers and serve to transmit the parasite from faeces of infected person to food and food products"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>It is a protozoan parasite of human</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_100",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q146",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Given below is a list of some diseases in a box. Influenza, Measles, Pertussis, Tuberculosis, Typhoid, Cancer, Haemophilia, Diphtheria, Thalassemia, Pneumonia How many of the given disease are communicable diseases?</p>",
+      "options": [
+        "Six",
+        "Seven",
+        "Eight",
+        "Five"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Six</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_101",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q147",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A cell coded protein that is formed in response to infection, with most animal viruses, is called</p>",
+      "options": [
+        "histone",
+        "antibody",
+        "interferon",
+        "antigen"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>histone</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_102",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q151",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>If a quick immune response is needed as in tetanus infection, preformed antibodies or antitoxin is injected into the patient body. This type of immunisation is called</p>",
+      "options": [
+        "active immunisation",
+        "passive immunisation",
+        "innate immunity",
+        "humoral immunity"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>active immunisation</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_103",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q152",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The inability to distinguish between self-cells and non-self cells may lead to</p>",
+      "options": [
+        "hypersensitivity",
+        "immunodeficiency",
+        "autoimmune disease",
+        "allergy"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>hypersensitivity</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_104",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q153",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Humoral immunity system is mediated by</p>",
+      "options": [
+        "plasma cells",
+        "T cells",
+        "NK cell",
+        "B cells"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>plasma cells</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_105",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q154",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Graft transplantation to save certain patients fails due to the rejection of such organs by the patient. Which type of immune response is responsible for such type of rejection?</p>",
+      "options": [
+        "Cell-mediated immune response",
+        "Humoral immune response",
+        "Both (1) and (2)",
+        "Innate immune response"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Cell-mediated immune response</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_106",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q156",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>DPT vaccine is used for the immunization of</p>",
+      "options": [
+        "bulbonic plague",
+        "cholera",
+        "typhoid fever",
+        "whooping cough"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>bulbonic plague</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_107",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q157",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Surgical removal of thymus gland of a new-born shall result in the failure to produce</p>",
+      "options": [
+        "basophils",
+        "monocytes",
+        "B lymphocytes",
+        "T lymphocytes"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>basophils</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_108",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q158",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Hole forming proteins called perforins are produced by</p>",
+      "options": [
+        "cytotoxic T cells",
+        "helper T cells",
+        "regulatory cells",
+        "All of these"
+      ],
+      "answer": 3,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>All of these</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_109",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q159",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which is the precursor of macrophage?</p>",
+      "options": [
+        "monocytes",
+        "T lymphocytes",
+        "mast cells",
+        "natural killer cells"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>monocytes</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_110",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q160",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A suspension of attenuated pathogen that stimulates antibody formation is</p>",
+      "options": [
+        "antitoxin",
+        "antibiotic",
+        "vaccine",
+        "sera"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>antitoxin</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_111",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q161",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Localised inflammatory response at the sight of infection producing redness, swelling, pain and heat is due to</p>",
+      "options": [
+        "histamine and cerumen",
+        "prostaglandins and histamine",
+        "cerumen and prostaglandins",
+        "cerumen and mucus"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>histamine and cerumen</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_112",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q164",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which is an autoimmune disorder?</p>",
+      "options": [
+        "Schizophrenia",
+        "Type-I Diabetes",
+        "Parkinson’s disease",
+        "Asthma"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Schizophrenia</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_113",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q165",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The main reason why antibiotics could not solve all the problems of bacteria mediated disease is</p>",
+      "options": [
+        "decreased efficiency of the immune system",
+        "insensitivity of the individual following prolonged exposure to antibiotics",
+        "development of mutant strains resistant to antibodies",
+        "inactivation of antibiotics by bacterial enzymes"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>decreased efficiency of the immune system</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_114",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q167",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Each antibody has</p>",
+      "options": [
+        "polypeptide chains,",
+        "small chains called",
+        "chains and",
+        "longer chains called (e) chains. The antibody, therefore, is represented as (f) (1) (a) &ndash; four; (b) &ndash; two; (c) &ndash; light; (d) &ndash; two; (e) &ndash; heavy; (f) &ndash; 𝐻2𝐿2 (2) (a) &ndash; six; (b) &ndash; three; (c) &ndash; light; (d) &ndash"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>polypeptide chains,</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_115",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q169",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Mark the incorrect statement</p>",
+      "options": [
+        "Each antibody has two antigen binding sites",
+        "Typhoid infection promotes formation of interferons",
+        "Antibody is represented as 𝐻2𝐿2",
+        "Skin is part of physical barrier"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Each antibody has two antigen binding sites</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_116",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q170",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Mark the correct statement</p>",
+      "options": [
+        "Hepatitis B vaccine is produced from yeast",
+        "Colostrum is rich in IgG",
+        "IgA crosses placenta and provides passive immunity to developing foetus",
+        "All of these"
+      ],
+      "answer": 3,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>All of these</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_117",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q171",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Allergens are</p>",
+      "options": [
+        "certain microbes which are pathogenic",
+        "antibodies produced by certain substances in the body",
+        "antigens which produce hypersensitive reactions in the body",
+        "macrophages that kills pathogens"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>certain microbes which are pathogenic</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_118",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q172",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Recognition and digestion by the phagocytes due to the coated surface of antigens by the antibodies is known as</p>",
+      "options": [
+        "opsonisation",
+        "immunization",
+        "T cells immunization reaction",
+        "B cells immunization reaction"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>opsonisation</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_119",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q173",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Antigen binding site in an antibody is found between</p>",
+      "options": [
+        "two light chains",
+        "two heavy chains",
+        "one heavy and one light chain",
+        "either between two light chains or between one heavy and one light chain depending upon the nature of antigen"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>two light chains</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_120",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q174",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which is the precursor of plasma cell?</p>",
+      "options": [
+        "B cells",
+        "T cells",
+        "antibodies",
+        "memory cells"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>B cells</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_121",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q175",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>A person bit by a snake was administered antivenom. These antivenom are</p>",
+      "options": [
+        "antibiotic",
+        "vaccine formed by RDT",
+        "antibodies synthesized by same person bitten by snake",
+        "preformed antibodies"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>antibiotic</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_122",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q176",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Read the following statements</p>",
+      "options": [
+        "Antigen is usually a foreign body which causes the formation of antibody.",
+        "Antibody is a protein molecule",
+        "Antigen can be either protein or polysaccharide molecule",
+        "Antibody joins an antigen to destroy the latter (1) Only (a) and (b) statements are correct (2) Only (a) and (c) statements are correct (3)All statements are incorrect (4) All statements are correct"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Antigen is usually a foreign body which causes the formation of antibody.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_123",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q177",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Colostrum secreted from the mammary gland contains which type of antibodies?</p>",
+      "options": [
+        "IgM",
+        "IgD",
+        "IgE",
+        "IgA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>IgM</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_124",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q178",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following antibodies is predominantly present in tears, saliva and mucous</p>",
+      "options": [
+        "IgM",
+        "IgG",
+        "IgE",
+        "IgA"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>IgM</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_125",
+      "chapter_id": "bio_26",
+      "source_test": "49_13_05_2026 · Q180",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The chemical nature of antibody is</p>",
+      "options": [
+        "protein only",
+        "protein or polysaccharide",
+        "glycoprotein",
+        "none of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>protein only</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_126",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q95",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which type of immunity lasts only for a few weeks or months</p>",
+      "options": [
+        "innate immunity",
+        "active immunity",
+        "passive immunity",
+        "non-specific immunity"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>innate immunity</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_127",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q96",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Time lag between infection and appearance of AIDS sysmptoms can be few months to ____ years</p>",
+      "options": [
+        "2-3",
+        "5-10",
+        "> 15",
+        "1-2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2-3</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_128",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q99",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>MRI uses strong magnetic field and ____ radiations to detct pathological and physiological changes</p>",
+      "options": [
+        "ionising",
+        "non-ionising",
+        "LASER",
+        "X-ray"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>ionising</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_129",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q101",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which organs act as blood filters</p>",
+      "options": [
+        "heart, kidney",
+        "kidney, lungs",
+        "lymph node, spleen",
+        "kidney, spleen"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>heart, kidney</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_130",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q102",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which one of the following techniques is safest for the detection of cancers?</p>",
+      "options": [
+        "Magnetic resonance imaging (MRI)",
+        "Radiography (X-ray)",
+        "Computed tomography (CT) scan",
+        "Histopathological studies"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Magnetic resonance imaging (MRI)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_131",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q103",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Lymph containing immune cells enters __________ where it is filtered.</p>",
+      "options": [
+        "lymph vessels",
+        "lymph nodes",
+        "lymphoid organs",
+        "blood vessels"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>lymph vessels</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_132",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q104",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The genes which upon activation produce malignant neoplasms in human body are called</p>",
+      "options": [
+        "pleiotropic genes",
+        "multiple genes",
+        "proto-oncogenes",
+        "viral oncogenes"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>pleiotropic genes</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_133",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q105",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Choose the wrong statement regarding AIDS</p>",
+      "options": [
+        "AIDS is an immunodeficiency disease",
+        "AIDS is caused by a type of retrovirus",
+        "HIV selectively infects and kills B lymphocytes",
+        "Retroviruses have RNA genomes that replicate via DNA intermediate"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>AIDS is an immunodeficiency disease</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_134",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q108",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Cancer cells actively divide and grow due to</p>",
+      "options": [
+        "competition for vital nutrients with normal cells",
+        "competition for space with normal cells",
+        "competition for only support",
+        "excess food materials stored in body"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>competition for vital nutrients with normal cells</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_135",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q109",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Metastasis is</p>",
+      "options": [
+        "normal equilibrium condition of body",
+        "morphological changes from larva to adult",
+        "generation of new tumour in different sites of body",
+        "abnormal growth of the body muscles"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>normal equilibrium condition of body</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_136",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q110",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>At which stage of HIV infection does one usually show symptoms of AIDS?</p>",
+      "options": [
+        "within 15 days of sexual contact with an infected person",
+        "when the infecting retrovirus enters host cells",
+        "when viral DNA is produced by reverse transcriptase",
+        "when HIV replicates rapidly in helper T lymphocytes and damages large number of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>within 15 days of sexual contact with an infected person</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_137",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q113",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which one of the following statements is correct with respect to AIDS?</p>",
+      "options": [
+        "Drug addicts are least susceptible to HIV infection",
+        "AIDS patients can be fully cured with proper care and nutrition",
+        "HIV can be transmitted through eating food together with an infected person",
+        "Causative HIV retrovirus attacks helper T lymphocytes thus reducing their numbers"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Drug addicts are least susceptible to HIV infection</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_138",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q114",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which virus use both RNA and DNA versions of their genomes (at different times) during their replication cycles.</p>",
+      "options": [
+        "Phage virus",
+        "Retrovirus",
+        "Pox virus",
+        "Hepatitis-B virus"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Phage virus</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_139",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q115",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following cannot be considered as a symptom of metastatic tumor?</p>",
+      "options": [
+        "Loss of contact inhibition",
+        "Rapid rate of growth",
+        "Localised growth",
+        "Migration of cells through lymph vessels and formation of secondary tumors"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Loss of contact inhibition</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_140",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q117",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following is correct with respect to properties of cells during cancerous transformation?</p>",
+      "options": [
+        "Loss of contact inhibition",
+        "Starvation of normal cells due to competition for nutrients",
+        "Mutations in tumor suppressor genes",
+        "Metastasis through lymph vessels in case of benign tumors (1) (a),(b),(c) and (d) (2) (a) and (d) only (3) (a),(b) and (c) only (4) (b),(c) and (d) only"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Loss of contact inhibition</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_141",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q118",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The drug useful to increase cardiovascular effects in human beings is</p>",
+      "options": [
+        "cannabinoid",
+        "barbiturate",
+        "benzodiazepine",
+        "insulin"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>cannabinoid</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_142",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q119",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Many children suffer from allergy</p>",
+      "options": [
+        "because of the protected environment provided early in life.",
+        "because of following reckless lifestyle",
+        "because of avoiding physical activities",
+        "because their immune system unable to differentiate between self cells and foreign bodies"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>because of the protected environment provided early in life.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_143",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q120",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Epidermophyton is responsible for</p>",
+      "options": [
+        "filariasis",
+        "ringworm",
+        "ascariasis",
+        "amoebiasis"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>filariasis</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_144",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q123",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which one of the following depresses brain activity and produces feeling of calmness, relaxation and drowsiness?</p>",
+      "options": [
+        "Heroin",
+        "Hashish",
+        "Morphine",
+        "Amphetamines"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Heroin</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_145",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q124",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Anti-retroviral drugs are used in</p>",
+      "options": [
+        "dengue fever",
+        "AIDS",
+        "chicken pox",
+        "leukemia"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>dengue fever</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_146",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q125",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which diagnostic test is principally used to detect leukemia?</p>",
+      "options": [
+        "radiography",
+        "widal test",
+        "bone marrow test",
+        "allergy test"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>radiography</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_147",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q126",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Smack is chemically</p>",
+      "options": [
+        "dicetyl morphine",
+        "diacetyl morphine",
+        "dimethyl morphine",
+        "dihydro morphine"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>dicetyl morphine</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_148",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q127",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Cannabinoids are obtained from ______,_______ and _____ of cannabis sativa</p>",
+      "options": [
+        "leaves; flowers; fruits",
+        "leaves; flower tops; resin",
+        "leaves; flowers; latex",
+        "flower; seed; tannins"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>leaves; flowers; fruits</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_149",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q128",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Cocaine produces a sense of ____</p>",
+      "options": [
+        "euphoria",
+        "dysphoria",
+        "depression",
+        "androgenic effects"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>euphoria</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_150",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q129",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Excessive dosage of cocaine causes ____</p>",
+      "options": [
+        "CVS collapse",
+        "hallucinations",
+        "nerve damage",
+        "vomiting"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>CVS collapse</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_151",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q131",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>_______ is very effective pain killer and sedative used for patients who have undergone surgery</p>",
+      "options": [
+        "Paracetamol",
+        "Morphine",
+        "LSD",
+        "Barbiturate"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Paracetamol</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_152",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q132",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Barbiturates and benzodiazepines are used in clinical conditions like</p>",
+      "options": [
+        "cancer and its prevention",
+        "euphoria and sense of well-being",
+        "depression and insomnia",
+        "increasing body strength and vigour"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>cancer and its prevention</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_153",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q133",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>______ is a phychological attachment to certain effects like euphoria associated with drugs and alcohol</p>",
+      "options": [
+        "Hallucinations",
+        "Addiction",
+        "Delusion",
+        "Illusion"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Hallucinations</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_154",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q134",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>If regular doses of drugs/alcohol is abruptly discontinued it causes ____</p>",
+      "options": [
+        "hallucinations",
+        "withdrawal syndrome",
+        "diversion to criminal activities",
+        "severe depression"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>hallucinations</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_155",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q137",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Excessive consumption of alcohol mainly leads to</p>",
+      "options": [
+        "state of hallucination",
+        "loss of memory",
+        "suppression of brain function",
+        "cirrhosis of liver"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>state of hallucination</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_156",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q140",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Physical and mental dependency over any specific drug is known as</p>",
+      "options": [
+        "narcosis",
+        "psychosis",
+        "epilepsy",
+        "addiction"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>narcosis</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_157",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q146",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>What is the effect of nicotine?</p>",
+      "options": [
+        "It relieves stress and anxiety",
+        "It gives a sense of well-being and happiness",
+        "It raises blood pressure and heart rate",
+        "It causes excess of acidity"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>It relieves stress and anxiety</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_158",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q148",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Use of cocaine products results in</p>",
+      "options": [
+        "alteration in perception, thoughts and feelings",
+        "depressed brain activity and feelings of calmness",
+        "suppressed brain function and relief in pain",
+        "stimulation of nervous system, increased alertness and activity"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>alteration in perception, thoughts and feelings</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_159",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q149",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Nicotine, an _</p>",
+      "options": [
+        "___, stimulates __",
+        "___ gland to release adrenaline and nor-adrenaline into blood circulation, both of which __",
+        "___ blood pressure and increase heart rate. Smoking is associated with increased incidence of cancers of lung, urinary bladder and throat, bronchitis, emphysema, coronary heart disease, gastric ulcer, etc. Tobacco chewing is associated with increased risk of c",
+        "___ content in blood and reduces the concentration of haembound __(e)___ (1) (a) &ndash; alkaloid (b) &ndash; adrenal (c) &ndash; raise (d) &ndash; CO (e) &ndash; 𝑂2 (2) (a) &ndash; alkaloid (b) &ndash; thyroid (c) &ndash; raise (d) &ndash; 𝐶𝑂2 (e) &ndash; CO"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>___, stimulates __</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_160",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q151",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Addiction is</p>",
+      "options": [
+        "intake of drugs",
+        "intake of tobacco and alcohol",
+        "Both (a) and (b)",
+        "physiological or / and psychological dependence"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>intake of drugs</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_161",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q153",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Tick mark the incorrect match with respect to the name of drug, its source and its mode of action Drug Source Mode of Action</p>",
+      "options": [
+        "Smack Latex of poppy plant papaver s somniferum D Depressant slows down body functions",
+        "Cocaine Erythroxylum coca Sense of euphoria and increased energy",
+        "Coke Atropa bellodona Hallucintions",
+        "Hashish C annabis sativa affects cardiovascular system"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Smack Latex of poppy plant papaver s somniferum D Depressant slows down body functions</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_162",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q154",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Given below are four statements. Read the statements and mark the option that has both correct statements</p>",
+      "options": [
+        "Heroin, commonly called smack, is obtained by acetylation of morphine",
+        "Cocaine is obtained from the latex of papaver somniferum",
+        "Marijuana interferes with the transmission of dopamine",
+        "Morphine is an effective sedative and pain killer (1) (a) and (b) (2) (a) and (d) (3) (b) and (c) (4) (c) and (d)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Heroin, commonly called smack, is obtained by acetylation of morphine</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_163",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q156",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Chemicals, which can induce cancer are called</p>",
+      "options": [
+        "mutagenic agents and produce benign tumour",
+        "carcinogens and produce non &ndash; malignant tumour",
+        "mutagenic agents and do not produce malignant tumour",
+        "carcinogens and produce malignant tumour"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>mutagenic agents and produce benign tumour</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_164",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q157",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Fill up the blanks by choosing the correct option</p>",
+      "options": [
+        "In malaria, the rupture o f___ release a toxic substance called ____ which is responsible for the chill and recurring fever",
+        "____ results in blockage of the intestinal passage. A healthy person acquires this through contaminated water, vegetables, fruits, etc",
+        "T lymphocytes mediate ____ immunity and B lymphocytes mediate ____ immunity",
+        "Genes in normal cells which when activated under certain conditions can cause cancerous transformation, are called ____ (1) (a) &ndash; RBCs, haemozoin (b) &ndash; Ascariasis (c) &ndash; cell mediated, humoral (d) &ndash; proto oncogenes (2) (a) &ndash; platel"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>In malaria, the rupture o f___ release a toxic substance called ____ which is responsible for the chill and recurring fever</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_165",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q158",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Identify the false statements</p>",
+      "options": [
+        "Antigen binding site of an antibody is found between two light peptide chains",
+        "The pathogen of elephantiasis is transmitted to a healthy person through the bite of same mosquito species which also cause malarial disease",
+        "Lymphoid tissues are also located within the lining of the major tracts called mucosal associated lymphoid tissues (MALTs)",
+        "Increase intake of coffee or tea can cause indigestion, insomnia and disturb renal functions (e) Allergy is an autoimmune reaction which involves all the tissues of the body that results in drastic fall in blood pressure (1) (a), (c) and (e) (2) (b) and (d) (3"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Antigen binding site of an antibody is found between two light peptide chains</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_166",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q160",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Natural killer cells are a type of</p>",
+      "options": [
+        "Cytotoxic T cell",
+        "B cell",
+        "Helper T cell",
+        "Monocyte"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Cytotoxic T cell</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_167",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q161",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The basic immunoglobulin unit is composed of:</p>",
+      "options": [
+        "2 identical heavy and 2 identical light chains.",
+        "2 identical heavy and 2 different light chains.",
+        "2 different heavy and 2 identical light chains.",
+        "2 different heavy and 2 different light chains."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2 identical heavy and 2 identical light chains.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_168",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q163",
+      "type": "assertion_reason",
+      "section": "Biology",
+      "stem": "<p>Reason: Our immune system recognizes the self-antigens of our body and does not attack them. Assertion: Our blood cells have antigens on them, but our immune system does not attack our blood cells</p>",
+      "options": [
+        "Both Assertion and Reason are correct and Reason is the correct explanation for Assertion",
+        "Both Assertion and Reason are correct but Reason is not the correct explanation for",
+        "Assertion is correct but Reason is incorrect",
+        "Both Assertion and Reason are incorrect"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Both Assertion and Reason are correct and Reason is the correct explanation for Assertion</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_169",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q164",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following statements does not apply to IgG?:</p>",
+      "options": [
+        "Appears early in the immune response.",
+        "Neutralizes bacterial toxins.",
+        "present abundantly.",
+        "Crosses the human placenta."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Appears early in the immune response.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_170",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q165",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Charas is the dried resinous extract from the flowering tops and leaves of</p>",
+      "options": [
+        "Cannabis sativa",
+        "Papaver somniferum",
+        "Erythroxylum coca",
+        "Rowolfia serpentina"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Cannabis sativa</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_171",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q167",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>In what category is short-lived immunity that is passed from mother to foetus across the placenta or through mother’s milk to the infant?</p>",
+      "options": [
+        "innate non-specific immunity",
+        "active immunity",
+        "passive immunity",
+        "cellular immunity"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>innate non-specific immunity</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_172",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q169",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>What makes the secondary immune response is faster and stronger than primary immune response?</p>",
+      "options": [
+        "antigens",
+        "antibodies",
+        "WBCs",
+        "memory cells"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>antigens</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_173",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q171",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>What is responsible for production of more mucus during allergic reactions?</p>",
+      "options": [
+        "haemozoin",
+        "cytokine",
+        "IgE",
+        "histamine"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>haemozoin</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_174",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q172",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Transfusing a person with blood plasma proteins from an immunized person or animal can provide protection against certain antigen provides</p>",
+      "options": [
+        "active immunity",
+        "passive immunity",
+        "autoimmunity",
+        "anti-immunity"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>active immunity</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_175",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q174",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>It is suspected that a patient has Acquired Immuno Deficiency Syndrome. Could you recommend a diagnostic technique for its detection?</p>",
+      "options": [
+        "ELISA",
+        "MRI",
+        "Ultrasound",
+        "Widal test"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>ELISA</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_176",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q175",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Ringworm disease in humans is caused by the pathogen Microsporum, which belongs to the same kingdom of organisms as?</p>",
+      "options": [
+        "Taenia, a tapeworm",
+        "Wuchereria, a filarial worm",
+        "Rhizopus, a mould",
+        "Ascaris, a roundworm"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Taenia, a tapeworm</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_177",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q176",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Rheumatoid arthritis is caused by which of the following factors? Select the correct answer. I. Lymphocytes become more active II. Body attacks self cells III. More antibodies are produced in the body IV. The ability to differentiate pathogens or foreign molecules from the self cell is lost</p>",
+      "options": [
+        "I and II `",
+        "II and IV",
+        "III and IV",
+        "I and III"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>I and II `</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_178",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q177",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Body’s first line of defence is</p>",
+      "options": [
+        "saliva and monocyte",
+        "tears and gastric acid",
+        "skin and mucous membrane",
+        "neutrophil and macrophage"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>saliva and monocyte</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_179",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q178",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Benign tumour is the one which</p>",
+      "options": [
+        "differentiated and capsulated",
+        "shows metastasis",
+        "differentiated and non capsulated",
+        "undifferentiated and non capsulated"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>differentiated and capsulated</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_180",
+      "chapter_id": "bio_26",
+      "source_test": "51_13_06_2026 · Q179",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Elephantiasis is transmitted by female</p>",
+      "options": [
+        "Anopheles mosquito",
+        "Culex mosquito",
+        "Aedes mosquito",
+        "none of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Anopheles mosquito</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_181",
+      "chapter_id": "bio_26",
+      "source_test": "55_11_07_2026_CT04 · Q146",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following options correctly represent the life cycle of plasmodium?</p>",
+      "options": [
+        "Sporozoites (human) → RBCs → Liver cells gametocytes (RBCs) → Blood meal (female mosquito) → Multiply (mosquito) → Sporozoites (mosquito)",
+        "Sporozoites (mosquito) → Bite → RBCs (human) → Liver cells gametocytes (RBCs) → Sprozoites (human) → Blood meal (female mosquito)",
+        "Sporozoites (human) → liver cells → RBCs gemetocytes (RBCs) → Blood meal (female mosquito) → Multiply (mosquito) → Sporozoites (mosquito)",
+        "Blood meal (female mosquito) → Multiply (mosquito) → Sporozoites (mosquito) → Bite → Liver cells (human) → RBCs → Gametocytes (RBCs)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Sporozoites (human) → RBCs → Liver cells gametocytes (RBCs) → Blood meal (female mosquito) → Multiply (mosquito) → Sporozoites (mosquito)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_182",
+      "chapter_id": "bio_26",
+      "source_test": "55_11_07_2026_CT04 · Q162",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Each IgG contains a total of ___________ intra-chain disulfide bonds and ___________ inter-chain disulfide bonds.</p>",
+      "options": [
+        "8, 4",
+        "12, 4",
+        "10, 8",
+        "12, 6"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>8, 4</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_183",
+      "chapter_id": "bio_26",
+      "source_test": "PT03_21_12_2026 · Q152",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Lack of relaxation between successive stimuli in sustained muscle contraction is known as</p>",
+      "options": [
+        "fatigue",
+        "tetanus",
+        "tonus",
+        "spasm"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>fatigue</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_184",
+      "chapter_id": "bio_26",
+      "source_test": "PT03_21_12_2026 · Q162",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Blood pressure is controlled by</p>",
+      "options": [
+        "thyroid gland",
+        "thymus gland",
+        "adrenal gland",
+        "parathyroid gland"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>thyroid gland</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_185",
+      "chapter_id": "bio_26",
+      "source_test": "RT10_12_12_2026 · Q150",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>Which of the following sexually transmitted diseases do not specifically affect reproductive organs? ]</p>",
+      "options": [
+        "Genital warts and Hepatitis-B",
+        "Syphilis and Genital herpes",
+        "AIDS and Hepatitis-B",
+        "Chlamydiasis and AIDS"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Genital warts and Hepatitis-B</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "bio_26_186",
+      "chapter_id": "bio_26",
+      "source_test": "RT12_26_12_2026 · Q120",
+      "type": "mcq",
+      "section": "Biology",
+      "stem": "<p>The gynoecium consists of many free pistils in flowers of</p>",
+      "options": [
+        "Aloe",
+        "tomato",
+        "Papaver",
+        "Michelia"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Human Health and Disease):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Aloe</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
       "diagram": null
     }
   ]

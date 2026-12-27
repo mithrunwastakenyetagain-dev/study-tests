@@ -1132,6 +1132,16 @@
       padding-top: 1px;
     }
 
+  
+    .q-src-tag {
+      font: 500 10.5px/1 var(--font-mono);
+      color: var(--zn-text-2);
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px dashed var(--zn-line-strong);
+      background: var(--zn-raised);
+    }
+
   </style>
   <meta name="theme-color" content="#151515" />
   <link rel="manifest" href="./manifest.webmanifest" />
@@ -2406,11 +2416,17 @@
       const streakBadge = (state.activeChapter === "notebook" && (entry.status === "wrong" || Boolean(entry.needs_review)) && (entry.streak || 0) < 2)
         ? `<span class="q-streak-pill">Streak ${entry.streak || 0}/2</span>` : "";
 
+      const seqNum = state.currentIdx + 1;
+      const chObj = CHAPTER_MAP[q.chapter_id];
+      const subjLabel = q.section || (chObj ? chObj.subject : "Biology");
+      const srcTag = q.source_test ? `<span class="q-src-tag" title="Source test / paper">${esc(q.source_test)}</span>` : "";
+
       $("q-badges").innerHTML =
-        `<span class="q-num-hero">Q${q.id}</span>` +
+        `<span class="q-num-hero">Q${seqNum}</span>` +
         `<span class="q-num-total">/ ${TOTAL_QUESTIONS}</span>` +
-        `<span class="q-sec-tag">${esc(q.section || "Biology")}</span>` +
-        (CHAPTER_MAP[q.chapter_id] ? `<span class="q-ch-tag" title="${esc(CHAPTER_MAP[q.chapter_id].name)}">${esc(CHAPTER_MAP[q.chapter_id].name)}</span>` : "") +
+        `<span class="q-sec-tag">${esc(subjLabel)}</span>` +
+        (chObj ? `<span class="q-ch-tag" title="${esc(chObj.name)}">${esc(chObj.name)}</span>` : "") +
+        srcTag +
         `<span class="q-mark-scheme">+4 / −1</span>` +
         streakBadge;
 

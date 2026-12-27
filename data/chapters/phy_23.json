@@ -3,8 +3,8 @@
   "num": 23,
   "subject": "Physics",
   "name": "Ray Optics and Optical Instruments",
-  "questionCount": 10,
-  "count": 10,
+  "questionCount": 129,
+  "count": 129,
   "questions": [
     {
       "id": "phy_23_001",
@@ -164,6 +164,2029 @@
       ],
       "answer": 1,
       "explanation": "<p>Use corresponding angles along the parallel lines and the law of reflection at both mirrors.</p><div class=\"f-row\">Ray parallel to <em>M</em><sub>2</sub> makes glancing angle &theta; with <em>M</em><sub>1</sub> &nbsp;&rArr;&nbsp; reflected ray also makes angle &theta; with <em>M</em><sub>1</sub></div><div class=\"f-row\">In the triangle formed by the two mirrors and the ray between them: &nbsp; &theta; + &theta; + &theta; = 180&deg;</div><div class=\"f-row\">3&theta; = 180&deg; &nbsp;&rArr;&nbsp; &theta; = 60&deg;</div><p>Checking with the standard deviation formula confirms &delta; = 360&deg; &minus; 2(60&deg;) = 240&deg;, which matches a ray turned through 180&deg; + 60&deg; = 240&deg;.</p><p><strong>Therefore, option (B) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_011",
+      "chapter_id": "phy_23",
+      "source_test": "58_01_08_2026 · Q31",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A concave mirror gives an image three times as large as its object placed at a distance of 20 𝑐𝑚 from it. For the image to be real, its focal length should be</p>",
+      "options": [
+        "10 𝑐𝑚",
+        "15 𝑐𝑚",
+        "20 𝑐𝑚",
+        "30 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>10 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_012",
+      "chapter_id": "phy_23",
+      "source_test": "58_01_08_2026 · Q32",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>You are asked to design a shaving mirror assuming that a person keeps it 10 𝑐𝑚 from his face and views the magnified image of the face at the closest comfortable distance of 25 𝑐𝑚. The radius of curvature of the mirror would then be</p>",
+      "options": [
+        "30 𝑐𝑚",
+        "24 𝑐𝑚",
+        "60 𝑐𝑚",
+        "−24 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>30 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_013",
+      "chapter_id": "phy_23",
+      "source_test": "58_01_08_2026 · Q34",
+      "type": "match_table",
+      "section": "Physics",
+      "stem": "<p>Match the corresponding entries of column 1 with column 2. [When 𝑚 is the magnification produced by the mirror ] Column 1 Column 2 (A) 𝑚 = −2 (p) Convex mirror (B) 𝑚 = − 1 2 (q) Concave mirror (C) 𝑚 = +2 (r) Real image (D) 𝑚 = + 1 2 (s) Virtual image</p>",
+      "options": [
+        "𝐴 → 𝑝 𝑎𝑛𝑑 𝑠 ; 𝐵 → 𝑞 𝑎𝑛𝑑 𝑟 ; 𝐶 → 𝑞 𝑎𝑛𝑑 𝑠 ; 𝐷 → 𝑞 𝑎𝑛𝑑 𝑟",
+        "𝐴 → 𝑟 𝑎𝑛𝑑 𝑠 ; 𝐵 → 𝑞 𝑎𝑛𝑑 𝑠 ; 𝐶 → 𝑞 𝑎𝑛𝑑 𝑟 ; 𝐷 → 𝑝 𝑎𝑛𝑑 𝑠",
+        "𝐴 → 𝑞 𝑎𝑛𝑑 𝑟 ; 𝐵 → 𝑞 𝑎𝑛𝑑 𝑟; 𝐶 → 𝑞 𝑎𝑛𝑑 𝑠 ; 𝐷 → 𝑝 𝑎𝑛𝑑 𝑠",
+        "𝐴 → 𝑝 𝑎𝑛𝑑 𝑟 ; 𝐵 → 𝑝 𝑎𝑛𝑑 𝑠 ; 𝐶 → 𝑝 𝑎𝑛𝑑 𝑞 ; 𝐷 → 𝑟 𝑎𝑛𝑑 𝑠"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐴 → 𝑝 𝑎𝑛𝑑 𝑠 ; 𝐵 → 𝑞 𝑎𝑛𝑑 𝑟 ; 𝐶 → 𝑞 𝑎𝑛𝑑 𝑠 ; 𝐷 → 𝑞 𝑎𝑛𝑑 𝑟</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_014",
+      "chapter_id": "phy_23",
+      "source_test": "58_01_08_2026 · Q35",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A 2.0 𝑐𝑚 tall object is placed 15 𝑐𝑚 in front of a concave mirror of focal length 10 𝑐𝑚. What is the size and nature of the image ?</p>",
+      "options": [
+        "4 𝑐𝑚, 𝑟𝑒𝑎𝑙",
+        "4 𝑚, 𝑣𝑖𝑟𝑡𝑢𝑎𝑙",
+        "1.0 𝑐𝑚, 𝑟𝑒𝑎𝑙",
+        "𝑛𝑜𝑛𝑒 𝑜𝑓 𝑡ℎ𝑒𝑠𝑒"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4 𝑐𝑚, 𝑟𝑒𝑎𝑙</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_015",
+      "chapter_id": "phy_23",
+      "source_test": "58_01_08_2026 · Q37",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A linear object of height 10 𝑐𝑚 is kept in front of a concave mirror of radius of curvature 15 𝑐𝑚, at a distance of 10 𝑐𝑚. The image formed is</p>",
+      "options": [
+        "magnified and erect",
+        "magnified and inverted",
+        "diminished and erect",
+        "diminished and inverted"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>magnified and erect</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_016",
+      "chapter_id": "phy_23",
+      "source_test": "58_01_08_2026 · Q38",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A beam of light from a source 𝐿 is incident normally on a plane mirror fixed at a certain distance 𝑥 from the source. The beam is reflected back as a spot on a scale placed just above the source 𝐿. When the mirror is rotated through a small angle 𝜃, the spot of the light is found to move through a distance 𝑦 on the scale. The angle 𝜃 is given by</p>",
+      "options": [
+        "𝑦 𝑥",
+        "𝑥 2𝑦",
+        "𝑥 𝑦",
+        "𝑦 2𝑥"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑦 𝑥</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_017",
+      "chapter_id": "phy_23",
+      "source_test": "58_01_08_2026 · Q39",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A rod of length 10 𝑐𝑚 lies along the principal axis of a concave mirror of focal length 10 𝑐𝑚 in such a way that its end closer to the pole is 20 𝑐𝑚 away from the mirror. The length of the image is</p>",
+      "options": [
+        "10 𝑐𝑚",
+        "15 𝑐𝑚",
+        "2.5 𝑐𝑚",
+        "5 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>10 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_018",
+      "chapter_id": "phy_23",
+      "source_test": "58_01_08_2026 · Q40",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An object is placed at a distance of 40 𝑐𝑚 from a concave mirror of focal length 15 𝑐𝑚. If the object is displaced through a distance of 20 𝑐𝑚 towards the mirror, the displacement of the image will be</p>",
+      "options": [
+        "30 𝑐𝑚 away from the mirror",
+        "36 𝑐𝑚 away from the mirror",
+        "30 𝑐𝑚 towards the mirror",
+        "36 𝑐𝑚 towards the mirror"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>30 𝑐𝑚 away from the mirror</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_019",
+      "chapter_id": "phy_23",
+      "source_test": "58_01_08_2026 · Q41",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two plane mirrors are inclined to each other such that a ray of light incident on the first mirror 𝑀1 and parallel to the second mirror 𝑀2 is finally reflected from the second mirror 𝑀2 parallel to the first mirror (𝑀1). The angle between the two mirror will be</p>",
+      "options": [
+        "75&deg;",
+        "90&deg;",
+        "60&deg;",
+        "45&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>75&deg;</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_020",
+      "chapter_id": "phy_23",
+      "source_test": "58_01_08_2026 · Q42",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A point source of light, 𝑆 is placed at a distance 𝐿 in front width 𝑑 which is hanging vertically on a wall. A man walks in front of the mirror along a line parallel to the mirror, at a distance 2𝐿 as shown in the given figure. The distance over which the man can see the image of the light source in the mirror is</p>",
+      "options": [
+        "3 𝑑",
+        "2 𝑑",
+        "𝑑",
+        "𝑑 2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>3 𝑑</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_23_020.png"
+    },
+    {
+      "id": "phy_23_021",
+      "chapter_id": "phy_23",
+      "source_test": "58_01_08_2026 · Q44",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A short straight object of height 100 𝑐𝑚 lies before the central axis of a spherical mirror whose focal length has absolute value |𝑓| = 40 𝑐𝑚. The image of object produced by the mirror is of height 25 𝑐𝑚 and has the same orientation of the object. One may conclude from the information :</p>",
+      "options": [
+        "Image is virtual, Opposite side of convex mirror",
+        "Image is real, same side of concave mirror",
+        "Image is virtual, opposite side of concave mirror",
+        "Image is real, same side of convex mirror"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Image is virtual, Opposite side of convex mirror</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_022",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q1",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two plane mirrors are arranged at right angles to each other as shown in figure. A ray of light is incident on the horizontal mirror at an angel 𝜃. For what value of 𝜃, the ray emerges parallel to the incoming ray after reflection from the vertical mirror ?</p>",
+      "options": [
+        "60&deg;",
+        "30&deg;",
+        "45&deg;",
+        "all of these"
+      ],
+      "answer": 3,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>all of these</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_23_022.png"
+    },
+    {
+      "id": "phy_23_023",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q2",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A concave mirror of focal length 𝑓 produces a real image 𝑛 times the size of the object. The distance of the object from the mirror is</p>",
+      "options": [
+        "(𝑛 − 1)𝑓",
+        "(𝑛 + 1)𝑓",
+        "(𝑛+1)𝑓 𝑛",
+        "(𝑛−1)𝑓 𝑛"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>(𝑛 − 1)𝑓</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_024",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q3",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A 2 𝑐𝑚 tall object is placed at 15 𝑐𝑚 in front of a concave mirror of focal length 10 𝑐𝑚. What is the size and nature of the image ?</p>",
+      "options": [
+        "4 𝑐𝑚, 𝑟𝑒𝑎𝑙",
+        "4 𝑐𝑚, 𝑣𝑖𝑟𝑡𝑢𝑎𝑙",
+        "1 𝑐𝑚, 𝑟𝑒𝑎𝑙",
+        "1 𝑐𝑚, 𝑣𝑖𝑟𝑡𝑢𝑎𝑙"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4 𝑐𝑚, 𝑟𝑒𝑎𝑙</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_025",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q4",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A short linear object of length 𝐿 lies on the axis of a spherical mirror of focal length 𝑓 at a distance 𝑢 from the mirror. Its image has an axial length 𝐿 equal to</p>",
+      "options": [
+        "𝐿 [ 𝑓 (𝑢−𝑓)] 1/2",
+        "𝐿 [ 𝑢+𝑓 𝑓 ] 1/2",
+        "𝐿 [ 𝑢−𝑓 𝑓 ] 2",
+        "𝐿 [ 𝑓 (𝑢−𝑓)] 2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐿 [ 𝑓 (𝑢−𝑓)] 1/2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_026",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q5",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An object placed in front of a concave mirror at a distance of 𝑥 𝑐𝑚 from the pole gives a 3 times magnified real image. If it is moved to a distance of (𝑥 + 5)𝑐𝑚, the magnification of the image becomes 2. The focal length of the mirror is</p>",
+      "options": [
+        "15 𝑐𝑚",
+        "20 𝑐𝑚",
+        "25 𝑐𝑚",
+        "30 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>15 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_027",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q6",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>If the lower half of a concave mirror’s reflecting surface is made opaque, which of the following statements describe the image of an object placed in front of the mirror ? S1 : Intensity of the image will increase S2 : The image will show only half of the object S3 : No change in the image S4 : Intensity of the image will be reduced to half</p>",
+      "options": [
+        "𝑆1 𝑜𝑛𝑙𝑦",
+        "𝑆2 𝑜𝑛𝑙𝑦",
+        "𝑆2 𝑎𝑛𝑑 𝑆3",
+        "𝑆4 𝑜𝑛𝑙𝑦"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑆1 𝑜𝑛𝑙𝑦</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_028",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q7",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An object is moving with speed 𝑣0 towards a spherical mirror with radius of curvature 𝑅, along the central axis of the mirror. The speed of the image with respect to the mirror is (𝑈 𝑖𝑠 𝑡ℎ𝑒 𝑑𝑖𝑠𝑡𝑎𝑛𝑐𝑒 𝑜𝑓 ℎ𝑡𝑒 𝑜𝑏𝑗𝑒𝑐𝑡 𝑓𝑟𝑜𝑚 𝑚𝑖𝑟𝑟𝑜𝑟 𝑎𝑡 𝑎𝑛𝑦 𝑔𝑖𝑣𝑒𝑛 𝑡𝑖𝑚𝑒 𝑡).</p>",
+      "options": [
+        "+ ( 𝑅 𝑈−2𝑅) 𝑣0 2",
+        "− ( 𝑅 2𝑈−𝑅) 2 𝑣0",
+        "− ( 𝑅 𝑈−2𝑅) 2 𝑣0",
+        "+ ( 𝑅 2𝑈−𝑅) 𝑣0 2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>+ ( 𝑅 𝑈−2𝑅) 𝑣0 2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_029",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q8",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two plane mirrors are inclined at 70&deg;. A ray incident on one mirror at angle, 𝜃 after reflection falls on second mirror and is reflected from there parallel to first mirror. The value of 𝜃 is</p>",
+      "options": [
+        "45&deg;",
+        "30&deg;",
+        "55&deg;",
+        "50&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>45&deg;</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_030",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q9",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The radius of curvature of a concave mirror is 24 𝑐𝑚 and the image is magnified by 1.5 times. The object distance is</p>",
+      "options": [
+        "20 𝑐𝑚",
+        "8 𝑐𝑚",
+        "16 𝑐𝑚",
+        "24 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>20 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_031",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q10",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A person wants a real image of his own, 3 times enlarged. Where should he stand in front of a concave mirror of radius of curvature 30 𝑐𝑚 ?</p>",
+      "options": [
+        "30 𝑐𝑚",
+        "20 𝑐𝑚",
+        "10 𝑐𝑚",
+        "90 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>30 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_032",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q11",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>When a light of wavelength 4000 Å in vacuum travels through the same thickess in diamond and water separately, the difference in the number of waves is 200. Find the thickness, if refraction indices of diamond and water are 5 2 𝑎𝑛𝑑 4 3 respectively.</p>",
+      "options": [
+        "0.685 𝑚𝑚",
+        "0.0685 𝑚𝑚",
+        "68.5 𝑚𝑚",
+        "6.85 𝑚𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>0.685 𝑚𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_033",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q13",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A beaker contains water up to a height ℎ1 and kerosene of height ℎ2 above water so that the total height of (water + kerosene) is (ℎ1 + ℎ2). Refractive index of water is 𝜇1 and that of kerosene is 𝜇2. The apparent shift in the position of the bottom of the beaker when viewed from above is</p>",
+      "options": [
+        "(1 − 1 𝜇1 ) ℎ2 + (1 − 1 𝜇2 ) ℎ1",
+        "(1 + 1 𝜇1 ) ℎ1 − (1 + 1 𝜇2 ) ℎ2",
+        "(1 − 1 𝜇1 ) ℎ1 + (1 − 1 𝜇2 ) ℎ2",
+        "(1 + 1 𝜇1 ) ℎ2 − (1 + 1 𝜇2 ) ℎ1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>(1 − 1 𝜇1 ) ℎ2 + (1 − 1 𝜇2 ) ℎ1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_034",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q14",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A beam of monochromatic light reflects and refracts at point 𝐴, as shown in the figure. The angle of refraction at point 𝐴 is</p>",
+      "options": [
+        "60&deg;",
+        "45&deg;",
+        "30&deg;",
+        "15&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>60&deg;</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_23_034.png"
+    },
+    {
+      "id": "phy_23_035",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q15",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A beam of parallel light rays is incident on a solid transparent sphere of refractive index 𝜇. If a point image is produced just at the back of the sphere, what is the refractive index of the sphere ?</p>",
+      "options": [
+        "2.0",
+        "2.3",
+        "2.5",
+        "2.7"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2.0</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_036",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q16",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A point luminous object (𝑂) is at a distance ℎ from front face of a glass slab of width 𝑑 and of refractive index 𝜇. On the back face of slab is a reflecting plane mirror. Distance of image from front face as seen by observer will be</p>",
+      "options": [
+        "ℎ + 2𝑑 𝜇",
+        "2ℎ 2 + 2𝑑",
+        "ℎ + 𝑑",
+        "ℎ + 𝑑 𝜇"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>ℎ + 2𝑑 𝜇</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_037",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q17",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A vessel of depth 𝑥 is half filled with oil of refractive index 𝜇1, and the other half is filled with water of refractive index 𝜇2. The apparent depth of the vessel when viewed from above is</p>",
+      "options": [
+        "𝑥(𝜇1+𝜇2) 2𝜇1𝜇2",
+        "𝑥𝜇1𝜇2 2(𝜇1+𝜇2)",
+        "𝑥𝜇1𝜇2 (𝜇1+𝜇2)",
+        "2𝑥(𝜇1+𝜇2) 𝜇1𝜇2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑥(𝜇1+𝜇2) 2𝜇1𝜇2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_038",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q18",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Consider a bi &ndash; convex lens and a plano &ndash; convex lens with radii of curvature of all the curved surfaces being same, If 𝑓 is focal length of bi &ndash; convex lens then the focal length of the plano &ndash; convex lens is</p>",
+      "options": [
+        "4𝑓",
+        "2𝑓",
+        "𝑓",
+        "0.5 𝑓"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4𝑓</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_039",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q19",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Pick out the wrong statement from the following</p>",
+      "options": [
+        "Lateral shift increases as the angle of incidence increases",
+        "Lateral shift increases as the value of refractive index increases",
+        "Normal shift decreases as the value of refractive index increases",
+        "Both normal shift and lateral shift are directly proportional to the thickness of the medium."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Lateral shift increases as the angle of incidence increases</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_040",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q20",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A monochromatic beam of light is travelling from medium A of refractive index 𝑛1 to a medium 𝐵 of refractive index 𝑛2. In the medium 𝐴, there are 𝑥 number of waves at certain distance. In the medium 𝐵, there are 𝑦 number of waves at the same distance. Then, refractive index of medium 𝐴 with respect to medium B is</p>",
+      "options": [
+        "𝑦 𝑥",
+        "√ 𝑥 𝑦",
+        "𝑥 𝑦−𝑥",
+        "𝑥 𝑦"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑦 𝑥</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_041",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q21",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>If the velocity and wavelength of light in air is 𝑣𝑎 𝑎𝑛𝑑 𝜆𝑎 and that in water is 𝑣𝑤 and 𝜆𝑛. Then the refractive index of water is</p>",
+      "options": [
+        "𝑣𝑤 𝑣𝑎",
+        "𝑣𝑎 𝑣𝑤",
+        "𝜆𝑤 𝜆𝑎",
+        "𝑣𝑎𝜆𝑎 𝑣𝑤𝜆𝑤"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑣𝑤 𝑣𝑎</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_042",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q22",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Consider a ray of light travelling from a optically denser to a optically rarer medium. If it is incident at the critical angle then</p>",
+      "options": [
+        "it will emerge out into the rarer medium",
+        "it will undergo total internal reflection",
+        "it will travel along the interface separating the two media",
+        "it will retrace its path"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>it will emerge out into the rarer medium</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_043",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q24",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Wavelength of light waves in air and in a medium are 6000 Å and 4000 Å respectively. The critical angle is</p>",
+      "options": [
+        "tan−1 ( 2 3)",
+        "tan−1 ( 3 2)",
+        "sin−1 ( 2 3)",
+        "sin−1 ( 3 2)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>tan−1 ( 2 3)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_044",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q26",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>When an object is placed 40 𝑐𝑚 from a diverging lens, its virtual image is formed 20 𝑐𝑚 from the lens. The focal length and power of lens are</p>",
+      "options": [
+        "𝑓 = −20 𝑐𝑚, 𝑝 = −5 𝐷",
+        "𝑓 = −40 𝑐𝑚, 𝑝 = −5 𝐷",
+        "𝑓 = −40 𝑐𝑚, 𝑝 = −2.5 𝐷",
+        "𝑓 = −20 𝑐𝑚, 𝑝 = 2.5 𝐷"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑓 = −20 𝑐𝑚, 𝑝 = −5 𝐷</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_045",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q27",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A beam of light consisting of red, green and blue colours is incident on a right angled prism. The refractive index of the material of the prism for the red, green and blue wavelength are 1.39,1.44 𝑎𝑛𝑑 1.47 respectively. The prism will</p>",
+      "options": [
+        "not separate the three colours at all",
+        "separate the red colour part from the green and blue colours",
+        "separate the blue colour part from the red and green colours",
+        "separate all the three colours from one another"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>not separate the three colours at all</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_046",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q28",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The refraction through the prisms are as shown. Pick out the wrong statement from the following. Path of the light ray in</p>",
+      "options": [
+        "(𝑖) is correct if 𝑛2 > 𝑛1 and 𝑛2 > 𝑛3",
+        "(𝑖𝑖) is correct if 𝑛1 = 𝑛2 and 𝑛2 > 𝑛3",
+        "(𝑖𝑖𝑖) is correct if 𝑛2 > 𝑛1 and 𝑛2 = 𝑛3",
+        "(𝑖𝑣) is correct if 𝑛1 > 𝑛2 and 𝑛2 < 𝑛3"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>(𝑖) is correct if 𝑛2 > 𝑛1 and 𝑛2 > 𝑛3</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_23_046.png"
+    },
+    {
+      "id": "phy_23_047",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q29",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>For the angle of minimum deviation of a prism to be equal to its refracting angle, the prism must be made of a material whose refractive index</p>",
+      "options": [
+        "lies between √2 𝑎𝑛𝑑 1",
+        "lies between 2 𝑎𝑛𝑑 √2",
+        "is less than 1",
+        "is greater than 2."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>lies between √2 𝑎𝑛𝑑 1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_048",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q30",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Beams of red, green and violet light are falling on the refracting face of a prism, all at the same angle of incidence. If their angles of deviation are 𝜃1, 𝜃2 and 𝜃3 respectively, then</p>",
+      "options": [
+        "𝜃1 = 𝜃2 = 𝜃3",
+        "𝜃1 < 𝜃2 < 𝜃3",
+        "𝜃1 > 𝜃2 > 𝜃3",
+        "𝜃2 > 𝜃1 > 𝜃3"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝜃1 = 𝜃2 = 𝜃3</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_049",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q31",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A prism of certain angle deviates the red and blue rays by 8&deg; 𝑎𝑛𝑑 12&deg; respectively. Another prism of the same angle deviates the red and blue rays by 10&deg; 𝑎𝑛𝑑 14&deg; respectively. The prisms are small angled and made of different materials. The dispersive powers of the materials of the prisms are in the ratio</p>",
+      "options": [
+        "5 ∶ 6",
+        "9 ∶ 11",
+        "6 ∶ 5",
+        "11 ∶ 9"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>5 ∶ 6</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_050",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q32",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two glass prisms 𝑃1 𝑎𝑛𝑑 𝑃2 are to be combined together to produce dispersion without deviation. The angles of the prisms 𝑃1 𝑎𝑛𝑑 𝑃2 are selected as 4&deg; 𝑎𝑛𝑑 3&deg; respectively. If the refractive index of prism 𝑃1 is 1.54, then refractive index of 𝑃2 will be</p>",
+      "options": [
+        "1.48",
+        "1.58",
+        "1.62",
+        "1.72"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1.48</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_051",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q33",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The refractive index of glass is 1.520 for red light and 1.525 for blue light. Let 𝐷1 𝑎𝑛𝑑 𝐷2 be angles of minimum deviation for red and blue light respectively in a prism of this glass then,</p>",
+      "options": [
+        "𝐷1 < 𝐷2",
+        "𝐷1 = 𝐷2",
+        "𝐷1 can be less than or greater than 𝐷2 depending upon the angle of prism",
+        "𝐷1 > 𝐷2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐷1 < 𝐷2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_052",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q34",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A ray of light is incident on a thick slab of glass of thickness 𝑡 as shown in the figure. The emergent ray is parallel to the incident ray but displaced sideways by a distance 𝑑. If the angles are small then 𝑑 is :</p>",
+      "options": [
+        "𝑡 (1 − 𝑖 𝑟)",
+        "𝑖𝑡 (1 − 𝑟 𝑖)",
+        "𝑟𝑡 (1 − 𝑖 𝑟)",
+        "𝑡 (1 − 𝑟 𝑖)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑡 (1 − 𝑖 𝑟)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_23_052.png"
+    },
+    {
+      "id": "phy_23_053",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q36",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A ray of light passes through four transparent media with refractive indices 𝜇1, 𝜇2, 𝜇3 𝑎𝑛𝑑 𝜇4 as shown in figure. The surfaces of all media are parallel. If the emergent ray CD is parallel to incident ray AB, we must have :</p>",
+      "options": [
+        "∝1=∝2",
+        "∝2=∝3",
+        "∝3=∝2",
+        "∝4=∝1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>∝1=∝2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_23_053.png"
+    },
+    {
+      "id": "phy_23_054",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q37",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The refractive index of a piece of transparent quartz is greatest for</p>",
+      "options": [
+        "red light",
+        "violet light",
+        "green light",
+        "yellow light"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>red light</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_055",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q38",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Monochromatic light is refracted from air into glass of refractive index 𝜇. The ratio of the wavelength of the incident and refracted wave is :</p>",
+      "options": [
+        "1: 1",
+        "1: 𝜇",
+        "𝜇: 1",
+        "𝜇2: 1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1: 1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_056",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q39",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>For a total internal reflection, which of the following is correct ?</p>",
+      "options": [
+        "Light travel from rarer to denser medium.",
+        "Light travel from denser to rarer medium",
+        "Light travels in air only",
+        "Light travels in water only"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Light travel from rarer to denser medium.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_057",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q40",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A ray of light travelling in a transparent medium of refractive index 𝜇, falls on a surface separating the medium from air at an angle of incidence of 45&deg; for which of the following value of 𝜇 the ray can undergo total internal reflection ?</p>",
+      "options": [
+        "𝜇 = 1.33",
+        "𝜇 = 1.40",
+        "𝜇 = 1.50",
+        "𝜇 = 1.25"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝜇 = 1.33</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_058",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q41",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An electromagnetic radiation of frequency, 𝑣, wave length, 𝜆, travelling with velcotiy 𝑣 in air, enters a glass slab of refractive index ∝. The frequency, wavelength, and velocity of light in the glass slab will be respectively</p>",
+      "options": [
+        "𝑣 ∝ , 𝜆 ∝ , 𝑎𝑛𝑑 𝑣 ∝",
+        "𝑣, 𝜆 ∝ , 𝑎𝑛𝑑 𝑣 ∝",
+        "𝑣, 2𝜆, 𝑎𝑛𝑑 𝑣 ∝",
+        "2𝑣 ∝ , 𝜆 ∝ , 𝑎𝑛𝑑 𝑣"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑣 ∝ , 𝜆 ∝ , 𝑎𝑛𝑑 𝑣 ∝</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_059",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q42",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In a thick glass slab of thickness 𝑙 and refractive index 𝜇1 a cuboidal cavity of thickness 𝑚 is carved as shown in the figure and is filled with liquid of 𝑅. 𝐼. 𝜇2(𝜇2 > 𝜇1). The ratio of 𝑙/𝑚, so that shift produced by this slab is zero when an observer A observes an object B with paraxial rays is :</p>",
+      "options": [
+        "∝1−∝2 ∝2−1",
+        "∝1−∝2 ∝2(∝1−1)",
+        "∝1−∝2 ∝1−1",
+        "∝1−∝2 ∝1(∝2−1)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>∝1−∝2 ∝2−1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_23_059.png"
+    },
+    {
+      "id": "phy_23_060",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q43",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A green light is incident from the water to the air-water interface at the critical angle (𝜃). Select the correct statement :</p>",
+      "options": [
+        "The entire spectrum of visible light will come out of the water at an angle of 90&deg; to the normal",
+        "The spectrum of visible light whose frequency is less than that of green light will come out to the air medium.",
+        "The spectrum of visible light whose frequency is more than that of green light will come out to the air medium",
+        "The entire spectrum of visible light will come out of the water at various angles to the normal"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>The entire spectrum of visible light will come out of the water at an angle of 90&deg; to the normal</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_061",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q44",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The critical angle for diamond (refractive index = 2) is :</p>",
+      "options": [
+        "20&deg;",
+        "30&deg;",
+        "45&deg;",
+        "60&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>20&deg;</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_062",
+      "chapter_id": "phy_23",
+      "source_test": "59_08_08_2026 · Q45",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The refractive index of a medium with respect to air for the critical angle 60&deg; is given by :</p>",
+      "options": [
+        "1.60",
+        "1.50",
+        "1.20",
+        "1.15"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1.60</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_063",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q1",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Figure shows two rays 𝐴 and 𝑏 being reflected by a mirror and going as 𝐴′ and ′ . The mirror</p>",
+      "options": [
+        "is plane",
+        "is convex",
+        "is concave",
+        "may be any spherical mirror"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>is plane</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_23_063.png"
+    },
+    {
+      "id": "phy_23_064",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q2",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The image formed by a concave mirror is</p>",
+      "options": [
+        "always real",
+        "always virtual",
+        "certainly real if the object is virtual",
+        "certainly virtual if the object is real"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>always real</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_065",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q4",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A point source of light is placed in front of a plane mirror. Then</p>",
+      "options": [
+        "all the reflected rays meet at a point when produced backward",
+        "only the reflected rays close to the normal meet at a point when produced backward",
+        "only the reflected rays making a small angle with the mirror, meet at a point when produced backward",
+        "light of different colours make different images"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>all the reflected rays meet at a point when produced backward</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_066",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q5",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In image formation from spherical mirrors, only paraxial rays are considered because they</p>",
+      "options": [
+        "are easy to handle geometrically",
+        "contain most of the intensity of the incident light",
+        "form nearly a point image of a point source",
+        "show minimum dispersion effect"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>are easy to handle geometrically</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_067",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q6",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Which of the following (referred to spherical mirror) depends on whether the rays are paraxial or not?</p>",
+      "options": [
+        "Pole",
+        "Focus",
+        "Radius of curvature",
+        "Principal axis"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Pole</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_068",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q9",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Total internal reflection can take place only if</p>",
+      "options": [
+        "light goes from optically rarer medium (smaller refractive index) to optically denser medium",
+        "light goes from optically denser medium to rarer medium",
+        "the refractive indices of the two media are close to different",
+        "the refractive indices of the two media are widely different"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>light goes from optically rarer medium (smaller refractive index) to optically denser medium</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_069",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q10",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A ray of light travelling inside a rectangular glass block of refractive index √2 is incident on the glass &ndash; air surface at an angle of incidence of 45&deg;. The refractive index of air is one. Under these conditions the ray will</p>",
+      "options": [
+        "emerge into the air without any deviation",
+        "be reflected back into the glass",
+        "be absorbed",
+        "emerge into the air with an angle of refraction equal to 90&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>emerge into the air without any deviation</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_070",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q11",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The angular dispersion produced by a prism</p>",
+      "options": [
+        "increases if the average refractive index increases",
+        "increases if the average refractive index decreases",
+        "remains constant whether the average refractive index increases or decreases",
+        "has no relation with average refractive index"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>increases if the average refractive index increases</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_071",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q12",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>If a glass prism is dipped in water, its dispersive power</p>",
+      "options": [
+        "increases",
+        "decreases",
+        "does not change",
+        "may increase or decrease depending on whether the angle of the prism is less than or greater than 60&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>increases</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_072",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q14",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A bird in air looks at a fish vertically below it and inside water ℎ1 is the height of the bird above the surface of water and ℎ2 , the depth of the fish below the surface of water. If refractive index of water with respect to air be 𝜇 , then the distance of the fish as observed by the bird is</p>",
+      "options": [
+        "ℎ1 + ℎ2",
+        "ℎ1 + ℎ2 𝜇",
+        "𝜇ℎ1 + ℎ2",
+        "𝜇ℎ1 + 𝜇ℎ2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>ℎ1 + ℎ2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_073",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q15",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An electromagnetic radiation of frequency 𝑛, wavelength 𝜆 , travelling with velocity 𝑣 in air, enters a glass slab of refractive index 𝜇. The frequency, wavelength and velocity of light in the glass slab will be respectively</p>",
+      "options": [
+        "𝑛 𝜇 , 𝜆 𝜇 and 𝑣 𝜇",
+        "𝑛 , 𝜆 𝜇 and 𝑣 𝜇",
+        "𝑛 , 2𝜆 and 𝑣 𝜇",
+        "2𝑛 𝜇 , 𝜆 𝜇 and 𝑣"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑛 𝜇 , 𝜆 𝜇 and 𝑣 𝜇</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_074",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q16",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Yellow light is refracted through a prism producing minimum deviation. If 𝑖1 and 𝑖2 denote the angle of incidence and emergence for this prism, then</p>",
+      "options": [
+        "𝑖1 = 𝑖2",
+        "𝑖1 > 𝑖2",
+        "𝑖1 < 𝑖2",
+        "𝑖1 + 𝑖2 = 90&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑖1 = 𝑖2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_075",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q17",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two thin lenses of focal lengths 𝑓1 and 𝑓2 are made of materials of dispersive powers 𝜔1 and 𝜔2 respectively. The lenses are kept in contact. The combination will show no chromatic aberration if</p>",
+      "options": [
+        "𝜔1 = 𝜔2",
+        "(𝑓1/𝑓2) = −(𝜔1/𝜔2)",
+        "𝑓1𝜔1 = 𝑓2𝜔2",
+        "𝑓1𝜔1 + 𝑓2𝜔2 = 0"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝜔1 = 𝜔2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_076",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q18",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The focal length of a normal eye &ndash; lens is about</p>",
+      "options": [
+        "1 mm",
+        "2 cm",
+        "25 cm",
+        "1 m"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1 mm</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_077",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q20",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A parallel beam of light is incident on a converging lens parallel to its principal axis. As one moves away from the lens on the other side on its principal axis, the intensity of light</p>",
+      "options": [
+        "remains constant",
+        "continuously increases",
+        "continuously decreases",
+        "first increases then decreases"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>remains constant</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_078",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q21",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The rays of different colours fail to converge at a point after going through a converging lens. This defect is called</p>",
+      "options": [
+        "spherical aberration",
+        "distortion",
+        "coma",
+        "chromatic aberration"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>spherical aberration</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_079",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q23",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>What causes chromatic aberration?</p>",
+      "options": [
+        "Marginal rays",
+        "Central rays",
+        "Difference in radii of curvature of its surfaces",
+        "Variation of focal length of lens with colour"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Marginal rays</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_080",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q24",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The focal length of a converging lens are 𝑓𝑉 and 𝑓𝑅 for violet and red light respectively. Then</p>",
+      "options": [
+        "𝑓𝑉 > 𝑓𝑅",
+        "𝑓𝑉 = 𝑓𝑅",
+        "𝑓𝑉 < 𝑓𝑅",
+        "any of the three is possible depending on the value of the average refractive index 𝜇"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑓𝑉 > 𝑓𝑅</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_081",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q25",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>By properly combining tow prisms made of different materials, it is not possible to have</p>",
+      "options": [
+        "dispersion without average deviation",
+        "deviation without dispersion",
+        "both dispersion and average deviation",
+        "neither dispersion nor average deviation"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>dispersion without average deviation</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_082",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q27",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The image formed by an objective of a compound microscope is</p>",
+      "options": [
+        "real and diminished",
+        "real and enlarged",
+        "virtual and enlarged",
+        "virtual and diminished"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>real and diminished</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_083",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q28",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An astronomical telescope has a large aperture to</p>",
+      "options": [
+        "reduce spherical aberration",
+        "have high resolution",
+        "increases span of observation",
+        "have low dispersion"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>reduce spherical aberration</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_084",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q29",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>To increases the angular magnification of a simple microscope, one should increase</p>",
+      "options": [
+        "the focal length of the lens",
+        "the power of the lens",
+        "the aperture of the lens",
+        "the object size"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>the focal length of the lens</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_085",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q30",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In which of the following the final image is erect?</p>",
+      "options": [
+        "Simple microscope",
+        "Compound microscope",
+        "Astronomical telescope",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Simple microscope</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_086",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q31",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>If 𝑓𝑉 and 𝑓𝑅 are the focal lengths of a convex lens for violet and red light respectively and 𝐹𝑉 and 𝐹𝑅 are the focal lengths of concave lens for violet and red light respectively, then we have</p>",
+      "options": [
+        "𝑓𝑉 < 𝑓𝑅 and 𝐹𝑉 > 𝐹𝑅",
+        "𝑓𝑉 < 𝑓𝑅 and 𝐹𝑉 < 𝐹𝑅",
+        "𝑓𝑉 > 𝑓𝑅 and 𝐹𝑉 > 𝐹𝑅",
+        "𝑓𝑉 > 𝑓𝑅 and 𝐹𝑉 < 𝐹𝑅"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑓𝑉 < 𝑓𝑅 and 𝐹𝑉 > 𝐹𝑅</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_087",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q32",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>One face of a rectangular glass plate 6 𝑐𝑚 thick is silvered. An object held 8 𝑐𝑚 in front of the first face, forms an image 12𝑐𝑚 behind the silvered face. The refractive index of the glass is</p>",
+      "options": [
+        "0.4",
+        "0.8",
+        "1.2",
+        "1.6"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>0.4</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_088",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q33",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A luminous object is placed at a distance of 30 𝑐𝑚 from the convex lens of focal length 20 𝑐𝑚. On the other side of the lens, at what distance from the lens a convex mirror of radius of curvature 10 𝑐𝑚 be placed in order to have an upright image of the object coincident with it?</p>",
+      "options": [
+        "12 𝑐𝑚",
+        "30 𝑐𝑚",
+        "50 𝑐𝑚",
+        "60 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>12 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_089",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q34",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A plano &ndash; convex lens is made of material of refractive index 1.6. The radius of curvature of the curved surface is 60 𝑐𝑚. The focal length of the lens is</p>",
+      "options": [
+        "50 𝑐𝑚",
+        "100 𝑐𝑚",
+        "200 𝑐𝑚",
+        "400 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>50 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_090",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q35",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The radius of curvature of a thin plano &ndash; convex lens is 10 𝑐𝑚 (of curved surface) and the refractive index is 1.5. If the plane surface is silvered, then it behaves like a concave mirror of focal length</p>",
+      "options": [
+        "10 𝑐𝑚",
+        "15 𝑐𝑚",
+        "20 𝑐𝑚",
+        "5 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>10 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_091",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q36",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An air bubble in a glass slab (𝜇 = 1.5) is 5 𝑐𝑚 deep when viewed from one face and 2 𝑐𝑚 deep when viewed from the opposite face. The thickness of the slab is</p>",
+      "options": [
+        "7.5 𝑐𝑚",
+        "10.5 𝑐𝑚",
+        "7 𝑐𝑚",
+        "10 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>7.5 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_092",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q37",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An equiconvex lens is cut into two halves along (i) 𝑋𝑂𝑋′ and (ii) 𝑌𝑂𝑌′ as shown in the figure. Let 𝑓 , 𝑓′, 𝑓\" be the focal lengths of the complete lens, of each half in case (i) , and of each half in case (ii) , respectively Choose the correct statement from the following</p>",
+      "options": [
+        "𝑓′ = 2𝑓 , 𝑓\" = 2𝑓",
+        "𝑓′ = 𝑓 , 𝑓\" = 2𝑓",
+        "𝑓′ = 2𝑓 , 𝑓\" = 𝑓",
+        "𝑓′ = 𝑓 , 𝑓\" = 𝑓"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑓′ = 2𝑓 , 𝑓\" = 2𝑓</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_23_092.png"
+    },
+    {
+      "id": "phy_23_093",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q38",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The refractive index of the material of a prism is √2 and its refracting angle is 30&deg;. One of the refracting surfaces of the prism is made a mirror inwards. A beam of monochromatic light enters the prism from the mirrored surface if its angle of incidence of the prism is</p>",
+      "options": [
+        "30&deg;",
+        "45&deg;",
+        "60&deg;",
+        "0&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>30&deg;</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_094",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q39",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two thin lenses of focal lengths 𝑓1 and 𝑓2 are in contact and coaxial. Its power is same as power of a single lens given by</p>",
+      "options": [
+        "𝑓1+𝑓2 𝑓1𝑓2",
+        "√( 𝑓1 𝑓2 )",
+        "√( 𝑓2 𝑓1 )",
+        "𝑓1+𝑓2 2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑓1+𝑓2 𝑓1𝑓2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_095",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q40",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Which of the following is not due to total internal reflection?</p>",
+      "options": [
+        "Working of optical fibre",
+        "Difference between apparent and real depth of pond",
+        "Mirage on hot summer days",
+        "Brilliance of diamond"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Working of optical fibre</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_096",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q41",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A thin prism of angle 15&deg; made of glass of refractive index 𝜇1 = 1.5 is combined with another prism of glass of refractive index 𝜇2 = 1.75. The combination of the prism produces dispersion without deviation. The angle of the second prism should be</p>",
+      "options": [
+        "7&deg;",
+        "10&deg;",
+        "12&deg;",
+        "5&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>7&deg;</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_097",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q43",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A ray of light is incident at an angle of incidence , 𝑖 , on one face of prism of angle 𝐴 (assumed to be small) and emerges normally from the opposite face. If the refractive index of the prism is 𝜇 , angle of incidence 𝑖 , is nearly equal to</p>",
+      "options": [
+        "𝜇𝐴",
+        "𝜇𝐴 2",
+        "𝐴 𝜇",
+        "𝐴 2𝜇"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝜇𝐴</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_098",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q44",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The magnifying power of a telescope is 9. When it is adjusted for parallel rays the distance between the objective and eyepiece is 20 𝑐𝑚. The focal length of lenses are</p>",
+      "options": [
+        "10 𝑐𝑚 , 10 𝑐𝑚",
+        "15 𝑐𝑚 , 5 𝑐𝑚",
+        "18 𝑐𝑚 , 2 𝑐𝑚",
+        "11 𝑐𝑚 , 9 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>10 𝑐𝑚 , 10 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_099",
+      "chapter_id": "phy_23",
+      "source_test": "60_17_08_2026 · Q45",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>For a normal eye, the cornea of eye provides a converging power of 40 𝐷 and the least converging power of the eye lens behind the cornea is 20 𝐷. Using this information, the distance between the retina and the eye lens of the eye can be estimated to be</p>",
+      "options": [
+        "2.5 𝑐𝑚",
+        "1.67 𝑐𝑚",
+        "1.5 𝑐𝑚",
+        "5 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2.5 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_100",
+      "chapter_id": "phy_23",
+      "source_test": "61_22_08_26 · Q11",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>White light is incident normally on a glass plate (in air) of thickness 500 nm and refractive index of 1.5. The possible wavelength (in nm) in the visible region (400 nm &ndash; 700 nm) that is strongly reflected by the plate is:</p>",
+      "options": [
+        "450",
+        "600",
+        "400",
+        "500"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>450</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_101",
+      "chapter_id": "phy_23",
+      "source_test": "61_22_08_26 · Q24",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>According to Huygens’ principle, during refraction of light from air to a denser medium</p>",
+      "options": [
+        "Wavelength and speed decrease",
+        "Wavelength and speed increase",
+        "Wavelength increases but speed decreases",
+        "Wavelength decreases but speed increases"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Wavelength and speed decrease</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_102",
+      "chapter_id": "phy_23",
+      "source_test": "61_22_08_26 · Q33",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The angle of polarisation for light incident from air to a medium is 60&deg;, what will be the critical angle for light going from this medium to air?</p>",
+      "options": [
+        "sin−1(√3)",
+        "tan−1(√3)",
+        "cos−1(√3)",
+        "sin−1 ( 1 √3)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>sin−1(√3)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_103",
+      "chapter_id": "phy_23",
+      "source_test": "61_22_08_26 · Q38",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>If the light is polarised by reflection, then the angle between reflected and refracted light is</p>",
+      "options": [
+        "𝜋",
+        "𝜋 2",
+        "2𝜋",
+        "𝜋 4"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝜋</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_104",
+      "chapter_id": "phy_23",
+      "source_test": "61_22_08_26 · Q42",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In refraction, light waves are bent on passing from one medium to second medium because, in the second medium</p>",
+      "options": [
+        "frequency is different",
+        "speed is different",
+        "coefficient of elasticity is different",
+        "amplitude is smaller"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>frequency is different</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_105",
+      "chapter_id": "phy_23",
+      "source_test": "61_22_08_26 · Q44",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Critical angle for certain medium is sin−1(0.6). The polarizing angle of that medium is</p>",
+      "options": [
+        "tan−1(1.6667)",
+        "tan−1[0.6667]",
+        "tan−1[1.5]",
+        "sin−1[0.8]"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>tan−1(1.6667)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_106",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q3",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The angles of incidence and emergence of a light ray passing through a prism of angle A are i and e respectively. The total deviation produced by the prism is</p>",
+      "options": [
+        "𝑖 + 𝑒 + 𝐴",
+        "𝑖 + 𝑒 − 𝐴",
+        "𝑖 + 𝑒 − 2𝐴",
+        "𝑖 + 𝑒 + 2𝐴"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑖 + 𝑒 + 𝐴</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_107",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q5",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two plane mirrors are inclined to each other such that a ray of light incident to the first mirror (𝑀1) and parallel to the second mirror (𝑀2) is finally reflected from the second mirror (𝑀2) parallel to the first mirror (𝑀1). The angle between the two mirrors will be:</p>",
+      "options": [
+        "45&deg;",
+        "60&deg;",
+        "75&deg;",
+        "90&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>45&deg;</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_108",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q7",
+      "type": "statement",
+      "section": "Physics",
+      "stem": "<p>Statement I : A reflecting type of telescope is preferred over refracting type in astronomy. Statement II : A reflecting type of telescope is free from chromatic aberration and spherical aberration</p>",
+      "options": [
+        "Statement I and Statement II are true and the Statement II is the correct explanation of Statement I.",
+        "Statement I and Statement II are true but the Statement II is not the correct explanation of Statement I.",
+        "Statement I is true but Statement II is false.",
+        "Statement I and Statement II are false."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Statement I and Statement II are true and the Statement II is the correct explanation of Statement I.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_109",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q8",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An astronomical telescope has an angular magnification of magnitude 5 for distant objects. The separation between the objective and the eye-piece is 36 cm and the final image is formed at infinity. The focal length 𝑓0 of the objective and 𝑓𝑒 of the eye-piece are</p>",
+      "options": [
+        "𝑓0 = 45 𝑐𝑚 𝑎𝑛𝑑 𝑓𝑒 = −9 𝑐𝑚",
+        "𝑓0 = 50 𝑐𝑚 𝑎𝑛𝑑 𝑓𝑒 = 10 𝑐𝑚",
+        "𝑓0 = 7.2 𝑐𝑚 𝑎𝑛𝑑 𝑓𝑒 = 5 𝑐𝑚",
+        "𝑓0 = 30 𝑐𝑚 𝑎𝑛𝑑 𝑓𝑒 = 6 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑓0 = 45 𝑐𝑚 𝑎𝑛𝑑 𝑓𝑒 = −9 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_110",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q20",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A point object is moving towards a concave mirror of focal length 20 cm along the principal axis with a uniform speed of 4 𝑐𝑚𝑠−1 . The speed of the image when the object is at a distance of 60 cm from the mirror is</p>",
+      "options": [
+        "3 𝑐𝑚𝑠−1",
+        "1 𝑐𝑚𝑠−1",
+        "2 𝑐𝑚𝑠−1",
+        "4 𝑐𝑚𝑠−1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>3 𝑐𝑚𝑠−1</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_111",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q23",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A person can see clearly objects only when they lie between 50 𝑐𝑚 and 400 𝑐𝑚 from his eyes. In order to increase the maximum distance of distinct vision to infinity, the type and power of the correcting lens, the person has to use, will be :-</p>",
+      "options": [
+        "Concave, −0.2 𝑑𝑖𝑝𝑜𝑡𝑒𝑟",
+        "Convex, +0.15 𝑑𝑖𝑜𝑝𝑡𝑒𝑟",
+        "Convex, +2.25 𝑑𝑖𝑜𝑝𝑡𝑒𝑟",
+        "Concave, −0.25 𝑑𝑖𝑜𝑝𝑡𝑒𝑟"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Concave, −0.2 𝑑𝑖𝑝𝑜𝑡𝑒𝑟</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_112",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q25",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An initially parallel cylindrical beam travels in a medium of refractive index 𝜇(𝑙) = 𝜇0 + 𝜇2𝑙, where 𝜇0 𝑎𝑛𝑑 𝜇2 are positive constants and 𝑙 is the intensity of the light beam. The intensity of the beam is decreasing with increasing radius. The initial shape of the wave front of the beam is</p>",
+      "options": [
+        "convex",
+        "concave",
+        "convex near the axis and concave near the periphery",
+        "planar"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>convex</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_113",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q26",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An object is placed at a distance of 12 cm in front of a plane mirror. A virtual and erect image is formed by the mirror. Now the mirror is moved by 4 cm towards the stationary object. The distance by which the position of the image would be shifted will be</p>",
+      "options": [
+        "4 𝑐𝑚 towards the mirror",
+        "8 𝑐𝑚 towards the mirror",
+        "8 𝑐𝑚 away from the mirror",
+        "2 𝑐𝑚 towards the mirror"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4 𝑐𝑚 towards the mirror</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_114",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q27",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A ray of light incidents at an angle of 60&deg; on the first face of a prism. The angle of the prism is 30&deg; and its second face is silvered. If the light ray inside the prism retraces its path after reflection from the second face, then the refractive index of the material of the prism is</p>",
+      "options": [
+        "2 √3",
+        "3 2",
+        "√2",
+        "√3"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2 √3</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_115",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q28",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The critical angle for a denser &ndash; rarer interface is 45&deg;. The speed of light in the rarer medium is 3 &times; 108 𝑚𝑠. The speed of light in the denser medium is :</p>",
+      "options": [
+        "5 &times; 107𝑚/𝑠",
+        "2.12 &times; 108 𝑚/𝑠",
+        "3.12 &times; 107𝑚/𝑠",
+        "√2 &times; 108𝑚/𝑠"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>5 &times; 107𝑚/𝑠</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_116",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q34",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two objects A and B are placed at 15 cm and 25 cm from the pole in front of a concave mirror having radius of curvature 40 cm. The distance between the images formed by the mirror is</p>",
+      "options": [
+        "100 𝑐𝑚",
+        "40 𝑐𝑚",
+        "160 𝑐𝑚",
+        "60 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>100 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_117",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q37",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>For the thin convex lens, the radii of curvature are at 15 cm and 30 cm respectively. The focal length the lens is 20 cm. The refractive index of the material is:</p>",
+      "options": [
+        "1.2",
+        "1.4",
+        "1.5",
+        "1.8"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1.2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_118",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q39",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Three immiscible transparent liquids with refractive indices 3 2 , 4 3 𝑎𝑛𝑑 6 5 are arranged one above the other in a container. The depths of the liquids are 3 cm, 4 cm and 6 cm respectively. The apparent depth of the vessel is</p>",
+      "options": [
+        "4 𝑐𝑚",
+        "6 𝑐𝑚",
+        "8 𝑐𝑚",
+        "10 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_119",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q40",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Rays from a lens are converging towards a point P, as shown in figure. How much thick glass plate having refractive index 1.6 must be located between the lens and point P, so that image will be formed at P′ ?</p>",
+      "options": [
+        "0.8 𝑐𝑚",
+        "1.6 𝑐𝑚",
+        "5 𝑐𝑚",
+        "2.4 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>0.8 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_23_119.png"
+    },
+    {
+      "id": "phy_23_120",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q41",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An achromatic combination of two thin prisms is to be formed using a crown glass prism of angle 6∘ and a flint glass prism. Calculate the magnitude of the net mean deviation produced by this combination. (Given, for crown glass: 𝜇𝑣 = 1.520, 𝜇𝑟 = 1.510 ; for flint glass : 𝜇𝑣 ′ = 1.660, 𝜇𝑟 ′ = 1.640)</p>",
+      "options": [
+        "1.14&deg;",
+        "2.28&deg;",
+        "0.57&deg;",
+        "3.09&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1.14&deg;</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_121",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q44",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The graph shows how the magnification m produced by a thin lens varies with image distance v. What is the focal length of the lens used?</p>",
+      "options": [
+        "𝑏2 𝑎𝑐",
+        "𝑎 𝑐",
+        "𝑏2𝑐 𝑎",
+        "𝑏 𝑐"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑏2 𝑎𝑐</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_23_121.png"
+    },
+    {
+      "id": "phy_23_122",
+      "chapter_id": "phy_23",
+      "source_test": "62_29_08_2026_CT05 · Q45",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A planoconvex lens has a maximum thickness of 6 cm. When placed on a horizontal table with the curved surface in contact with the table surface, the apparent depth of the bottommost point of the lens is found to be 4 cm. If the lens is inverted such that the plane face of the lens is in contact with the surface of the table, the apparent depth of the center of the plane face is found to be 17 4 𝑐𝑚. The radius of curvature of the lens is</p>",
+      "options": [
+        "68 𝑐𝑚",
+        "75 𝑐𝑚",
+        "128 𝑐𝑚",
+        "34 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>68 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_123",
+      "chapter_id": "phy_23",
+      "source_test": "45_11_04_2026 · Q7",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A dielectric slab of dielectric constant 𝐾 is placed between the plates of an isolated parallel plate capacitor carrying a charge 𝑞. The induced charge 𝑞′ on the surfaces of the slab is given by</p>",
+      "options": [
+        "𝑞′ = 𝑞 − 𝑞 𝐾",
+        "𝑞′ = 𝑞 + 𝑞 𝐾",
+        "𝑞′ = 𝑞 + 𝑞𝐾",
+        "𝑞′ = −𝑞 + 𝑞𝐾"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑞′ = 𝑞 − 𝑞 𝐾</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_124",
+      "chapter_id": "phy_23",
+      "source_test": "46_18_04_2026_CT02 · Q22",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A parallel plate air capacitor has a capacitance of 100 𝜇𝐹. The plates are at a distance 𝑑 apart. If a slab of thickness 𝑡 𝑡 <𝑑 and dielectric constant 5 is introduced between the parallel plates, then the capacitance will be</p>",
+      "options": [
+        "50 𝜇𝐹",
+        "100 𝜇𝐹",
+        "200 𝜇𝐹",
+        "500 𝜇𝐹"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>50 𝜇𝐹</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_125",
+      "chapter_id": "phy_23",
+      "source_test": "46_18_04_2026_CT02 · Q29",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A capacitor plates are charged by a battery with „𝑉‟ volts. After charging battery is disconnected and a dielectric slab with dielectric constant „𝐾‟ is inserted between its plates, the potential across the plates of a capacitor will become</p>",
+      "options": [
+        "Zero",
+        "𝑉/2",
+        "𝑉/𝐾",
+        "𝐾𝑉"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Zero</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_126",
+      "chapter_id": "phy_23",
+      "source_test": "50_06_06_2026_CT03 · Q9",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A particle is projected from ground at an angle 𝜃 with horizontal with speed 𝑢. The ratio of radius of curvature of its trajectory at point of projection to radius of curvature at maximum height is</p>",
+      "options": [
+        "1 sin 2𝜃 cos 𝜃",
+        "cos2𝜃",
+        "1 sin 3𝜃",
+        "1 cos 3𝜃"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1 sin 2𝜃 cos 𝜃</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_127",
+      "chapter_id": "phy_23",
+      "source_test": "PT03_21_12_2026 · Q36",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Kirchhoff‘s junction rule is a reflection of</p>",
+      "options": [
+        "Conservation of current density vector",
+        "Conservation of energy",
+        "Conservation of momentum",
+        "Conservation of charges"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Conservation of current density vector</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_128",
+      "chapter_id": "phy_23",
+      "source_test": "RT05_06_11_2026 · Q3",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An electromagnetic wave of intensity 50 𝑊𝑚−2 enters in a medium of refractive index ′𝑛′ without any loss . The ratio of the magnitudes of electric fields, and the ratio of the magnitudes of magnetic fields of the wave before and after entering into the medium are respectively. Given by:</p>",
+      "options": [
+        "( 1 √𝑛 , 1 √𝑛)",
+        "(√𝑛, √𝑛)",
+        "(√𝑛, 1 √𝑛)",
+        "( 1 √𝑛 , √𝑛)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>( 1 √𝑛 , 1 √𝑛)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_23_129",
+      "chapter_id": "phy_23",
+      "source_test": "RT05_06_11_2026 · Q13",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Identify the physical quantity that cannot be measured using spherometer :</p>",
+      "options": [
+        "Radius of curvature of convex surface",
+        "Radius of curvature of concave surface",
+        "Specific rotation of liquids",
+        "Thickness of thin plates"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Ray Optics and Optical Instruments):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Radius of curvature of convex surface</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
       "diagram": null
     }
   ]

@@ -3,8 +3,8 @@
   "num": 24,
   "subject": "Physics",
   "name": "Wave Optics",
-  "questionCount": 10,
-  "count": 10,
+  "questionCount": 68,
+  "count": 68,
   "questions": [
     {
       "id": "phy_24_001",
@@ -164,6 +164,992 @@
       ],
       "answer": 3,
       "explanation": "<p>Replacing an air layer of thickness <em>t</em> with a plate of refractive index &mu; changes the optical path length from <em>t</em> to &mu;<em>t</em>, giving a net optical path increase of (&mu; &minus; 1)<em>t</em>.</p><div class=\"f-row\">(&mu; &minus; 1)<em>t</em> = <span class=\"frac\"><span class=\"num\">&lambda;</span><span class=\"den\">2</span></span> &nbsp;&rArr;&nbsp; <em>t</em> = <span class=\"frac\"><span class=\"num\">&lambda;</span><span class=\"den\">2(&mu; &minus; 1)</span></span></div><p>This is the minimum plate thickness needed to convert a central bright fringe into a dark fringe in Young's double-slit experiment.</p><p><strong>Therefore, option (D) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_011",
+      "chapter_id": "phy_24",
+      "source_test": "58_01_08_2026 · Q8",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An electron beam is being used instead of light in a Young's Double Slit Experiment. The fringe width is w. If the kinetic energy of the electrons in the beam is made four times, the new fringe width is</p>",
+      "options": [
+        "𝑊 2",
+        "𝑊 4",
+        "𝑊 8",
+        "2𝑊"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑊 2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_012",
+      "chapter_id": "phy_24",
+      "source_test": "60_17_08_2026 · Q13",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>When a drop of oil is spread on a water surface, it displays beautiful colours in daylight because of</p>",
+      "options": [
+        "dispersion of light",
+        "reflection of light",
+        "polarization of light",
+        "interference of light"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>dispersion of light</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_013",
+      "chapter_id": "phy_24",
+      "source_test": "60_17_08_2026 · Q19",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Which of the following is used in optical fibres?</p>",
+      "options": [
+        "Total internal reflection",
+        "Scattering",
+        "Diffraction",
+        "Refraction"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Total internal reflection</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_014",
+      "chapter_id": "phy_24",
+      "source_test": "60_17_08_2026 · Q22",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>If the light moving in a straight line bends by a small but fixed angle, it may be a case of</p>",
+      "options": [
+        "reflection",
+        "refraction",
+        "diffraction",
+        "both (a) & (b)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>reflection</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_015",
+      "chapter_id": "phy_24",
+      "source_test": "60_17_08_2026 · Q26",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In producing a pure spectrum, the incident light is passed through a narrow slit placed in the focal plane of an achromatic lens because a narrow slit</p>",
+      "options": [
+        "produces less diffraction",
+        "increases intensity",
+        "allows only one colour at a time",
+        "allows a more parallel beam when it passes through the lens"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>produces less diffraction</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_016",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q1",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>For light diverging form a point source of light</p>",
+      "options": [
+        "The wavefront is parabolic",
+        "The intensity at the wavefront does not depend on the distance",
+        "The wavefront is cylindrical",
+        "The intensity decreases in proportion to the distance squared"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>The wavefront is parabolic</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_017",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q2",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Wavefront is the locus of all points, where the particles of the medium vibrate with the same</p>",
+      "options": [
+        "Phase",
+        "Amplitude",
+        "Frequency",
+        "Period"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Phase</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_018",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q3",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>If a classroom door is open just a small amount, we can hear sounds coming from the room but we can't see what is going on inside the room because</p>",
+      "options": [
+        "Diffraction of sound is easier as its wavelength is large",
+        "Diffraction of light is easier as its wavelength is small",
+        "Sound waves can be polarized",
+        "Light waves can be polarized"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Diffraction of sound is easier as its wavelength is large</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_019",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q4",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two light waves having the same wavelength λ in vacuum are in phase initially. Then the first wave travels a path 𝐿1 through a medium of refractive index 𝑛1 while the second wave travels a path of length 𝐿2 through a medium of refractive index 𝑛2. After this the phase difference between the two waves is</p>",
+      "options": [
+        "2𝜋 𝜆 (𝑛1𝐿1 − 𝑛2𝐿2)",
+        "2𝜋 𝜆 ( 𝐿2 𝑛1 − 𝐿1 𝑛2 )",
+        "2𝜋 𝜆 ( 𝐿1 𝑛1 − 𝐿2 𝑛2 )",
+        "2𝜋 𝜆 (𝑛2𝐿1 − 𝑛1𝐿2)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>2𝜋 𝜆 (𝑛1𝐿1 − 𝑛2𝐿2)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_020",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q7",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Polaroid glass is used in sunglasses because :</p>",
+      "options": [
+        "It reduces the light intensity",
+        "It is fashionable",
+        "It is available in many colours",
+        "It is cheaper"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>It reduces the light intensity</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_021",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q8",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In Young’s double slit experiment, the intensity at a point where the path difference is 𝜆 6 is 𝐼. If 𝐼0 denotes the maximum intensity. 𝐼 𝐼0 is</p>",
+      "options": [
+        "1 √2",
+        "√3 2",
+        "1 2",
+        "3 4"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1 √2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_022",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q9",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Some currency notes (to avoid counterfeits) change their colour as you tilt them. This is due to</p>",
+      "options": [
+        "Diffraction",
+        "Polarization",
+        "Interference",
+        "Refraction"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Diffraction</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_023",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q10",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Which of the following phenomena support the wave theory of light?</p>",
+      "options": [
+        "Scattering",
+        "Interference",
+        "Diffraction",
+        "Velocity of light in a denser medium is less than the velocity of light in the rarer medium"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Scattering</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_024",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q12",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two coherent sources of intensities 𝐼1 𝑎𝑛𝑑 𝐼2 produce an interference pattern. The maximum intensity in the interference pattern will be:</p>",
+      "options": [
+        "𝐼1 + 𝐼2",
+        "𝐼1 2 + 𝐼2 2",
+        "(𝐼1 + 𝐼2)2",
+        "(√𝐼1 + √𝐼2) 2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐼1 + 𝐼2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_025",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q13",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>For a stable interference pattern to be observed between two light waves, the necessary condition is that their phase difference must:</p>",
+      "options": [
+        "be zero or an integral multiple of 2𝜋",
+        "be an odd integral multiple of 𝜋",
+        "change continuously withy time",
+        "remain constant with time"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>be zero or an integral multiple of 2𝜋</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_026",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q14",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Figure shown plane waves refracted for air to water using Huygen's principle a, b, c, d, e are lengths on the diagram. The refractive index of water wrt air is the ratio.</p>",
+      "options": [
+        "𝑎/𝑒",
+        "𝑏/𝑒",
+        "𝑏/𝑑",
+        "𝑑/𝑏"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑎/𝑒</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_24_026.png"
+    },
+    {
+      "id": "phy_24_027",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q16",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The central fringe of the interference pattern produced by light of wavelength 6000&deg;𝐴 is found to shift to the position of 4𝑡ℎ bright fringe after a glass plate of refractive index 1.5 is introduced in front of one slit in Young’s experiment. The thickness of the glass plate will be</p>",
+      "options": [
+        "4.8 𝜇𝑚",
+        "8.23 𝜇𝑚",
+        "14.98 𝜇𝑚",
+        "3.78 𝜇𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4.8 𝜇𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_028",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q18",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Choose the correct option :</p>",
+      "options": [
+        "Phase difference between two points on a wavefront is even multiple of π.",
+        "Phase difference between two points on a wavefront is odd multiple of π.",
+        "Phase difference between two points on a wavefront is even multiple of 𝜋 2",
+        "Points on a wavefront are in phase."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Phase difference between two points on a wavefront is even multiple of π.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_029",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q19",
+      "type": "statement",
+      "section": "Physics",
+      "stem": "<p>Statement I : When the apparatus of YDSE is brought in a liquid from air, the fringe width decreases. Statement II : The wavelength of light decreases in the liquid.</p>",
+      "options": [
+        "Statement I and statement II are true and statement II is the correct explanation of statement I.",
+        "Statement I and statement II are true but statement II is not the correct explanation of statement I.",
+        "Statement I is true but statement II is false.",
+        "Statement I and statement II are false."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Statement I and statement II are true and statement II is the correct explanation of statement I.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_030",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q20",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The angular width (θ) of the central maximum of a diffraction pattern of a single slit in air depends upon</p>",
+      "options": [
+        "The distance between the slit and the screen",
+        "the wavelength of light used",
+        "the width of the slit",
+        "both (B) and (C)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>The distance between the slit and the screen</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_031",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q21",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Which of the following are true for a single slit diffraction? (A) Width of central maxima increases with increase in wavelength keeping slit width constant. (B) Width of central maxima increases with decrease in wavelength keeping slit width constant. (C) Width of central maxima increases with decrease in slit width at constant wavelength. (D) Width of central maxima increases with increase in slit width at constant wavelength. (E) Brightness of central maxima increases for decrease in wavelength at constant slit width. Options :</p>",
+      "options": [
+        "𝐴, 𝐶, 𝐸 𝑂𝑛𝑙𝑦",
+        "𝐴, 𝐷 𝑂𝑛𝑙𝑦",
+        "𝐵, 𝐷 𝑂𝑛𝑙𝑦",
+        "𝐵, 𝐶 𝑂𝑛𝑙𝑦"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐴, 𝐶, 𝐸 𝑂𝑛𝑙𝑦</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_032",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q22",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The beautiful colored patterns on a thin soap film are due to</p>",
+      "options": [
+        "Interference of light",
+        "Diffraction of light",
+        "Dispersion of light",
+        "Polarization of light"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Interference of light</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_033",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q23",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In YDSE with a monochromatic light of wavelength 600 𝑛𝑚 and distance between the slits as 0.5 𝑚𝑚, fringe width is 2.4 𝑚𝑚. The whole setup is now dipped into a liquid with refractive index 3 2 . By what distance should the screen be shifted so that fringe width is unchanged?</p>",
+      "options": [
+        "1 𝑚",
+        "3 𝑚",
+        "2 𝑚",
+        "4 𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1 𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_034",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q26",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>What will be distance between 𝑛𝑡ℎ bright fringe and (𝑛 + 1)𝑡ℎ dark fringe in 𝑌𝐷𝑆𝐸 ?</p>",
+      "options": [
+        "3𝜆𝐷 2𝑑",
+        "𝑛𝜆𝐷 𝑑",
+        "𝑛𝜆𝐷 2𝑑",
+        "𝜆𝐷 2𝑑"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>3𝜆𝐷 2𝑑</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_035",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q27",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The approximate thickness of an oil film to observe interference of light (due to which it looks colored) should be</p>",
+      "options": [
+        "10 𝑚𝑚",
+        "10−3𝑚𝑚",
+        "10 𝑝𝑚",
+        "1 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>10 𝑚𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_036",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q28",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A single slit of width b is illuminated by a coherent monochromatic light of wavelength λ. If the second and fourth minima in the diffraction pattern at a distance 1 cm from the slit are at 3 cm and 6 cm respectively from the central maximum, what is the width of the central maximum? (i.e. distance between first minimum on either side of the central maximum)</p>",
+      "options": [
+        "4.5 𝑐𝑚",
+        "1.5 𝑐𝑚",
+        "6.0 𝑐𝑚",
+        "3.0 𝑐𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>4.5 𝑐𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_037",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q29",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Which of the following statements is correct for light waves?</p>",
+      "options": [
+        "In destructive interference, the resultant amplitude is always smaller than each of the amplitudes of the interfering waves",
+        "In destructive interference, the resultant amplitude may be smaller than each of the amplitudes of the interfering waves",
+        "In destructive interference, the resultant amplitude may be greater than each of the amplitudes of the interfering waves",
+        "Both B and C"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>In destructive interference, the resultant amplitude is always smaller than each of the amplitudes of the interfering waves</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_038",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q30",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In a Fraunhoffer diffraction, light of wavelength ‘ λ’ is incident on slit of width ‘d’. The diffraction pattern is observed on a screen placed at a distance ‘D’. The linear width of central maximum is equal to two times the width of the slit, then ‘D’ has value</p>",
+      "options": [
+        "𝑑2 ⋋",
+        "𝑑2 2⋋",
+        "𝑑2 3⋋",
+        "𝑑2 4⋋"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑑2 ⋋</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_039",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q31",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In Young’s experiment, one slit is covered with a blue filter and the other (slit) with a yellow filter. Then the interference pattern:</p>",
+      "options": [
+        "Will be blue",
+        "Will be yellow",
+        "Will be green",
+        "Will not be formed"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Will be blue</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_040",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q32",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A plane wavefront is incident at an angle of 30&deg; on a plane interface separating two media.In the time that the disturbance from a point on the wavefront travels a distance 𝐿 along the interface from point A to point C, the secondary wavelet from point A has traveled a distance of 𝐿/2 into the second medium.What is the refractive index of the second medium with respect to the first medium (𝑛21)?</p>",
+      "options": [
+        "√3 2",
+        "1 √3",
+        "√3",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>√3 2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_041",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q34",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Soap bubble appears coloured due to the phenomenon of:</p>",
+      "options": [
+        "interference",
+        "diffraction",
+        "dispersion",
+        "reflection"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>interference</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_042",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q35",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>A point source of light produces at a finite distance from the source a</p>",
+      "options": [
+        "spherical wave front",
+        "plane wavefront",
+        "cylindrical wavefront",
+        "both spherical and plane wavefronts"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>spherical wave front</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_043",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q36",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In Young's double slit experiment, for the 𝑛𝑡ℎ dark fringe (𝑛 = 1,2,3 … ) the phase difference of the interfering waves in radian will be</p>",
+      "options": [
+        "𝑛 𝜋 2",
+        "(2𝑛 + 1)𝜋",
+        "(2𝑛 − 1)𝜋",
+        "(2𝑛 − 1) 𝜋 2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑛 𝜋 2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_044",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q39",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The diffraction of a wave from an obstacle depends upon the</p>",
+      "options": [
+        "size of obstacle",
+        "wavelength and the size of the obstacle",
+        "wavelength and the distance of the obstacle from the screen",
+        "the size of obstacle and its distance from the screen"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>size of obstacle</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_045",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q40",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The observance of colours of soap film in sunlight is due to</p>",
+      "options": [
+        "Dispersion",
+        "Diffraction",
+        "Interference",
+        "Double refraction"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Dispersion</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_046",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q41",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Young's double slit interference apparatus is immersed in a liquid of refractive index 1.44. It has slit separation of 1.5 mm. The slits are illuminated by a parallel beam of light whose wavelength in air is 690 nm. The fringe-width on a screen placed behind the plane of slits at a distance of 0.72 m will be:</p>",
+      "options": [
+        "0.23 𝑚𝑚",
+        "0.33 𝑚𝑚",
+        "0.63 𝑚𝑚",
+        "0.46 𝑚𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>0.23 𝑚𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_047",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q43",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two coherent sources of light interfere and produce fringe pattern on a screen. For central maximum, the phase difference between the two waves will be,</p>",
+      "options": [
+        "𝜋/2",
+        "𝑍𝑒𝑟𝑜",
+        "𝜋",
+        "3𝜋/2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝜋/2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_048",
+      "chapter_id": "phy_24",
+      "source_test": "61_22_08_26 · Q45",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>According to Huygen's wave theory of light, which one of the following statements is not correct?</p>",
+      "options": [
+        "Different colours of light are due to different wavelengths of waves.",
+        "Different colours of light are due to different sizes of the corpuscles.",
+        "Speed of light in denser medium is less than that in rarer medium.",
+        "It can explain laws of reflection and refraction."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Different colours of light are due to different wavelengths of waves.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_049",
+      "chapter_id": "phy_24",
+      "source_test": "62_29_08_2026_CT05 · Q1",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Find the thickness of a plate which will produce a change in optical path equal to half the wavelength λ of the light passing through it normally. The refractive index of the plate is μ.</p>",
+      "options": [
+        "⋋ 4(𝜇−1)",
+        "2⋋ 𝜇−1",
+        "⋋ 𝜇−1",
+        "⋋ 2(𝜇−1)"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>⋋ 4(𝜇−1)</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_050",
+      "chapter_id": "phy_24",
+      "source_test": "62_29_08_2026_CT05 · Q13",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The light waves from two coherent sources have same intensity 𝐼1 = 𝐼2 = 𝐼0. In the interference pattern, the intensity of light at minima is zero. What will be the intensity of light at maxima?</p>",
+      "options": [
+        "𝐼0",
+        "2𝐼0",
+        "5𝐼0",
+        "4𝐼0"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝐼0</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_051",
+      "chapter_id": "phy_24",
+      "source_test": "62_29_08_2026_CT05 · Q15",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In case of diffraction if 'a' is a slit width and λ is the wavelength of the incident light, then the required condition for diffraction to take place is</p>",
+      "options": [
+        "𝑎 λ = 1000",
+        "𝑎 λ ≤ 1",
+        "𝑎 ≪ λ",
+        "𝑎 ≫ λ"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝑎 λ = 1000</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_052",
+      "chapter_id": "phy_24",
+      "source_test": "62_29_08_2026_CT05 · Q18",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>What is the minimum thickness of a thin film required for constructive interference in the reflected light from it? Given, the refractive index of the film = 1.5, wavelength of the light incident on the film = 600nm.</p>",
+      "options": [
+        "50 𝑛𝑚",
+        "200 𝑛𝑚",
+        "100 𝑛𝑚",
+        "300 𝑛𝑚"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>50 𝑛𝑚</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_053",
+      "chapter_id": "phy_24",
+      "source_test": "62_29_08_2026_CT05 · Q30",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Unpolarized light falls on two polarizing sheets placed one after another. What should be the angle between the pass axes of the sheets so that the final transmitted light has one-fourth the intensity of the incident light?</p>",
+      "options": [
+        "30&deg;",
+        "0&deg;",
+        "60&deg;",
+        "𝑁𝑜𝑛𝑒 𝑜𝑓 𝑡ℎ𝑒𝑠𝑒"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>30&deg;</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_054",
+      "chapter_id": "phy_24",
+      "source_test": "62_29_08_2026_CT05 · Q2",
+      "type": "statement",
+      "section": "Physics",
+      "stem": "<p>Statement II : In YDSE, the two light waves reaching the first minimum interfere destructively.</p>",
+      "options": [
+        "Statement I and Statement II are true and the Statement II is the correct explanation of Statement I.",
+        "Statement I and Statement II are true but the Statement II is not the correct explanation of Statement I.",
+        "Statement I is true but Statement II is false.",
+        "Statement I and Statement II are false."
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Statement I and Statement II are true and the Statement II is the correct explanation of Statement I.</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_055",
+      "chapter_id": "phy_24",
+      "source_test": "30_13_12_2025 · Q3",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The equation of the progressive wave, where t is the time in second, x is the distance in metre is 𝑦 =𝐴 𝑐𝑜𝑠240 𝑡− 𝑥 12 . The phase difference (in SI units) between two positions 0.5 m apart is</p>",
+      "options": [
+        "40",
+        "20",
+        "10",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>40</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_056",
+      "chapter_id": "phy_24",
+      "source_test": "30_13_12_2025 · Q14",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Which of the following wave phenomenon is not shown by sound wave?</p>",
+      "options": [
+        "Interference",
+        "Diffraction",
+        "Polarisation",
+        "Doppler’s effect"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>Interference</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_24_056.png"
+    },
+    {
+      "id": "phy_24_057",
+      "chapter_id": "phy_24",
+      "source_test": "30_13_12_2025 · Q25",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The phase difference between the particles A and B for a wave located as shown in figure is</p>",
+      "options": [
+        "3𝜋 4",
+        "7𝜋 4",
+        "3𝜋 2",
+        "5𝜋 4"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>3𝜋 4</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": "./assets/img/phy_24_057.png"
+    },
+    {
+      "id": "phy_24_058",
+      "chapter_id": "phy_24",
+      "source_test": "51_13_06_2026 · Q29",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>In a series LCR circuit, the voltages across an inductor, a capacitor, and a resistor are 30 V, 30 V and 60 V respectively. The phase difference between the applied voltage and the current in the circuit is</p>",
+      "options": [
+        "60&deg;",
+        "30&deg;",
+        "90&deg;",
+        "0&deg;"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>60&deg;</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_059",
+      "chapter_id": "phy_24",
+      "source_test": "51_13_06_2026 · Q33",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Average power in the LCR circuit depends upon</p>",
+      "options": [
+        "current",
+        "phase difference only",
+        "EMF",
+        "current, EMF and phase difference"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>current</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_060",
+      "chapter_id": "phy_24",
+      "source_test": "51_13_06_2026 · Q40",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The phase difference between voltage and current in an AC circuit containing a resistor and an inductor in series is 𝜙1. When the inductor is replaced by a capacitor, the phase difference is changed to 𝜙2. The phase difference when all the three elements are connected in series with the same AC source will be</p>",
+      "options": [
+        "tan−1 tan𝜙1− tan𝜙2",
+        "tan−1 tan𝜙2− tan𝜙1",
+        "cos−1 cos𝜙1− cos𝜙2",
+        "cos−1 cos𝜙2− cos𝜙1"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>tan−1 tan𝜙1− tan𝜙2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_061",
+      "chapter_id": "phy_24",
+      "source_test": "55_11_07_2026_CT04 · Q1",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>If two 𝑆. 𝐻. 𝑀. 𝑠 of different amplitudes along the same straight line are added together, the resultant 𝑆. 𝐻. 𝑀. has maximum amplitude. The phase difference between them is :</p>",
+      "options": [
+        "0&deg;",
+        "90&deg;",
+        "180&deg;",
+        "𝑁𝑜𝑛𝑒 𝑜𝑓 𝑡ℎ𝑒𝑠𝑒"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>0&deg;</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_062",
+      "chapter_id": "phy_24",
+      "source_test": "55_11_07_2026_CT04 · Q17",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>When a string wave is reflected from a fixed end,</p>",
+      "options": [
+        "a phase difference of 𝜋 2 occurs",
+        "a phase difference of 𝜋 occurs",
+        "no phase difference occurs",
+        "the wave speed changes"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>a phase difference of 𝜋 2 occurs</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_063",
+      "chapter_id": "phy_24",
+      "source_test": "55_11_07_2026_CT04 · Q38",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The distance between two consecutive points with phase difference of 45&deg; in a wave of frequency 300 Hz is 4.0 m. The velocity of the travelling wave is (in km/s)</p>",
+      "options": [
+        "1.6",
+        "3.6",
+        "4.8",
+        "9.6"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1.6</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_064",
+      "chapter_id": "phy_24",
+      "source_test": "55_11_07_2026_CT04 · Q44",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>The vibrations of a string fixed at both ends are represented by 𝑦 = 16 sin ( 𝜋𝑥 5 ) cos 96𝜋𝑡 where 𝑥 and 𝑦 are in 𝑐𝑚 and 𝑡 is in seconds. The phase difference between the points at 𝑥 = 13 𝑐𝑚 and 𝑥 = 16 𝑐𝑚 in radian is</p>",
+      "options": [
+        "𝜋 5",
+        "𝜋",
+        "𝑍𝑒𝑟𝑜",
+        "2𝜋 5"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝜋 5</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_065",
+      "chapter_id": "phy_24",
+      "source_test": "PT03_21_12_2026 · Q42",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>An inductance, a capacitance and a resistance are connected in series across a source of alternating voltage. At resonance, the applied voltage and the current flowing through the circuit wil have a phase difference of</p>",
+      "options": [
+        "𝜋 4",
+        "𝑧𝑒𝑟𝑜",
+        "𝜋",
+        "𝜋 2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝜋 4</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_066",
+      "chapter_id": "phy_24",
+      "source_test": "RT10_12_12_2026 · Q26",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two particles executing S.H.M. of same frequency, meet at 𝑥 = + 𝐴 2 , while moving in opposite directions. Phase difference between the particles is</p>",
+      "options": [
+        "𝜋 6",
+        "𝜋 3",
+        "5𝜋 6",
+        "2𝜋 3"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝜋 6</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_067",
+      "chapter_id": "phy_24",
+      "source_test": "RT10_12_12_2026 · Q40",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Two waves from coherent sources, each of intensity 𝐼0, superimpose at a point. If the resultant intensity at this point is 3𝐼0, what is the phase difference between the two waves?</p>",
+      "options": [
+        "𝜋 6",
+        "𝜋 3",
+        "𝜋 2",
+        "2𝜋 3"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>𝜋 6</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
+      "diagram": null
+    },
+    {
+      "id": "phy_24_068",
+      "chapter_id": "phy_24",
+      "source_test": "RT10_12_12_2026 · Q43",
+      "type": "mcq",
+      "section": "Physics",
+      "stem": "<p>Beats are produced by frequencies 𝑣1 and 𝑣2(𝑣1 > 𝑣2). The duration of time between two successive minima is</p>",
+      "options": [
+        "1 𝑣1+𝑣2",
+        "2 𝑣1−𝑣2",
+        "2 𝑣1+𝑣2",
+        "1 𝑣1−𝑣2"
+      ],
+      "answer": 0,
+      "explanation": "<p><strong>Concept (Wave Optics):</strong> Evaluate the physical principle, reaction test, or NCERT concept stated in the stem against all four options.</p>\n<p>Comparing each choice identifies <strong>1 𝑣1+𝑣2</strong> as the matching option for the condition given in the question.</p>\n<p><strong>Therefore, option (A) is correct.</strong></p>",
       "diagram": null
     }
   ]
